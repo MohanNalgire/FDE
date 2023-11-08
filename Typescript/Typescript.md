@@ -45,7 +45,7 @@
 || 2) type guards |
 || 3) type aliases |
 || 4) null and undefined |
-|| 5) Object rest and spred |
+|| 5) Object rest and spread |
 |||
 || **Interfaces** |
 || 1) Optional properties |
@@ -125,14 +125,14 @@
 || **Mixins** |
 |||
 || **Modules** |
-|| a) Modules Basics  |
+|| **a) Modules Basics**  |
 || 1) Exporting modules |
 || Re-exporting modules |
 || 2) Importing modules |
 || 3) Module renaming |
 || 4) Default exports |
 || 5) Exporting variables |
-|| b) AMD module loading |
+|| **b) AMD module loading** |
 || 1) AMD compilation |
 || 2) AMD module setup |
 || 3) AMD require configuration |
@@ -140,7 +140,7 @@
 || 5) AMD module dependencies |
 || 6) Bootstrapping require |
 || 7) Faxing require config errors |
-|| c) SystemJS Module loading |
+|| **c) SystemJS Module loading** |
 || 1) SystemJS installation |
 || 2) SystemJs browser configuration |
 || 3) SystemJs module dependencies |
