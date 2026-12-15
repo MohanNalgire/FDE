@@ -1,16 +1,14 @@
-# Phase 11: Resilience
+# Phase 11: Verification
 
 > [← Phase 10](Phase10.md) | [↑ FDE Index](../../README.md) | [Phase 12 →](Phase12.md)
 
-## 11.33 Stage 33 · Caching and Fault Tolerance (Week 34)
+## 11.32 Stage 32 · Automated Testing and Evals (Week 33)
 
-> **Prerequisite:** Stages 10, 14, 27
-> **Core technologies:** Redis, Tenacity
-> **Hands-on deliverable:** Wrap your LLM adapter with a Redis semantic cache Decorator and circuit-breaker fallback routing.
+> **Prerequisite:** Stages 9, 22, 24, 26
+> **Core technologies:** Pytest, Testcontainers, RAGAS, LangSmith
+> **Hands-on deliverable:** Create a 50-question golden test suite that fails CI if retrieval recall or faithfulness drops.
 
-- **11.33.1** Cache-aside
-- **11.33.2** write-through
-- **11.33.3** semantic caching
-- **11.33.4** rate limiting
-- **11.33.5** exponential backoff retries
-- **11.33.6** circuit breakers
+- **11.32.1** Unit/integration tests (Testcontainers)
+- **11.32.2** golden Q&A datasets
+- **11.32.3** RAG faithfulness/recall metrics
+- **11.32.4** LLM-as-a-Judge

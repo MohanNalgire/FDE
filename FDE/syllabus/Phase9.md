@@ -1,15 +1,23 @@
-# Phase 9: Multimodal
+# Phase 9: Rapid Prototyping
 
 > [← Phase 8](Phase8.md) | [↑ FDE Index](../../README.md) | [Phase 10 →](Phase10.md)
 
-## 9.31 Stage 31 · Real-Time Multimodal & Voice AI (Week 32)
+## 9.29 Stage 29 · Zero-to-One Rapid Prototyping Sprints (Week 30)
 
-> **Prerequisite:** Stages 23, 30
-> **Core technologies:** LiveKit / Pipecat, Deepgram, WebSockets
-> **Hands-on deliverable:** Build a sub-500ms real-time voice/vision assistant that answers queries over your knowledge base with interruption handling.
+> **Prerequisite:** Stages 23, 26
+> **Core technologies:** Cursor, Claude Code, SQLite, FastAPI
+> **Hands-on deliverable:** Complete a timed 48-hour hackathon sprint delivering a working end-to-end POC from a raw client sample dataset.
 
-- **9.31.1** Low-latency WebSockets / WebRTC
-- **9.31.2** streaming Speech-to-Text (STT)
-- **9.31.3** Text-to-Speech (TTS)
-- **9.31.4** barge-in interruption
-- **9.31.5** vision parsing
+- **9.29.1** Time-boxed 48-hour MVP scoping
+- **9.29.2** ruthless scope cutting (mocking vs. building)
+- **9.29.3** spec-driven coding (intent.md, CLAUDE.md)
+
+## 9.30 Stage 30 · Interactive Frontend UI (Week 31)
+
+> **Prerequisite:** Stages 11, 26, 29
+> **Core technologies:** Streamlit or React + TypeScript
+> **Hands-on deliverable:** Build a web interface that streams agent reasoning steps in real time and links to cited chunks.
+
+- **9.30.1** Server-Sent Events (SSE) token streaming
+- **9.30.2** chat state management
+- **9.30.3** rendering markdown tables and source citations

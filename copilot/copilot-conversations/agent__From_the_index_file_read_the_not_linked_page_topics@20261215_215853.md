@@ -9,7 +9,7 @@ tags:
   - copilot-conversation
 sessionId: "ses_d8576e8feffen1D3QOShx9Tz8b"
 carriedMessages: 96
-usage: '{"usedTokens":359794,"contextWindow":4194304,"updatedAt":1797362518381}'
+usage: '{"usedTokens":484926,"contextWindow":4194304,"updatedAt":1797367775882}'
 ---
 
 **user**: From the index file read the not linked page topics and create a separate page for each topic and on the page create a detailed syllabus for each topic for the title 
@@ -2320,6 +2320,661 @@ If you'd rather those four work in Obsidian too, I can switch them back to `.md`
 **user**: push changes
 [Timestamp: 2026/12/16 00:52:30]
 
-**ai**: 
+**ai**: Pushed.
+
+- **Commit:** `2a68cae` — "Reorganize phases, update syllabus files and fix index links"
+- **Pushed:** `main` → `origin/main` (`3dc3918..2a68cae`)
+- **105 files changed** (1075 insertions, 753 deletions), including:
+  - `README.md` with the 19-phase structure and phase links
+  - The new `FDE/syllabus/Phase1.md … Phase19.md` set
+  - The 154 fixed `FDE Index` links across the FDE notes
+  - Removal of the old root `syllabus/Phase2–8.md`
+
+Working tree is clean, and GitHub Pages will pick up the changes on its next build.
 <!-- copilot-message {"tools":["git status --short | Select-Object -First 40; \"count: \" + (git status --short | Measure-Object).Count (execute)","git add --all; git status --short | Select-Object -First 8; git commit -m \"Reorganize phases, update syllabus files and fix index links\"; if ($LASTEXITCODE -eq 0) { git push } (execute)"]} -->
 [Timestamp: 2026/12/16 00:52:30]
+
+**user**: legacy integration for this which topics are tere
+[Timestamp: 2026/12/16 00:57:46]
+
+**ai**: "Legacy & Enterprise Integration" is **Stage 12**, now under [[Phase 4]] (`FDE/syllabus/Phase4.md`). Its topics are:
+
+| # | Topic |
+|---|---|
+| 4.12.1 | GraphQL |
+| 4.12.2 | gRPC |
+| 4.12.3 | Webhooks |
+| 4.12.4 | SOAP/XML |
+| 4.12.5 | SFTP drops |
+| 4.12.6 | ODBC/JDBC |
+| 4.12.7 | Anti-Corruption Layer (ACL) design pattern |
+
+- **Prerequisite:** Stages 5, 11
+- **Core technologies:** Strawberry (GraphQL), gRPC, Paramiko, XML
+- **Hands-on deliverable:** Build an ACL adapter that ingests legacy XML/SFTP data into clean internal domain models.
+
+Dedicated notes exist for some of these: [[GraphQL]], [[gRPC]], [[Webhook]], [[SOAP]], [[REST]], plus [[MicroservicesIntegration]] (BFF, Strangler, versioning patterns). There are **no notes yet** for SFTP drops, ODBC/JDBC, XML parsing, or the ACL pattern itself.
+
+Want me to create those missing notes (e.g. `SFTPIntegration.md`, `ODBCJDBC.md`, `AntiCorruptionLayer.md`) and link them into the stage?
+<!-- copilot-message {"tools":["@' import re t = open('FDE/syllabus/Phase4.md', encoding='utf-8').read() i = t.find('Stage 12') print(t[i-5:i+700]) '@ | python -; \"---\"; Get-ChildItem \"FDE\" -Filter \"*.md\" | Where-Object { $_.Name -match \"Integration|SOAP|Webhook|gRPC|GraphQL|REST|API\" } | Select-Object Name (execute)"]} -->
+[Timestamp: 2026/12/16 00:57:46]
+
+**user**: Here add the all topics related to Micro services and API and other in details for this
+[Timestamp: 2026/12/16 01:00:03]
+
+**ai**: Expanded Stage 12 "Legacy & Enterprise Integration" in [[Phase 4]] (`FDE/syllabus/Phase4.md`) with all the related topics grouped in detail:
+
+| # | Group | Contents |
+|---|---|---|
+| 4.12.1 | **API integration styles** | REST/OpenAPI, GraphQL, gRPC, Webhooks, SOAP/XML, WebSocket/SSE |
+| 4.12.2 | **Microservices integration patterns** | Sync vs. async, API Gateway/BFF, service discovery, Saga, Outbox + idempotency, resilience (timeouts/retries/circuit breakers/bulkheads), contract testing and versioning, Strangler Fig |
+| 4.12.3 | **Legacy and enterprise protocols** | SFTP/FTPS drops, ODBC/JDBC, SOAP/XML/MQ/EDI, flat files/CSV/fixed-width, mainframe/COBOL copybooks, ESB/iPaaS |
+| 4.12.4 | **Data mapping and boundaries** | Anti-Corruption Layer, DTOs and canonical model, schema mapping/validation, idempotent ingestion and reconciliation |
+| 4.12.5 | **Security and operations** | OAuth2/mTLS/API keys/WS-Security, secrets and certificates, logging/tracing, retry and dead-letter queues |
+
+The stage metadata (prerequisite, core technologies, hands-on deliverable) and all other stages are unchanged.
+<!-- copilot-message {"tools":["@' t = open('FDE/syllabus/Phase4.md', encoding='utf-8').read() i = t.find('Stage 12') print(repr(t[i-20:i+520])) '@ | python - (execute)","edit (edit): FDE/syllabus/Phase4.md"]} -->
+[Timestamp: 2026/12/16 01:00:03]
+
+**user**: before the backend engineering 
+1) frontend engineering required 
+and database engineering after backend engineering
+[Timestamp: 2026/12/16 01:01:59]
+
+**ai**: Restructured the syllabus in [[README]] and `FDE/syllabus/` as requested:
+
+| # | Phase | Contents |
+|---|---|---|
+| 1 | Core Software Foundations | Stages 1–5 |
+| **2** | **Frontend Engineering** | **F1–F5 (new): HTML/CSS, JS/TS, React, state/forms/API, quality & delivery** |
+| **3** | Backend Engineering & Legacy Integration | Stages 9–12 (moved before database) |
+| **4** | **Database Engineering** | Stages 6–8 (moved after backend; Polyglot Persistence + Data Engineering merged) |
+| 5–19 | Distributed Systems … Productization | unchanged |
+
+- Created `FDE/syllabus/Phase2.md` for Frontend Engineering with detailed topics per section.
+- Rebuilt `Phase3.md` (backend, renumbered `3.9`–`3.12`) and `Phase4.md` (database, `4.6`–`4.8`), including all topic numbers (e.g. `4.6.1`).
+- Updated the README tables, table of contents (19 entries, anchors verified) and phase links.
+- Verified: 46 original stages all present once, 5 frontend topics, **0 broken links**, every phase file has its title and prev/up/next navigation.
+
+Two things you may want to adjust:
+- **Week labels are now out of order** (Frontend is labelled Weeks 6–7, Backend Weeks 9–12, Database Weeks 6–8). Want me to renumber all weeks sequentially?
+- Frontend content isn't part of the 46 numbered stages (it uses F1–F5). If you'd rather it be real stages, I can fold Stage 30 (Interactive Frontend UI) into it instead.
+
+Nothing is committed yet.
+<!-- copilot-message {"tools":["write (edit): _tmp_reorder.py","Copy-Item \"README.md\" \"$env:TEMP/README.pre-reorder.md\" -Force; Copy-Item \"FDE/syllabus\" \"$env:TEMP/syllabus.pre-reorder\" -Recurse -Force; python _tmp_reorder.py; if ($LASTEXITCODE -eq 0) { Remove-Item _tmp_reorder.py -Force } (execute)","write (edit): FDE/syllabus/Phase2.md","@' import re, glob, os, urllib.parse p = 'README.md' t = open(p, encoding='utf-8').read() bad = [] for m in re.finditer(r'\\[([^\\]]+)\\]\\(([^)]+)\\)', t): u = urllib.parse.unquote(m.group(2)) if u.startswith(('http', '#')) or not u: continue if not os.path.exists(os.path.normpath(os.path.join(os.path.dirname(p), u))): bad.append((m.group(1), u)) print('README broken links:', len(bad), bad[:5]) files = sorted(glob.glob('FDE/syllabus/Phase*.md'), key=lambda s: int(re.search(r'\\d+', s).group())) total = 0 for f in files: x = open(f, encoding='utf-8').read() n = len(re.findall(r'^## ', x, re.M)) total += n if 'F' not in re.findall(r'^## (\\w)', x, re.M) else 0 print(os.path.basename(f), 'sections:', n, '|', x.split('\\n')[0][:55]) print('total stage sections (excl. frontend F):', total) '@ | python - (execute)","read (read): README.md","@' import re t = open(r'C:\\Users\\' + __import__('getpass').getuser() + r'\\AppData\\Local\\Temp\\README.pre-reorder.md', encoding='utf-8').read() '@ 2\u003e$null; $b = Get-Content \"$env:TEMP/README.pre-reorder.md\"; $i = ($b | Select-String -Pattern \"^### \\[Phase 1:\").LineNumber; $b[($i-1)..($i+6)] (execute)","@' import re t = open('README.md', encoding='utf-8').read().split('\\n') rows = [l for l in t if re.match(r'^\\|\\s*(F?\\d+)\\s*\\|', l)] print('stage rows in README:', len(rows)) '@ | python - (execute)","write (edit): _tmp_reorder_readme.py","Copy-Item \"$env:TEMP/README.pre-reorder.md\" \"README.md\" -Force; python _tmp_reorder_readme.py; if ($LASTEXITCODE -eq 0) { Remove-Item _tmp_reorder_readme.py -Force } (execute)","@' import re, os, urllib.parse p = 'README.md' t = open(p, encoding='utf-8').read() bad = [] for m in re.finditer(r'\\[([^\\]]+)\\]\\(([^)]+)\\)', t): u = urllib.parse.unquote(m.group(2)) if u.startswith(('http', '#')) or not u: continue if not os.path.exists(os.path.normpath(os.path.join(os.path.dirname(p), u))): bad.append((m.group(1), u)) print('broken links:', len(bad), bad[:5]) rows = [l for l in t.split('\\n') if re.match(r'^\\|\\s*(F?\\d+)\\s*\\|', l)] print('stage rows:', len(rows), '| F rows:', sum(1 for r in rows if re.match(r'^\\|\\s*F\\d+', r))) heads = re.findall(r'^### \\[Phase (\\d+):', t, re.M) print('phase headings:', heads) toc = re.findall(r'^- \\[Phase (\\d+):', t, re.M) print('toc entries:', len(toc)) '@ | python - (execute)","@' import re lines = open('README.md', encoding='utf-8').read().split('\\n') cur = None counts = {} for l in lines: m = re.match(r'^### \\[Phase (\\d+): (.*?)\\]', l) if m: cur = f'{m.group(1)}: {m.group(2)}' counts[cur] = [] elif cur and re.match(r'^\\|\\s*(F?\\d+)\\s*\\|', l): counts[cur].append(l.split('|')[1].strip()) for k, v in counts.items(): print(f'{k:65} {v}') '@ | python - (execute)","read (read): FDE/syllabus/Phase4.md","read (read): FDE/syllabus/Phase3.md","edit (edit): FDE/syllabus/Phase3.md","edit (edit): FDE/syllabus/Phase4.md","read (read): FDE/syllabus/Phase2.md","@' import glob, re for p in sorted(glob.glob('FDE/syllabus/Phase*.md'), key=lambda s: int(re.search(r'\\d+', s).group())): lines = open(p, encoding='utf-8').read().split('\\n') print(f'{p:28} h1={lines[0][:45]!r} nav={\"FDE Index\" in lines[2] if len(lines)\u003e2 else False}') '@ | python - (execute)"]} -->
+[Timestamp: 2026/12/16 01:01:59]
+
+**user**: no i was wrong the sequence is as 
+ database engineering
+ backend engineering
+frontend engineering like this flow was correct 
+and then make the Legacy Integration as separate phase
+[Timestamp: 2026/12/16 01:09:13]
+
+**ai**: Reorganized the syllabus into the flow you corrected:
+
+| # | Phase | Contents |
+|---|---|---|
+| 1 | Core Software Foundations | Stages 1–5 |
+| 2 | **Database Engineering** | Stages 6–8 |
+| 3 | **Backend Engineering** | Stages 9–11 |
+| 4 | **Frontend Engineering** | F1–F5 |
+| 5 | **Legacy Integration** | Stage 12 (now its own phase) |
+| 6–20 | Distributed Systems … Productization | Stages 13–46 |
+
+- All 20 phase files exist in `FDE/syllabus/` with matching titles, navigation, and renumbered stage prefixes (`2.6`, `3.9`, `5.12`, …) and topic numbers.
+- Legacy Integration's page keeps the full expanded topic list from earlier (API styles, microservices patterns, legacy protocols, ACL, security/ops).
+- [[README]] was rebuilt with 20 phase tables, and the table of contents regenerated (20 entries, anchors verified).
+- Verification: all 46 stages present exactly once, 5 frontend topics, **0 broken links**.
+
+Note: week labels are still the original ones (e.g. Database Weeks 6–8 now sits before Backend Weeks 9–11), so they read in order again except Frontend (Weeks 6–7), which overlaps. Want me to renumber the frontend weeks (e.g. Weeks 12–13) and shift the rest? Nothing is committed yet.
+<!-- copilot-message {"tools":["write (edit): _tmp_final_order.py","Copy-Item \"README.md\" \"$env:TEMP/README.before-final.md\" -Force; Copy-Item \"FDE/syllabus\" \"$env:TEMP/syllabus.before-final\" -Recurse -Force; python _tmp_final_order.py; if ($LASTEXITCODE -eq 0) { Remove-Item _tmp_final_order.py -Force } (execute)","@' import re, glob, os, urllib.parse files = sorted(glob.glob('FDE/syllabus/Phase*.md'), key=lambda s: int(re.search(r'Phase(\\d+)', s).group(1))) for f in files: t = open(f, encoding='utf-8').read() print(f'{os.path.basename(f):12} {t.split(chr(10))[0][:70]}') print('files:', len(files)) p = 'README.md' t = open(p, encoding='utf-8').read() bad = [] for m in re.finditer(r'\\[([^\\]]+)\\]\\(([^)]+)\\)', t): u = urllib.parse.unquote(m.group(2)) if u.startswith(('http', '#')) or not u: continue if not os.path.exists(os.path.normpath(os.path.join(os.path.dirname(p), u))): bad.append((m.group(1), u)) print('README broken links:', len(bad), bad[:5]) rows = [l for l in t.split('\\n') if re.match(r'^\\|\\s*(F?\\d+)\\s*\\|', l)] print('rows:', len(rows), 'F rows:', sum(1 for r in rows if re.match(r'^\\|\\s*F\\d', r))) print('toc:', len(re.findall(r'^- \\[Phase \\d+:', t, re.M))) '@ | python - (execute)","@' import re lines = open('README.md', encoding='utf-8').read().split('\\n') cur = None; counts = {} for l in lines: m = re.match(r'^### \\[Phase (\\d+): (.*?)\\]', l) if m: cur = f'{m.group(1)}: {m.group(2)}'; counts[cur] = [] elif cur and re.match(r'^\\|\\s*(F?\\d+)\\s*\\|', l): counts[cur].append(l.split('|')[1].strip()) for k, v in counts.items(): print(f'{k:55} {v}') '@ | python -; \"--- Phase5 head ---\"; Get-Content \"FDE/syllabus/Phase5.md\" -TotalCount 8 (execute)"]} -->
+[Timestamp: 2026/12/16 01:09:13]
+
+**user**: remove the week details from the table of content at glance
+[Timestamp: 2026/12/16 01:12:14]
+
+**ai**: Removed the week details from the table of contents in [[README]]:
+
+```md
+- [Phase 1: Core Software Foundations](#phase-1-core-software-foundations-weeks-15)
+- [Phase 3: Backend Engineering](#phase-3-backend-engineering-weeks-911)
+- [Phase 5: Legacy Integration](#phase-5-legacy-integration-week-12)
+```
+
+Only the displayed text changed (3 entries had weeks); the anchor targets still point to the existing headings, which keep their week ranges, so the links keep working.
+<!-- copilot-message {"tools":["@' import re path = 'README.md' lines = open(path, encoding='utf-8').read().split('\\n') n = 0 for i, l in enumerate(lines): if re.match(r'^- \\[Phase \\d+:', l): new = re.sub(r' \\((?:Weeks? \\d[^)]*)\\)(?=\\])', '', l) if new != l: lines[i] = new n += 1 open(path, 'w', encoding='utf-8', newline='\\n').write('\\n'.join(lines)) print('updated', n) '@ | python - (execute)","read (read): README.md"]} -->
+[Timestamp: 2026/12/16 01:12:14]
+
+**user**: create a new file in FDE folder as FDERoleResponsibility
+[Timestamp: 2026/12/16 01:45:58]
+
+**ai**: Created [[FDERoleResponsibility]] at `FDE/FDERoleResponsibility.md`.
+
+**Contents:**
+- **Role Summary** — field-facing engineer, full-stack owner, translator, product bridge
+- **Core Responsibilities** table (discovery, scoping, design, engineering, data integration, AI/LLM, security, deployment/ops, validation, communication, handover, productization) with typical outputs
+- **Responsibilities Across an Engagement** table (pre-engagement → discovery → design → build → validate → deploy → operate → handover → productize) with artifacts
+- **What an FDE Owns vs. Does Not Own**
+- **Key Skills** with links to the relevant notes
+- Related links, prev/up/next navigation
+
+**Wiring:** added a link to it from the Related section of [[FDE]].
+
+Validation: 0 broken links, all tables have the required blank line before them. I didn't add it to the numbered topic table in `FDE/README.md` (that would renumber the index) — say the word if you want it listed there as a subtopic.
+<!-- copilot-message {"tools":["read (read): FDE/FDE.md","write (edit): FDE/FDERoleResponsibility.md","@' import re, os, urllib.parse p = 'FDE/FDERoleResponsibility.md' t = open(p, encoding='utf-8').read() bad = [] for m in re.finditer(r'\\[([^\\]]+)\\]\\(([^)]+)\\)', t): u = urllib.parse.unquote(m.group(2)) if u.startswith(('http', '#')) or not u: continue if not os.path.exists(os.path.normpath(os.path.join(os.path.dirname(p), u))): bad.append((m.group(1), u)) print('broken links:', len(bad), bad) lines = t.split('\\n') tbl = [(i+1, lines[i-1][:50]) for i, l in enumerate(lines) if l.startswith('|') and i \u003e 0 and lines[i-1].strip() and not lines[i-1].startswith('|')] print('tables missing blank line:', tbl) '@ | python - (execute)","edit (edit): FDE/FDE.md"]} -->
+[Timestamp: 2026/12/16 01:45:58]
+
+**user**: also add the following detailed table for other role reference there 
+Here is the updated 46-stage Forward Deployed Engineer (FDE) Master Syllabus with sequential Tracks in their own column and Job Roles separated into an adjacent column, alongside the side-by-side SDLC and AI-SDLC columns.
+
+Master FDE Syllabus: Sequential Tracks, Job Roles, SDLC & AI-SDLC
+
+
+Track	Job Roles	Phase & Stage	Singular Focus Area	SDLC Alignment	AI-SDLC Alignment	Core Technologies & Deliverable
+Track 1: Foundations
+	Software Engineer, Data Engineer, DB Developer	P1 · Stage 1
+Core Foundations	Terminal and Version Control	Environment & SCM Setup: Repo branching, SSH, CI branch protection	Agentic Repo Setup: Versioned specs (intent.md), repo rules (CLAUDE.md)	Linux CLI, Bash, Git, GitHub — Multi-branch repo setup.
+Track 1: Foundations
+	Software Engineer, Data Engineer, DB Developer	P1 · Stage 2
+Core Foundations	Core Python Programming	Implementation: OOP, async/await, type hints, data validation	Agent Runtime Base: Async tool execution, Pydantic structured schemas	Python 3.12+, pydantic, uv — Async CLI JSON parser.
+Track 1: Foundations
+	Software Engineer, Data Engineer, DB Developer	P1 · Stage 3
+Core Foundations	DSA and Live Debugging	Coding & Maintenance: Algorithmic efficiency, memory/CPU profiling	Pipeline Forensics: Debugging async agent loops, token/memory leaks	cProfile, pdb, LeetCode — 30 DSA problems + live bug patch.
+Track 1: Foundations
+	Software Engineer, Data Engineer, DB Developer	P1 · Stage 4
+Core Foundations	Coding Principles	Low-Level Design: SOLID, DRY, KISS, Separation of Concerns	Modular AI Code: Decoupling prompts, tools, and business rules via Protocol	Python abc, Protocol, typing — SOLID parser refactor.
+Track 1: Foundations
+	Software Engineer, Data Engineer, DB Developer	P1 · Stage 5
+Core Foundations	Coding Design Patterns	Design Patterns: Strategy, Factory, Adapter, Repository, DI	Pluggable AI Abstractions: Multi-LLM Strategy, Vector Repository, Cache Decorator	abc, dependency-injector — Pluggable storage/parser layer.
+Track 1: Foundations
+	Software Engineer, Data Engineer, DB Developer	P2 · Stage 6
+Database Eng.	Relational SQL	Data Layer: Joins, CTEs, window functions, query plan tuning	Metadata & Telemetry Queries: Pre-filtering ACLs, token/cost SQL analytics	SQL — 15 analytical reporting SQL queries.
+Track 1: Foundations
+	Software Engineer, Data Engineer, DB Developer	P2 · Stage 7
+Database Eng.	PostgreSQL Database Design	Database Design: 3NF schemas, B-tree/GIN indexes, ACID, migrations	Unified Operational + Vector Store: Hybrid relational + pgvector state tables	PostgreSQL, Alembic — Multi-tenant schema + migrations.
+Track 1: Foundations
+	Software Engineer, Data Engineer, DB Developer	P2 · Stage 8
+Database Eng.	Database Types and Selection	Data Architecture: CAP theorem, RDBMS vs. Document, KV, Columnar	AI Memory & Retrieval Stores: Vector DBs, GraphRAG stores, Redis semantic cache	PostgreSQL, MongoDB, Redis, Neo4j, ClickHouse — Polyglot ADR.
+Track 2: App Dev
+	Backend, Frontend, Full-Stack, Integration Eng.	P3 · Stage 9
+Backend Eng.	Software Design (LLD)	Detailed Design: DDD aggregates, DTOs, domain exception hierarchies	Agent Domain Modeling: State objects, tool input/output DTO contracts	Python, UML / Mermaid — LLD doc + Domain/Repository layer.
+Track 2: App Dev
+	Backend, Frontend, Full-Stack, Integration Eng.	P3 · Stage 10
+Backend Eng.	Backend Enterprise Patterns	Service Layer: Unit of Work, Outbox, Idempotency keys, CQRS	Reliable Agent Actions: Idempotent tool calls, transactional state checkpoints	Python, SQLAlchemy, PostgreSQL — Unit of Work + Outbox table.
+Track 2: App Dev
+	Backend, Frontend, Full-Stack, Integration Eng.	P3 · Stage 11
+Backend Eng.	RESTful Backend APIs	API Implementation: REST routing, middleware, OpenAPI/Swagger	AI Service Endpoints: Streaming SSE endpoints, OpenAPI specs for tool calling	FastAPI, Uvicorn, Postman — CRUD REST API + Swagger docs.
+Track 2: App Dev
+	Backend, Frontend, Full-Stack, Integration Eng.	P4 · Stage 12
+Frontend Eng.	Interactive Frontend UI	UI Implementation: Component state, REST integration, responsive tables	Generative & Agentic UI: Token SSE streaming, reasoning traces, source citations	React + TypeScript or Streamlit — Streaming citation web UI.
+Track 2: App Dev
+	Backend, Frontend, Full-Stack, Integration Eng.	P5 · Stage 13
+Legacy Integration	Legacy & Enterprise Integration	System Integration: GraphQL, gRPC, SOAP/XML, SFTP, Anti-Corruption Layer	Enterprise Context Connectors: Feeding legacy ERP/CRM data into RAG & MCP tools	Strawberry, gRPC, Paramiko, XML — ACL legacy adapter.
+Track 3: Architecture
+	Software, Solution, Enterprise, Cloud Architect	P6 · Stage 14
+System Arch.	Software Architecture (App HLD)	Application Architecture: Hexagonal (Ports & Adapters), Clean Architecture	Framework-Agnostic AI Core: Isolating domain logic from LangGraph/LLM SDKs	Mermaid, Eraser.io, FastAPI — Hexagonal backend refactor.
+Track 3: Architecture
+	Software, Solution, Enterprise, Cloud Architect	P6 · Stage 15
+System Arch.	Distributed System Design	Scalability Design: Load balancing, replication, sharding, backpressure	High-Throughput Inference Scale: Queueing long agent runs, read-replica vector search	Nginx, HAProxy, Postgres Replicas — 10k req/s scaling plan.
+Track 3: Architecture
+	Software, Solution, Enterprise, Cloud Architect	P6 · Stage 16
+System Arch.	Microservices Architecture	Service Decomposition: Bounded contexts, Database-per-Service, Saga pattern	Decoupled AI Services: Separating async ingestion workers from real-time inference APIs	FastAPI, OpenAPI, Consul / Envoy — Split ingestion/query services.
+Track 3: Architecture
+	Software, Solution, Enterprise, Cloud Architect	P6 · Stage 17
+System Arch.	Event-Driven Messaging	Async Integration: Kafka/RabbitMQ topics, consumer groups, DLQs	Real-Time Knowledge Sync: Event-driven document re-indexing on source updates	Apache Kafka or RabbitMQ — Outbox-to-Kafka event pipeline.
+Track 3: Architecture
+	Software, Solution, Enterprise, Cloud Architect	P6 · Stage 18
+System Arch.	Enterprise System Architecture	Network & Infrastructure: API Gateways, VPCs, PrivateLink, failover	Zero-Trust AI Perimeter: Private VPC model endpoints, air-gapped ERP connectivity	Kong / API Gateway, VPC, Cloudflare — Hybrid network topology.
+Track 3: Architecture
+	Software, Solution, Enterprise, Cloud Architect	P6 · Stage 19
+System Arch.	Multi-Tenancy Design Structures	Tenant Isolation: Silo, Bridge, and Pool (Row-Level Security) models	Cross-Tenant AI Isolation: Preventing vector leakage and noisy-neighbor token throttling	PostgreSQL RLS, Redis — Multi-tenant RLS + rate quotas.
+Track 3: Architecture
+	Software, Solution, Enterprise, Cloud Architect	P7 · Stage 20
+Multi-Cloud Arch.	Primary Cloud Architecture	Cloud Infrastructure: IAM trust boundaries, Serverless vs. Containers	Cloud AI Stack Design: Choosing managed AI services vs. container compute	AWS (Well-Architected) or Azure — Cloud reference architecture.
+Track 3: Architecture
+	Software, Solution, Enterprise, Cloud Architect	P7 · Stage 21
+Multi-Cloud Arch.	Multi-Cloud & Portability Architecture	Cloud-Agnostic Design: AWS/Azure/GCP parity, SDK Adapter isolation	Portable Enterprise AI: Deploying identical AI stacks inside any client's cloud	AWS, Azure, GCP, MinIO — Cloud-agnostic storage/secrets adapter.
+Track 4: AI & Security
+	AI Eng., ML Eng., Applied Scientist, AI Sec.	P8 · Stage 22
+Applied AI	Data Ingestion and Cleaning	ETL Data Pipelines: File parsing, schema normalization, deduplication	Unstructured RAG Prep: Layout-aware PDF chunking, metadata extraction, PII masking	pandas, Docling, Unstructured — Queue-driven PDF ETL pipeline.
+Track 4: AI & Security
+	AI Eng., ML Eng., Applied Scientist, AI Sec.	P8 · Stage 23
+Applied AI	Data Labeling & Active Learning	QA Data Curation: Ground-truth test data management	Human-in-the-Loop Data Flywheel: SME annotation, Cohen's Kappa, active learning	Label Studio, Argilla, Snorkel — SME annotation workflow.
+Track 4: AI & Security
+	AI Eng., ML Eng., Applied Scientist, AI Sec.	P8 · Stage 24
+Applied AI	LLM APIs and Structured Outputs	External API Integration: JSON schema contracts, deterministic parsing	Foundation Model Control: Tokenization, system prompts, guaranteed Pydantic outputs	OpenAI API, Anthropic API, Instructor — JSON ticket classifier.
+Track 4: AI & Security
+	AI Eng., ML Eng., Applied Scientist, AI Sec.	P8 · Stage 25
+Applied AI	Vector Embeddings and Search	Search & Indexing: Full-text keyword indexing (BM25), query ranking	Hybrid Semantic Retrieval: Dense embeddings, HNSW indexing, cross-encoder reranking	pgvector, Qdrant, Cohere Rerank — Hybrid search with citations.
+Track 4: AI & Security
+	AI Eng., ML Eng., Applied Scientist, AI Sec.	P8 · Stage 26
+Applied AI	Tool Calling and MCP Servers	RPC & Service Contracts: JSON-RPC interfaces, permissioned API execution	Agentic Context & Actions: Model Context Protocol (MCP) servers for live DB/API access	MCP Python SDK, JSON-RPC — Local MCP server over domain services.
+Track 4: AI & Security
+	AI Eng., ML Eng., Applied Scientist, AI Sec.	P8 · Stage 27
+Applied AI	Stateful Agent Workflows	Workflow Orchestration: Finite state machines, durable execution checkpoints	Autonomous Agent Loops: Cyclic graphs, conditional routing, HITL approval interrupts	LangGraph — Multi-step research & SQL agent with HITL pause.
+Track 4: AI & Security
+	AI Eng., ML Eng., Applied Scientist, AI Sec.	P8 · Stage 28
+Applied AI	AI Architecture (System-Level)	Solution Architecture: Trade-off analysis across system components	Compound AI Topology: RAG vs. Fine-Tuning vs. Long-Context, Supervisor swarms, GraphRAG	Mermaid, LangGraph, Neo4j — AI Architecture Decision Record.
+Track 4: AI & Security
+	AI Eng., ML Eng., Applied Scientist, AI Sec.	P8 · Stage 29
+Applied AI	Fine-Tuning & Model Customization	Component Optimization: Domain-specific specialization	Model Adaptation: LoRA/QLoRA fine-tuning, DPO alignment, synthetic data training	Hugging Face PEFT, Unsloth — Fine-tuned domain extraction model.
+Track 4: AI & Security
+	AI Eng., ML Eng., Applied Scientist, AI Sec.	P9 · Stage 30
+Rapid Prototyping	Zero-to-One Rapid Prototyping Sprints	Agile Prototyping: Time-boxed spikes, MVP scope cutting	Spec-Driven AI Sprints: 48-hour client POCs using intent.md, CLAUDE.md, and AI IDEs	Cursor, Claude Code, SQLite, FastAPI — 48-hr end-to-end POC.
+Track 4: AI & Security
+	AI Eng., ML Eng., Applied Scientist, AI Sec.	P10 · Stage 31
+Multimodal AI	Real-Time Multimodal & Voice AI	Real-Time Streaming: Full-duplex WebSockets/WebRTC low-latency transport	Sub-500ms Voice & Vision Agents: Streaming STT/TTS, barge-in interruption, vision parsing	LiveKit / Pipecat, Deepgram, WebSockets — Real-time voice agent.
+Track 4: AI & Security
+	AI Eng., ML Eng., Applied Scientist, AI Sec.	P11 · Stage 32
+Verification	Automated Testing and Evals	Quality Assurance (QA): Unit, integration (Testcontainers), regression CI gates	Continuous AI Evals: Golden Q&A datasets, RAGAS faithfulness/recall, LLM-as-a-Judge	Pytest, Testcontainers, RAGAS, LangSmith — 50-case CI eval suite.
+Track 4: AI & Security
+	AI Eng., ML Eng., Applied Scientist, AI Sec.	P12 · Stage 33
+Resilience	Caching and Fault Tolerance	Reliability Engineering: Cache-aside, rate limits, retries, circuit breakers	Inference Resilience: Vector semantic caching, token rate limits, multi-model fallback	Redis, Tenacity — Semantic cache Decorator + fallback routing.
+Track 4: AI & Security
+	AI Eng., ML Eng., Applied Scientist, AI Sec.	P13 · Stage 34
+Security & Gov.	Data Governance & Compliance	InfoSec & Compliance: KMS envelope encryption, audit trails, GDPR/HIPAA	AI Data Privacy: Pre-LLM PII tokenization vaults, Zero-Data-Retention (ZDR) headers	AWS KMS, Azure Key Vault, Presidio — PII vault + audit log.
+Track 4: AI & Security
+	AI Eng., ML Eng., Applied Scientist, AI Sec.	P13 · Stage 35
+Security & Gov.	Authentication and RBAC	Identity & Access (IAM): OAuth2/JWT, SSO/SAML federation	Permission-Aware RAG & Guardrails: Document-level vector ACLs, input/output shields	OAuth2, JWT, NeMo Guardrails — Role-filtered pgvector search.
+Track 4: AI & Security
+	AI Eng., ML Eng., Applied Scientist, AI Sec.	P13 · Stage 36
+Security & Gov.	AI Red-Teaming & Adversarial Security	Penetration Testing: OWASP Top 10 security audits	Adversarial AI Defense: Jailbreak probes, indirect RAG prompt injection, tool escalation tests	Garak, PyRIT, Promptfoo — Automated LLM red-team audit suite.
+Track 5: Ops & FinOps
+	DevOps, Platform, MLOps, SRE, FinOps Eng.	P14 · Stage 37
+Cloud Deployment	Docker Containerization	Packaging & Build: Multi-stage Dockerfiles, docker-compose networking	Reproducible AI Environments: Packaging app, pgvector, Redis, and Kafka locally	Docker, Docker Compose — Full multi-service compose stack.
+Track 5: Ops & FinOps
+	DevOps, Platform, MLOps, SRE, FinOps Eng.	P14 · Stage 38
+Cloud Deployment	Multi-Cloud Kubernetes	Container Orchestration: Pods, Services, Ingress, HPA, Helm across EKS/AKS/GKE	GPU & Inference Orchestration: GPU node pools, autoscaling model/agent workers	Kubernetes, Helm — Portable Helm charts + HPA autoscaling.
+Track 5: Ops & FinOps
+	DevOps, Platform, MLOps, SRE, FinOps Eng.	P14 · Stage 39
+Cloud Deployment	Multi-Cloud IaC and CI/CD	Infrastructure & Release: Modular Terraform, OIDC auth, automated CI/CD	Automated Eval-Gated CD: Blocking deployments when RAGAS accuracy drops in CI	Terraform / OpenTofu, GitHub Actions — Multi-cloud IaC + CI/CD.
+Track 5: Ops & FinOps
+	DevOps, Platform, MLOps, SRE, FinOps Eng.	P14 · Stage 40
+Cloud Deployment	Multi-Cloud AI Deployment Structures	Hybrid Deployment Topologies: Private VPC endpoints, air-gapped networks	Enterprise Model Serving: Bedrock/Azure/Vertex endpoints, vLLM GPU clusters, AI Gateways	Bedrock, Azure OpenAI, Vertex AI, vLLM, LiteLLM — AI Gateway.
+Track 5: Ops & FinOps
+	DevOps, Platform, MLOps, SRE, FinOps Eng.	P15 · Stage 41
+Rollouts	Shadow Mode & Progressive Rollouts	Release Management: Feature flags, canary traffic splitting, UAT sign-off	Risk-Free AI Validation: Silent shadow mode running AI alongside human operators	LaunchDarkly / Unleash, Argo Rollouts — Shadow traffic splitter.
+Track 5: Ops & FinOps
+	DevOps, Platform, MLOps, SRE, FinOps Eng.	P16 · Stage 42
+FinOps	AI FinOps & Unit Economics	Cloud Cost Optimization: Resource right-sizing, reserved capacity	Token Economics: Model cascading (small-to-frontier), prefix caching, Batch APIs	LiteLLM, Redis, SQL — Model router cutting token spend by 60%.
+Track 5: Ops & FinOps
+	DevOps, Platform, MLOps, SRE, FinOps Eng.	P17 · Stage 43
+Observability	Production Observability	APM & SRE Monitoring: Distributed traces, latency SLAs, error alerting	AIOps & Drift Telemetry: Span-level agent traces, token cost-per-query, hallucination drift	OpenTelemetry, Grafana, Prometheus — End-to-end OTel dashboard.
+Track 6: FDE Field
+	Forward Deployed Eng., Solutions Eng., Field CTO	P18 · Stage 44
+Client Execution	FDE Customer Discovery & Scoping	Requirements Engineering: Stakeholder interviews, legacy ERP mapping, SLAs	AI Feasibility & Intent Specs: LLM vs. rules fit, ROI modeling, machine-readable intent.md	Miro, Notion, Claude Code, ADRs — Discovery & architecture brief.
+Track 6: FDE Field
+	Forward Deployed Eng., Solutions Eng., Field CTO	P19 · Stage 45
+Communication	Executive Storytelling & Change Management	Stakeholder Management: Scope-creep pushback, executive status reporting	AI Adoption & Trust: Translating evals/ROI for C-suite, overcoming floor resistance	Slide Decks, Demo Scripts — Recorded 10-min executive ROI pitch.
+Track 6: FDE Field
+	Forward Deployed Eng., Solutions Eng., Field CTO	P20 · Stage 46
+Productization	Handover & Core Productization	Operations Handover: Runbooks, sustaining team training	Field-to-Product Loop: Generalizing custom client connectors into core platform RFCs	Confluence, Swagger, RFCs — Ops runbook + Core Product RFC.
+
+If you'd like, tell me:
+• Which Stages (1 to 46) you want to mark as already completed
+• Your target prep timeframe (such as 6 weeks or 10 weeks)
+I can build a custom gap-only weekly execution schedule tailored to your current experience.
+[Timestamp: 2026/12/16 01:47:36]
+
+**ai**: Added the detailed reference table to [[FDERoleResponsibility]] under the section **“FDE Syllabus by Track, Job Roles, SDLC & AI-SDLC”**.
+
+- All **46 stages** (P1 · Stage 1 → P20 · Stage 46) with columns: **Track · Job Roles · Phase & Stage · Focus Area · SDLC Alignment · AI-SDLC Alignment · Core Technologies & Deliverable**.
+- Track and Job Roles are shown once at the start of each track group (repeated cells left blank, matching how you like the phase column), covering Track 1 Foundations → Track 6 FDE Field.
+- Verified: 46 stage rows, none missing or duplicated, every row has the full 7 columns.
+- Added a note above the table: its stage numbers follow the sequential P1–P20 order and can differ from the global stage numbers used in the syllabus files (it numbers Frontend as Stage 12 and shifts the rest by one).
+
+Nothing is committed yet.
+<!-- copilot-message {"tools":["edit (edit): FDE/FDERoleResponsibility.md","@' import re p = 'FDE/FDERoleResponsibility.md' lines = open(p, encoding='utf-8').read().split('\\n') rows = [l for l in lines if l.startswith('|')] data = [l for l in rows if not re.match(r'^\\|[\\s\\-:|]+\\|$', l) and not l.startswith('| Track')] bad = [(i+1, l.count('|')-1) for i, l in enumerate(lines) if l.startswith('|') and l.count('|')-1 != 7] print('table lines:', len(rows), 'data rows:', len(data)) print('rows with wrong column count:', bad[:5], len(bad)) stages = [re.search(r'Stage (\\d+)', l).group(1) for l in data if 'Stage' in l] print('stage labels:', len(stages), 'first', stages[:3], 'last', stages[-3:]) '@ | python - (execute)","@' import re p = 'FDE/FDERoleResponsibility.md' t = open(p, encoding='utf-8').read() sec = t.split('## FDE Syllabus by Track')[1].split('## Related')[0] lines = sec.split('\\n') rows = [l for l in lines if l.startswith('|')] print('all table lines:', len(rows)) bad = [(i+1, l.count('|')-1) for i, l in enumerate(lines) if l.startswith('|') and l.count('|')-1 != 7] print('wrong col count:', len(bad), bad[:5]) stages = [int(m.group(1)) for l in rows for m in [re.search(r'Stage (\\d+)', l)] if m] print('stage rows:', len(stages)) print('missing stages:', sorted(set(range(1,47)) - set(stages))) print('dupes:', [s for s in set(stages) if stages.count(s) \u003e 1]) '@ | python - (execute)"]} -->
+[Timestamp: 2026/12/16 01:47:36]
+
+**user**: create each phasewise folder in FDE and move the relevant files to that phase folder from the FDE folder
+[Timestamp: 2026/12/16 01:50:54]
+
+**ai**: Created the 20 phase folders under `FDE/` and moved the topic notes into them (92 files moved).
+
+**Layout:**
+
+| Folder | Files | Examples |
+|---|---|---|
+| Phase1 | 11 | Python, JavaScript, TypeScript, Data Structure, Algorithmic complexity, Design Patterns |
+| Phase2 | 0 | (database notes live in the SQL folder, which was empty) |
+| Phase3 | 8 | API, API Types, REST, Public/Partner/Internal/Composite APIs |
+| Phase4 | 2 | WebSocket, SSE |
+| Phase5 | 4 | GraphQL, gRPC, Webhook, SOAP |
+| Phase6 | 15 | System Design, Software Architecture, Microservices + all its sub-notes |
+| Phase7 | 7 | Cloud, Multi-Cloud, Cloud Providers, AWS, Azure, GCP |
+| Phase8 | 32 | All AI notes (AI, LLM, RAG, agents, ML, NLP, MLOps, DataOps…) |
+| Phase14 | 7 | DevOps, DevSecOps, GitOps, SysOps, CloudOps, Docker folder |
+| Phase16 | 2 | FinOps, BizOps |
+| Phase17 | 2 | AIOps, NetOps |
+| Phase9–13, 15, 18–20 | 0 | created empty, ready for notes |
+
+**Kept at the `FDE/` root:** the index (`README.md`), the role pages (FDE, FDE Role & Responsibilities, Software/Product/Solution/Platform Engineer) and the nested `Typescript` vault folder.
+
+**Link updates:** all Markdown links across the vault were rewritten to the new paths (238 link fixes in 66+ files). Verification found **0 broken links** except the four `.html` role links, which don't exist locally by design (they resolve on the published GitHub Pages site).
+
+A backup of the previous `FDE/` layout is in `%TEMP%\FDE.backup`. Nothing is committed yet.
+<!-- copilot-message {"tools":["Get-ChildItem \"FDE\" | Select-Object Mode, Name | Format-Table -AutoSize; \"count: \" + (Get-ChildItem \"FDE\" -File).Count (execute)","foreach ($d in \"Docker\",\"javascript\",\"python\",\"SQL\",\"Typescript\") { \"[$d]\"; Get-ChildItem \"FDE/$d\" -Recurse -File | Select-Object -First 5 FullName, Length } (execute)","Copy-Item \"FDE\" \"$env:TEMP/FDE.backup\" -Recurse -Force; \"backup ok\"; (Get-ChildItem \"$env:TEMP/FDE.backup\" -Recurse -File | Measure-Object).Count (execute)","write (edit): _tmp_phase_folders.py","python _tmp_phase_folders.py; if ($LASTEXITCODE -eq 0) { Remove-Item _tmp_phase_folders.py -Force } (execute)","@' import re, glob, os, urllib.parse files = [p for p in glob.glob('**/*.md', recursive=True) if not re.match(r'^(quartz|copilot|node_modules|\\.obsidian|\\.trash|\\.claude|\\.opencode)', p)] bad = {} for p in files: t = open(p, encoding='utf-8').read() for m in re.finditer(r'\\[([^\\]]*)\\]\\(([^)]+)\\)', t): u = urllib.parse.unquote(m.group(2)) if u.startswith(('http', '#', 'mailto')) or not u: continue path = u.split('#')[0] target = os.path.normpath(os.path.join(os.path.dirname(p), path)) if not os.path.exists(target): bad.setdefault(m.group(2), []).append(p) print('broken targets:', len(bad)) for k, v in sorted(bad.items(), key=lambda x: -len(x[1]))[:15]: print(f'{k} -\u003e {len(v)} (e.g. {v[0]})') '@ | python - (execute)","write (edit): _tmp_fix_links2.py","python _tmp_fix_links2.py; if ($LASTEXITCODE -eq 0) { Remove-Item _tmp_fix_links2.py -Force } (execute)","Get-ChildItem \"FDE\" -Directory | ForEach-Object { $n = (Get-ChildItem $_.FullName -File | Measure-Object).Count; \"$($_.Name): $n files\" }; \"--- root files ---\"; (Get-ChildItem \"FDE\" -File).Name (execute)","1..20 | ForEach-Object { New-Item -ItemType Directory -Path \"FDE/Phase$_\" -Force | Out-Null }; Get-ChildItem \"FDE\" -Directory | Where-Object { $_.Name -match '^Phase\\d+$' } | Sort-Object { [int]($_.Name -replace 'Phase','') } | ForEach-Object { \"$($_.Name): $((Get-ChildItem $_.FullName -File | Measure-Object).Count) files\" } (execute)"]} -->
+[Timestamp: 2026/12/16 01:50:54]
+
+**user**: move the files to relevant phase folder properly one by one
+[Timestamp: 2026/12/16 01:57:19]
+
+**ai**: 
+<!-- copilot-message {"tools":["write (edit): _tmp_move2.py","python _tmp_move2.py; if ($LASTEXITCODE -eq 0) { Remove-Item _tmp_move2.py -Force } (execute)","@' import re, glob, os, urllib.parse files = [p for p in glob.glob('**/*.md', recursive=True) if not re.match(r'^(quartz|copilot|node_modules|\\.obsidian|\\.trash|\\.claude|\\.opencode)', p)] bad = {} for p in files: t = open(p, encoding='utf-8').read() for m in re.finditer(r'\\[([^\\]]*)\\]\\(([^)]+)\\)', t): u = urllib.parse.unquote(m.group(2)) if u.startswith(('http', '#', 'mailto')) or not u: continue target = os.path.normpath(os.path.join(os.path.dirname(p), u.split('#')[0])) if not os.path.exists(target): bad.setdefault(m.group(2), []).append(p) print('broken md links:', len(bad)) for k, v in sorted(bad.items(), key=lambda x: -len(x[1]))[:10]: print(f' {k} -\u003e {len(v)}') # wikilinks with paths wl = {} for p in files: for m in re.finditer(r'\\[\\[([^\\]|]+)', open(p, encoding='utf-8').read()): t = m.group(1).strip() if '/' in t: wl.setdefault(t, []).append(p) print('path wikilinks:', len(wl)) for k, v in list(wl.items())[:10]: print(' ', k, '-\u003e', len(v)) '@ | python - (execute)","write (edit): _tmp_fix_links3.py","python _tmp_fix_links3.py; if ($LASTEXITCODE -eq 0) { Remove-Item _tmp_fix_links3.py -Force } (execute)","@' import re, glob, os, urllib.parse files = [p for p in glob.glob('**/*.md', recursive=True) if not re.match(r'^(quartz|copilot|node_modules|\\.obsidian|\\.trash|\\.claude|\\.opencode)', p)] bad = {} for p in files: t = open(p, encoding='utf-8').read() for m in re.finditer(r'\\[([^\\]]*)\\]\\(([^)]+)\\)', t): u = urllib.parse.unquote(m.group(2)) if u.startswith(('http', '#', 'mailto')) or not u: continue target = os.path.normpath(os.path.join(os.path.dirname(p), u.split('#')[0])) if not os.path.exists(target): bad.setdefault(m.group(2), []).append(p) print('broken md links:', len(bad)) for k, v in sorted(bad.items(), key=lambda x: -len(x[1]))[:12]: print(f' {k} -\u003e {len(v)} (e.g. {v[0]})') '@ | python - (execute)"]} -->
+[Timestamp: 2026/12/16 01:57:19]
+
+**user**: i will do it manually
+[Timestamp: 2026/12/16 01:59:59]
+
+**ai**: Understood — I'll leave the rest to you.
+
+Current state, so you know where things stand:
+
+- `FDE/` is organized into `Phase1` … `Phase20` folders, with the topic notes moved in (92+ files), and `FDE/syllabus/` still holds `Phase1.md` … `Phase20.md`.
+- Markdown links were rewritten to the new paths in several passes. I was in the middle of a final link check when you took over, so a few links may still need a manual look.
+- A backup of the original layout is at `%TEMP%\FDE.backup` if you need to compare or restore anything.
+- Nothing from this reorganization is committed yet, so `git status` will show all of it as pending changes.
+
+If you want, once you've finished I can run a final broken-link check or help you commit/push.
+[Timestamp: 2026/12/16 01:59:59]
+
+**user**: below content fix as per github pages propelry and also the Heading should be proper 
+
+Here is the updated 46-stage Forward Deployed Engineer (FDE) Master Syllabus with sequential Tracks in their own column and Job Roles separated into an adjacent column, alongside the side-by-side SDLC and AI-SDLC columns.
+
+Master FDE Syllabus: Sequential Tracks, Job Roles, SDLC & AI-SDLC
+
+
+Track	Job Roles	Phase & Stage	Singular Focus Area	SDLC Alignment	AI-SDLC Alignment	Core Technologies & Deliverable
+Track 1: Foundations
+	Software Engineer, Data Engineer, DB Developer	P1 · Stage 1
+Core Foundations	Terminal and Version Control	Environment & SCM Setup: Repo branching, SSH, CI branch protection	Agentic Repo Setup: Versioned specs (intent.md), repo rules (CLAUDE.md)	Linux CLI, Bash, Git, GitHub — Multi-branch repo setup.
+Track 1: Foundations
+	Software Engineer, Data Engineer, DB Developer	P1 · Stage 2
+Core Foundations	Core Python Programming	Implementation: OOP, async/await, type hints, data validation	Agent Runtime Base: Async tool execution, Pydantic structured schemas	Python 3.12+, pydantic, uv — Async CLI JSON parser.
+Track 1: Foundations
+	Software Engineer, Data Engineer, DB Developer	P1 · Stage 3
+Core Foundations	DSA and Live Debugging	Coding & Maintenance: Algorithmic efficiency, memory/CPU profiling	Pipeline Forensics: Debugging async agent loops, token/memory leaks	cProfile, pdb, LeetCode — 30 DSA problems + live bug patch.
+Track 1: Foundations
+	Software Engineer, Data Engineer, DB Developer	P1 · Stage 4
+Core Foundations	Coding Principles	Low-Level Design: SOLID, DRY, KISS, Separation of Concerns	Modular AI Code: Decoupling prompts, tools, and business rules via Protocol	Python abc, Protocol, typing — SOLID parser refactor.
+Track 1: Foundations
+	Software Engineer, Data Engineer, DB Developer	P1 · Stage 5
+Core Foundations	Coding Design Patterns	Design Patterns: Strategy, Factory, Adapter, Repository, DI	Pluggable AI Abstractions: Multi-LLM Strategy, Vector Repository, Cache Decorator	abc, dependency-injector — Pluggable storage/parser layer.
+Track 1: Foundations
+	Software Engineer, Data Engineer, DB Developer	P2 · Stage 6
+Database Eng.	Relational SQL	Data Layer: Joins, CTEs, window functions, query plan tuning	Metadata & Telemetry Queries: Pre-filtering ACLs, token/cost SQL analytics	SQL — 15 analytical reporting SQL queries.
+Track 1: Foundations
+	Software Engineer, Data Engineer, DB Developer	P2 · Stage 7
+Database Eng.	PostgreSQL Database Design	Database Design: 3NF schemas, B-tree/GIN indexes, ACID, migrations	Unified Operational + Vector Store: Hybrid relational + pgvector state tables	PostgreSQL, Alembic — Multi-tenant schema + migrations.
+Track 1: Foundations
+	Software Engineer, Data Engineer, DB Developer	P2 · Stage 8
+Database Eng.	Database Types and Selection	Data Architecture: CAP theorem, RDBMS vs. Document, KV, Columnar	AI Memory & Retrieval Stores: Vector DBs, GraphRAG stores, Redis semantic cache	PostgreSQL, MongoDB, Redis, Neo4j, ClickHouse — Polyglot ADR.
+Track 2: App Dev
+	Backend, Frontend, Full-Stack, Integration Eng.	P3 · Stage 9
+Backend Eng.	Software Design (LLD)	Detailed Design: DDD aggregates, DTOs, domain exception hierarchies	Agent Domain Modeling: State objects, tool input/output DTO contracts	Python, UML / Mermaid — LLD doc + Domain/Repository layer.
+Track 2: App Dev
+	Backend, Frontend, Full-Stack, Integration Eng.	P3 · Stage 10
+Backend Eng.	Backend Enterprise Patterns	Service Layer: Unit of Work, Outbox, Idempotency keys, CQRS	Reliable Agent Actions: Idempotent tool calls, transactional state checkpoints	Python, SQLAlchemy, PostgreSQL — Unit of Work + Outbox table.
+Track 2: App Dev
+	Backend, Frontend, Full-Stack, Integration Eng.	P3 · Stage 11
+Backend Eng.	RESTful Backend APIs	API Implementation: REST routing, middleware, OpenAPI/Swagger	AI Service Endpoints: Streaming SSE endpoints, OpenAPI specs for tool calling	FastAPI, Uvicorn, Postman — CRUD REST API + Swagger docs.
+Track 2: App Dev
+	Backend, Frontend, Full-Stack, Integration Eng.	P4 · Stage 12
+Frontend Eng.	Interactive Frontend UI	UI Implementation: Component state, REST integration, responsive tables	Generative & Agentic UI: Token SSE streaming, reasoning traces, source citations	React + TypeScript or Streamlit — Streaming citation web UI.
+Track 2: App Dev
+	Backend, Frontend, Full-Stack, Integration Eng.	P5 · Stage 13
+Legacy Integration	Legacy & Enterprise Integration	System Integration: GraphQL, gRPC, SOAP/XML, SFTP, Anti-Corruption Layer	Enterprise Context Connectors: Feeding legacy ERP/CRM data into RAG & MCP tools	Strawberry, gRPC, Paramiko, XML — ACL legacy adapter.
+Track 3: Architecture
+	Software, Solution, Enterprise, Cloud Architect	P6 · Stage 14
+System Arch.	Software Architecture (App HLD)	Application Architecture: Hexagonal (Ports & Adapters), Clean Architecture	Framework-Agnostic AI Core: Isolating domain logic from LangGraph/LLM SDKs	Mermaid, Eraser.io, FastAPI — Hexagonal backend refactor.
+Track 3: Architecture
+	Software, Solution, Enterprise, Cloud Architect	P6 · Stage 15
+System Arch.	Distributed System Design	Scalability Design: Load balancing, replication, sharding, backpressure	High-Throughput Inference Scale: Queueing long agent runs, read-replica vector search	Nginx, HAProxy, Postgres Replicas — 10k req/s scaling plan.
+Track 3: Architecture
+	Software, Solution, Enterprise, Cloud Architect	P6 · Stage 16
+System Arch.	Microservices Architecture	Service Decomposition: Bounded contexts, Database-per-Service, Saga pattern	Decoupled AI Services: Separating async ingestion workers from real-time inference APIs	FastAPI, OpenAPI, Consul / Envoy — Split ingestion/query services.
+Track 3: Architecture
+	Software, Solution, Enterprise, Cloud Architect	P6 · Stage 17
+System Arch.	Event-Driven Messaging	Async Integration: Kafka/RabbitMQ topics, consumer groups, DLQs	Real-Time Knowledge Sync: Event-driven document re-indexing on source updates	Apache Kafka or RabbitMQ — Outbox-to-Kafka event pipeline.
+Track 3: Architecture
+	Software, Solution, Enterprise, Cloud Architect	P6 · Stage 18
+System Arch.	Enterprise System Architecture	Network & Infrastructure: API Gateways, VPCs, PrivateLink, failover	Zero-Trust AI Perimeter: Private VPC model endpoints, air-gapped ERP connectivity	Kong / API Gateway, VPC, Cloudflare — Hybrid network topology.
+Track 3: Architecture
+	Software, Solution, Enterprise, Cloud Architect	P6 · Stage 19
+System Arch.	Multi-Tenancy Design Structures	Tenant Isolation: Silo, Bridge, and Pool (Row-Level Security) models	Cross-Tenant AI Isolation: Preventing vector leakage and noisy-neighbor token throttling	PostgreSQL RLS, Redis — Multi-tenant RLS + rate quotas.
+Track 3: Architecture
+	Software, Solution, Enterprise, Cloud Architect	P7 · Stage 20
+Multi-Cloud Arch.	Primary Cloud Architecture	Cloud Infrastructure: IAM trust boundaries, Serverless vs. Containers	Cloud AI Stack Design: Choosing managed AI services vs. container compute	AWS (Well-Architected) or Azure — Cloud reference architecture.
+Track 3: Architecture
+	Software, Solution, Enterprise, Cloud Architect	P7 · Stage 21
+Multi-Cloud Arch.	Multi-Cloud & Portability Architecture	Cloud-Agnostic Design: AWS/Azure/GCP parity, SDK Adapter isolation	Portable Enterprise AI: Deploying identical AI stacks inside any client's cloud	AWS, Azure, GCP, MinIO — Cloud-agnostic storage/secrets adapter.
+Track 4: AI & Security
+	AI Eng., ML Eng., Applied Scientist, AI Sec.	P8 · Stage 22
+Applied AI	Data Ingestion and Cleaning	ETL Data Pipelines: File parsing, schema normalization, deduplication	Unstructured RAG Prep: Layout-aware PDF chunking, metadata extraction, PII masking	pandas, Docling, Unstructured — Queue-driven PDF ETL pipeline.
+Track 4: AI & Security
+	AI Eng., ML Eng., Applied Scientist, AI Sec.	P8 · Stage 23
+Applied AI	Data Labeling & Active Learning	QA Data Curation: Ground-truth test data management	Human-in-the-Loop Data Flywheel: SME annotation, Cohen's Kappa, active learning	Label Studio, Argilla, Snorkel — SME annotation workflow.
+Track 4: AI & Security
+	AI Eng., ML Eng., Applied Scientist, AI Sec.	P8 · Stage 24
+Applied AI	LLM APIs and Structured Outputs	External API Integration: JSON schema contracts, deterministic parsing	Foundation Model Control: Tokenization, system prompts, guaranteed Pydantic outputs	OpenAI API, Anthropic API, Instructor — JSON ticket classifier.
+Track 4: AI & Security
+	AI Eng., ML Eng., Applied Scientist, AI Sec.	P8 · Stage 25
+Applied AI	Vector Embeddings and Search	Search & Indexing: Full-text keyword indexing (BM25), query ranking	Hybrid Semantic Retrieval: Dense embeddings, HNSW indexing, cross-encoder reranking	pgvector, Qdrant, Cohere Rerank — Hybrid search with citations.
+Track 4: AI & Security
+	AI Eng., ML Eng., Applied Scientist, AI Sec.	P8 · Stage 26
+Applied AI	Tool Calling and MCP Servers	RPC & Service Contracts: JSON-RPC interfaces, permissioned API execution	Agentic Context & Actions: Model Context Protocol (MCP) servers for live DB/API access	MCP Python SDK, JSON-RPC — Local MCP server over domain services.
+Track 4: AI & Security
+	AI Eng., ML Eng., Applied Scientist, AI Sec.	P8 · Stage 27
+Applied AI	Stateful Agent Workflows	Workflow Orchestration: Finite state machines, durable execution checkpoints	Autonomous Agent Loops: Cyclic graphs, conditional routing, HITL approval interrupts	LangGraph — Multi-step research & SQL agent with HITL pause.
+Track 4: AI & Security
+	AI Eng., ML Eng., Applied Scientist, AI Sec.	P8 · Stage 28
+Applied AI	AI Architecture (System-Level)	Solution Architecture: Trade-off analysis across system components	Compound AI Topology: RAG vs. Fine-Tuning vs. Long-Context, Supervisor swarms, GraphRAG	Mermaid, LangGraph, Neo4j — AI Architecture Decision Record.
+Track 4: AI & Security
+	AI Eng., ML Eng., Applied Scientist, AI Sec.	P8 · Stage 29
+Applied AI	Fine-Tuning & Model Customization	Component Optimization: Domain-specific specialization	Model Adaptation: LoRA/QLoRA fine-tuning, DPO alignment, synthetic data training	Hugging Face PEFT, Unsloth — Fine-tuned domain extraction model.
+Track 4: AI & Security
+	AI Eng., ML Eng., Applied Scientist, AI Sec.	P9 · Stage 30
+Rapid Prototyping	Zero-to-One Rapid Prototyping Sprints	Agile Prototyping: Time-boxed spikes, MVP scope cutting	Spec-Driven AI Sprints: 48-hour client POCs using intent.md, CLAUDE.md, and AI IDEs	Cursor, Claude Code, SQLite, FastAPI — 48-hr end-to-end POC.
+Track 4: AI & Security
+	AI Eng., ML Eng., Applied Scientist, AI Sec.	P10 · Stage 31
+Multimodal AI	Real-Time Multimodal & Voice AI	Real-Time Streaming: Full-duplex WebSockets/WebRTC low-latency transport	Sub-500ms Voice & Vision Agents: Streaming STT/TTS, barge-in interruption, vision parsing	LiveKit / Pipecat, Deepgram, WebSockets — Real-time voice agent.
+Track 4: AI & Security
+	AI Eng., ML Eng., Applied Scientist, AI Sec.	P11 · Stage 32
+Verification	Automated Testing and Evals	Quality Assurance (QA): Unit, integration (Testcontainers), regression CI gates	Continuous AI Evals: Golden Q&A datasets, RAGAS faithfulness/recall, LLM-as-a-Judge	Pytest, Testcontainers, RAGAS, LangSmith — 50-case CI eval suite.
+Track 4: AI & Security
+	AI Eng., ML Eng., Applied Scientist, AI Sec.	P12 · Stage 33
+Resilience	Caching and Fault Tolerance	Reliability Engineering: Cache-aside, rate limits, retries, circuit breakers	Inference Resilience: Vector semantic caching, token rate limits, multi-model fallback	Redis, Tenacity — Semantic cache Decorator + fallback routing.
+Track 4: AI & Security
+	AI Eng., ML Eng., Applied Scientist, AI Sec.	P13 · Stage 34
+Security & Gov.	Data Governance & Compliance	InfoSec & Compliance: KMS envelope encryption, audit trails, GDPR/HIPAA	AI Data Privacy: Pre-LLM PII tokenization vaults, Zero-Data-Retention (ZDR) headers	AWS KMS, Azure Key Vault, Presidio — PII vault + audit log.
+Track 4: AI & Security
+	AI Eng., ML Eng., Applied Scientist, AI Sec.	P13 · Stage 35
+Security & Gov.	Authentication and RBAC	Identity & Access (IAM): OAuth2/JWT, SSO/SAML federation	Permission-Aware RAG & Guardrails: Document-level vector ACLs, input/output shields	OAuth2, JWT, NeMo Guardrails — Role-filtered pgvector search.
+Track 4: AI & Security
+	AI Eng., ML Eng., Applied Scientist, AI Sec.	P13 · Stage 36
+Security & Gov.	AI Red-Teaming & Adversarial Security	Penetration Testing: OWASP Top 10 security audits	Adversarial AI Defense: Jailbreak probes, indirect RAG prompt injection, tool escalation tests	Garak, PyRIT, Promptfoo — Automated LLM red-team audit suite.
+Track 5: Ops & FinOps
+	DevOps, Platform, MLOps, SRE, FinOps Eng.	P14 · Stage 37
+Cloud Deployment	Docker Containerization	Packaging & Build: Multi-stage Dockerfiles, docker-compose networking	Reproducible AI Environments: Packaging app, pgvector, Redis, and Kafka locally	Docker, Docker Compose — Full multi-service compose stack.
+Track 5: Ops & FinOps
+	DevOps, Platform, MLOps, SRE, FinOps Eng.	P14 · Stage 38
+Cloud Deployment	Multi-Cloud Kubernetes	Container Orchestration: Pods, Services, Ingress, HPA, Helm across EKS/AKS/GKE	GPU & Inference Orchestration: GPU node pools, autoscaling model/agent workers	Kubernetes, Helm — Portable Helm charts + HPA autoscaling.
+Track 5: Ops & FinOps
+	DevOps, Platform, MLOps, SRE, FinOps Eng.	P14 · Stage 39
+Cloud Deployment	Multi-Cloud IaC and CI/CD	Infrastructure & Release: Modular Terraform, OIDC auth, automated CI/CD	Automated Eval-Gated CD: Blocking deployments when RAGAS accuracy drops in CI	Terraform / OpenTofu, GitHub Actions — Multi-cloud IaC + CI/CD.
+Track 5: Ops & FinOps
+	DevOps, Platform, MLOps, SRE, FinOps Eng.	P14 · Stage 40
+Cloud Deployment	Multi-Cloud AI Deployment Structures	Hybrid Deployment Topologies: Private VPC endpoints, air-gapped networks	Enterprise Model Serving: Bedrock/Azure/Vertex endpoints, vLLM GPU clusters, AI Gateways	Bedrock, Azure OpenAI, Vertex AI, vLLM, LiteLLM — AI Gateway.
+Track 5: Ops & FinOps
+	DevOps, Platform, MLOps, SRE, FinOps Eng.	P15 · Stage 41
+Rollouts	Shadow Mode & Progressive Rollouts	Release Management: Feature flags, canary traffic splitting, UAT sign-off	Risk-Free AI Validation: Silent shadow mode running AI alongside human operators	LaunchDarkly / Unleash, Argo Rollouts — Shadow traffic splitter.
+Track 5: Ops & FinOps
+	DevOps, Platform, MLOps, SRE, FinOps Eng.	P16 · Stage 42
+FinOps	AI FinOps & Unit Economics	Cloud Cost Optimization: Resource right-sizing, reserved capacity	Token Economics: Model cascading (small-to-frontier), prefix caching, Batch APIs	LiteLLM, Redis, SQL — Model router cutting token spend by 60%.
+Track 5: Ops & FinOps
+	DevOps, Platform, MLOps, SRE, FinOps Eng.	P17 · Stage 43
+Observability	Production Observability	APM & SRE Monitoring: Distributed traces, latency SLAs, error alerting	AIOps & Drift Telemetry: Span-level agent traces, token cost-per-query, hallucination drift	OpenTelemetry, Grafana, Prometheus — End-to-end OTel dashboard.
+Track 6: FDE Field
+	Forward Deployed Eng., Solutions Eng., Field CTO	P18 · Stage 44
+Client Execution	FDE Customer Discovery & Scoping	Requirements Engineering: Stakeholder interviews, legacy ERP mapping, SLAs	AI Feasibility & Intent Specs: LLM vs. rules fit, ROI modeling, machine-readable intent.md	Miro, Notion, Claude Code, ADRs — Discovery & architecture brief.
+Track 6: FDE Field
+	Forward Deployed Eng., Solutions Eng., Field CTO	P19 · Stage 45
+Communication	Executive Storytelling & Change Management	Stakeholder Management: Scope-creep pushback, executive status reporting	AI Adoption & Trust: Translating evals/ROI for C-suite, overcoming floor resistance	Slide Decks, Demo Scripts — Recorded 10-min executive ROI pitch.
+Track 6: FDE Field
+	Forward Deployed Eng., Solutions Eng., Field CTO	P20 · Stage 46
+Productization	Handover & Core Productization	Operations Handover: Runbooks, sustaining team training	Field-to-Product Loop: Generalizing custom client connectors into core platform RFCs	Confluence, Swagger, RFCs — Ops runbook + Core Product RFC.
+
+If you'd like, tell me:
+• Which Stages (1 to 46) you want to mark as already completed
+• Your target prep timeframe (such as 6 weeks or 10 weeks)
+I can build a custom gap-only weekly execution schedule tailored to your current experience.
+[Timestamp: 2026/12/16 02:01:14]
+
+**ai**: Fixed the table in [[FDERoleResponsibility]] (`FDE/Phase18/FDERoleResponsibility.md`):
+
+- **Proper heading:** `## Master FDE Syllabus: Sequential Tracks, Job Roles, SDLC & AI-SDLC` (was the shorter "FDE Syllabus by Track…").
+- **Intro sentence** cleaned up to describe the side-by-side SDLC / AI-SDLC mapping.
+- **GitHub Pages–safe formatting verified:**
+  - Standard Markdown table (no raw tabs — the pasted version is tab/multi-line text, which GitHub renders badly)
+  - All 46 stage rows have exactly 7 columns
+  - Blank line before the table (required for GitHub/Obsidian to render it)
+  - `<br>` used inside cells for the multi-line "Phase & Stage" values, which GitHub supports
+  - Repeated Track / Job Roles cells left blank after the first row of each track
+
+The full table is intact: Track 1 Foundations → Track 6 FDE Field, all 46 stages with SDLC and AI-SDLC alignment columns.
+
+If you'd rather have this table on its own page (e.g. `FDESyllabusTracks.md`) instead of inside the role note, say so and I'll move it.
+<!-- copilot-message {"tools":["@' import re p = 'FDE/Phase18/FDERoleResponsibility.md' t = open(p, encoding='utf-8').read() i = t.find('## FDE Syllabus by Track') print(t[:i][-200:]) print('=====') print(t[i:i+600]) print('...') print(t[i:].split('\\n')[-8:]) '@ | python - (execute)","grep (search): FDE","edit (edit): FDE/Phase18/FDERoleResponsibility.md","@' import re p = 'FDE/Phase18/FDERoleResponsibility.md' t = open(p, encoding='utf-8').read() sec = t.split('## Master FDE Syllabus')[1].split('## Related')[0] lines = sec.split('\\n') print('tabs in section:', sum(l.count('\\t') for l in lines)) tbl = [l for l in lines if l.startswith('|')] print('table lines:', len(tbl)) print('bad column counts:', [(i, l.count('|')-1) for i, l in enumerate(tbl) if l.count('|')-1 != 7][:5]) # blank line before first table row i = next(i for i, l in enumerate(lines) if l.startswith('|')) print('line before table blank:', repr(lines[i-1])) print('heading:', t.split('\\n')[next(i for i,l in enumerate(t.split('\\n')) if l.startswith('## Master'))]) print('rows with Stage:', sum(1 for l in tbl if 'Stage' in l)) '@ | python - (execute)"]} -->
+[Timestamp: 2026/12/16 02:01:14]
+
+**user**: in the README.md file also create it properly
+[Timestamp: 2026/12/16 02:03:12]
+
+**ai**: 
+<!-- copilot-message {"tools":["@' role = open('FDE/Phase18/FDERoleResponsibility.md', encoding='utf-8').read() sec = role.split('## Master FDE Syllabus')[1].split('## Related')[0] sec = '## Master FDE Syllabus' + sec.rstrip() + '\\n' p = 'README.md' t = open(p, encoding='utf-8').read() if '## Master FDE Syllabus' in t: print('already present') else: idx = t.find('## Related') t = t[:idx] + sec + '\\n' + t[idx:] open(p, 'w', encoding='utf-8', newline='\\n').write(t) print('added') '@ | python - (execute)"]} -->
+[Timestamp: 2026/12/16 02:03:12]
+
+**user**: obsidian://open?vault=Obsidion_notes&file=README i was talking about this file
+[Timestamp: 2026/12/16 02:03:56]
+
+**ai**: Added the full table to [[README]] as well, properly formatted for GitHub Pages:
+
+- **Heading:** `## Master FDE Syllabus: Sequential Tracks, Job Roles, SDLC & AI-SDLC`
+- Short intro + a note that its stage numbers follow the sequential P1–P20 order.
+- The complete 46-stage table with columns: **Track · Job Roles · Phase & Stage · Focus Area · SDLC Alignment · AI-SDLC Alignment · Core Technologies & Deliverable**.
+- Verified: 46 stage rows, all rows have 7 columns, no tabs, blank line before the table (so GitHub/Obsidian render it as a table, not raw text).
+
+It sits just above the `## Related` section. The same table remains in [[FDERoleResponsibility]] (`FDE/Phase18/FDERoleResponsibility.md`). If you'd rather keep only one copy, I can replace the README one with a link to the other.
+<!-- copilot-message {"tools":["read (read): FDE/Phase18/FDERoleResponsibility.md","edit (edit): README.md","@' import re p = 'README.md' lines = open(p, encoding='utf-8').read().split('\\n') sec_start = next(i for i, l in enumerate(lines) if l.startswith('## Master FDE Syllabus')) sec_end = next(i for i in range(sec_start, len(lines)) if lines[i].startswith('## Related')) sec = lines[sec_start:sec_end] tbl = [l for l in sec if l.startswith('|')] print('table lines:', len(tbl)) print('bad columns:', [(i, l.count('|')-1) for i, l in enumerate(tbl) if l.count('|')-1 != 7][:5]) print('stage rows:', sum(1 for l in tbl if re.search(r'Stage \\d+', l))) print('tabs:', sum(l.count('\\t') for l in sec)) print('blank line before table:', repr(sec[tbl and sec.index(tbl[0])-1])) '@ | python - (execute)"]} -->
+[Timestamp: 2026/12/16 02:03:56]
+
+**user**: make the table github pages friendly
+[Timestamp: 2026/12/16 02:06:00]
+
+**ai**: Fixed the table you pasted into [[README]]:
+
+- **Proper heading:** `Master FDE Syllabus: ...` (plain text) → `## Master FDE Syllabus: Sequential Tracks, Job Roles, SDLC & AI-SDLC`
+- **GitHub-friendly formatting:**
+  - `****Track 1: Foundations****` (double bold, renders with literal asterisks) → `**Track 1: Foundations**`
+  - Collapsed stray multiple spaces (`**P1 · Stage 1**   · _Core Foundations_` → `**P1 · Stage 1** · _Core Foundations_`)
+  - Header row normalized to `| Track | Job Roles | ... |` with spaces
+  - No `<br>` tags, no tabs, blank line before the table
+- **Removed the duplicate copy** of the same table that had accumulated further down the file (near `## Related`), so there's now exactly one version.
+- **Verified:** 46 stage rows, all rows have 7 columns, no `****` left, single heading.
+
+The inline code formatting (e.g. `intent.md`, `pgvector`) and per-row Track/Job Roles values were kept as you wrote them.
+<!-- copilot-message {"tools":["edit (edit): README.md","@' t = open('README.md', encoding='utf-8').read() print('Master headings:', t.count('## Master FDE Syllabus')) print('Track 1 rows:', t.count('Track 1: Foundations')) print('table rows:', len([l for l in t.split('\\n') if l.startswith('| Track') or l.startswith('| ')])) print('<br\u003e left:', t.count('<br\u003e')) '@ | python - (execute)","@' import re t = open('README.md', encoding='utf-8').read().split('\\n') rows = [l for l in t if re.search(r'Stage \\d+', l) and l.startswith('|')] print(len(rows)) for r in rows[:2]: print(r[:150]) print('...') for r in rows[-1:]: print(r[:150]) # count middle dots per row in the phase&stage cell cells = [r.split('|')[3] for r in rows] print('sample cell:', repr(cells[0])) print('tracks filled:', [i for i, r in enumerate(rows) if r.split('|')[1].strip()][:10]) '@ | python - (execute)","@' import re lines = open('README.md', encoding='utf-8').read().split('\\n') s = next(i for i, l in enumerate(lines) if l.startswith('## Master FDE Syllabus')) e = next(i for i in range(s, len(lines)) if lines[i].startswith('## Related')) print('section lines:', e - s) tbl = [(i, l) for i, l in enumerate(lines[s:e], start=s) if l.startswith('|')] print('table lines:', len(tbl)) bad = [(i+1, l.count('|') - 1) for i, l in tbl if l.count('|') - 1 != 7] print('bad col rows:', len(bad), bad[:8]) for i, l in tbl[:3]: print(i+1, l[:160]) '@ | python - (execute)","@' lines = open('README.md', encoding='utf-8').read().split('\\n') weird = [i+1 for i, l in enumerate(lines) if '****Track' in l] print('weird rows:', len(weird), weird[:3], '...', weird[-3:]) norm = [i+1 for i, l in enumerate(lines) if l.startswith('| Track 1')] print('normal track rows:', norm[:5]) heads = [i+1 for i, l in enumerate(lines) if l.startswith('## Master')] print('master headings:', heads) print('total lines:', len(lines)) '@ | python - (execute)","read (read): README.md","@' lines = open('README.md', encoding='utf-8').read().split('\\n') for i in range(46, 52): print(i+1, repr(lines[i][:90])) print('...') for i in range(96, 102): print(i+1, repr(lines[i][:90])) print('...') for i in range(250, 266): print(i+1, repr(lines[i][:90])) '@ | python - (execute)","@' import re path = 'README.md' lines = open(path, encoding='utf-8').read().split('\\n') # 1. proper heading lines[48] = '## Master FDE Syllabus: Sequential Tracks, Job Roles, SDLC & AI-SDLC' # 2. normalise the pasted table (header + 46 rows) for i in range(50, 98): l = lines[i].replace('****', '**') l = re.sub(r' {2,}', ' ', l) lines[i] = l lines[50] = '| Track | Job Roles | Phase & Stage | Singular Focus Area | SDLC Alignment | AI-SDLC Alignment | Core Technologies & Deliverable |' # 3. drop the duplicate copy further down idxs = [i for i, l in enumerate(lines) if l.startswith('## Master FDE Syllabus')] print('headings at', [i+1 for i in idxs]) second = idxs[1] rel = next(i for i in range(second, len(lines)) if lines[i].startswith('## Related')) del lines[second:rel] # collapse blank lines before Related rel = next(i for i, l in enumerate(lines) if l.startswith('## Related')) while rel \u003e 0 and lines[rel-1].strip() == '' and lines[rel-2].strip() == '': del lines[rel-1] rel -= 1 open(path, 'w', encoding='utf-8', newline='\\n').write('\\n'.join(lines)) print('done') '@ | python - (execute)","@' import re lines = open('README.md', encoding='utf-8').read().split('\\n') tbl = [(i+1, l) for i, l in enumerate(lines) if l.startswith('|') and 'Stage' in l or l.startswith('| Track |')] print('table rows with Stage/Track header:', len(tbl)) bad = [(n, l.count('|')-1) for n, l in tbl if l.count('|')-1 != 7] print('bad columns:', len(bad), bad[:5]) print('rows with ****:', sum(1 for l in lines if '****' in l)) print('duplicate headings:', sum(1 for l in lines if l.startswith('## Master FDE Syllabus'))) print('Related heading at:', [i+1 for i,l in enumerate(lines) if l.startswith('## Related')]) '@ | python - (execute)","@' lines = open('README.md', encoding='utf-8').read().split('\\n') s = next(i for i, l in enumerate(lines) if l.startswith('## Master FDE Syllabus')) e = next(i for i in range(s, len(lines)) if lines[i].startswith('## ')) tbl = [l for l in lines[s:e] if l.startswith('|')] print('rows:', len(tbl)) print('bad:', [(i, l.count('|')-1) for i, l in enumerate(tbl) if l.count('|')-1 != 7]) print('stage rows:', sum(1 for l in tbl if 'Stage' in l)) '@ | python - (execute)","@' lines = open('README.md', encoding='utf-8').read().split('\\n') s = next(i for i, l in enumerate(lines) if l.startswith('## Master FDE Syllabus')) e = next(i for i in range(s+1, len(lines)) if lines[i].startswith('## ')) tbl = [l for l in lines[s:e] if l.startswith('|')] print('section lines:', e-s, 'table rows:', len(tbl)) print('bad:', [(i, l.count('|')-1) for i, l in enumerate(tbl) if l.count('|')-1 != 7]) print('stage rows:', sum(1 for l in tbl if 'Stage' in l)) print(tbl[0][:100]) print(tbl[-1][:100]) '@ | python - (execute)"]} -->
+[Timestamp: 2026/12/16 02:06:00]
+
+**user**: check if anything is missing in file
+[Timestamp: 2026/12/16 02:11:34]
+
+**ai**: Audited [[README]] end to end:
+
+| Check | Result |
+|---|---|
+| ToC entries vs phase headings | 20 / 20, all anchors resolve |
+| Phase tables (macro overview) | 20 phases; **46 stages** + 5 frontend (F1–F5); no missing, no duplicates |
+| Master tracks table | 46 rows, 6 tracks (Foundations → FDE Field), every row has 7 columns |
+| Stage numbers in master table | 1–46, none missing or repeated |
+| Links | 0 broken |
+| Tables / headings without a blank line before | 0 |
+| File ending | ends with newline |
+| Double blank lines | 2 found → cleaned up |
+
+Nothing is missing structurally. Two content inconsistencies worth knowing:
+
+1. **Heading name:** `## 8-Phase Macro Overview (46 Stages)` now has 20 phase sections under it. Renaming it to `## Phase Overview (46 Stages)` would be more accurate.
+2. **Two stage-numbering schemes:** the phase tables use the vault's global numbers (e.g. Legacy Integration = Stage 12, Frontend = F1–F5), while the master tracks table numbers sequentially (Frontend UI = Stage 12, Legacy = Stage 13). The explanatory note about this was in the duplicate copy that was removed, so the top table currently has no caveat.
+
+Want me to fix either of those?
+<!-- copilot-message {"tools":["@' import re, os, urllib.parse p = 'README.md' lines = open(p, encoding='utf-8').read().split('\\n') t = '\\n'.join(lines) print('== headings ==') for i, l in enumerate(lines): if l.startswith('#'): print(f'{i+1:4} {l[:80]}') print('\\n== macro tables ==') cur = None; counts = {} for l in lines: m = re.match(r'^### \\[Phase (\\d+): (.*?)\\]', l) if m: cur = int(m.group(1)); counts[cur] = [] elif cur and re.match(r'^\\|\\s*(F?\\d+)\\s*\\|', l): counts[cur].append(l.split('|')[1].strip()) print('phases:', len(counts)) print('stage rows:', sum(1 for v in counts.values() for s in v if not s.startswith('F')), '| F rows:', sum(1 for v in counts.values() for s in v if s.startswith('F'))) allst = [int(s) for v in counts.values() for s in v if s.isdigit()] print('missing stages:', sorted(set(range(1, 47)) - set(allst)), '| dupes:', sorted({s for s in allst if allst.count(s) \u003e 1})) print('\\n== master table ==') s = next(i for i, l in enumerate(lines) if l.startswith('## Master FDE Syllabus')) e = next(i for i in range(s+1, len(lines)) if lines[i].startswith('## ')) tbl = [l for l in lines[s:e] if l.startswith('|')] data = tbl[2:] print('header:', tbl[0][:60]) print('rows:', len(data), '| bad cols:', [i for i, l in enumerate(tbl) if l.count('|')-1 != 7]) tracks = sorted({l.split('|')[1].strip() for l in data}) print('tracks:', tracks) mst = [int(m.group(1)) for l in data for m in [re.search(r'Stage (\\d+)', l.split('|')[3])] if m] print('stages in master:', len(mst), 'missing:', sorted(set(range(1, 47)) - set(mst)), 'dupes:', sorted({x for x in mst if mst.count(x) \u003e 1})) print('\\n== links ==') bad = [] for m in re.finditer(r'\\[([^\\]]+)\\]\\(([^)]+)\\)', t): u = urllib.parse.unquote(m.group(2)) if u.startswith(('http', '#')) or not u: continue if not os.path.exists(os.path.normpath(os.path.join(os.path.dirname(p), u))): bad.append((m.group(1), u)) print('broken:', len(bad), bad[:6]) print('\\n== ToC vs headings ==') def anchor(x): x = x.lower(); x = re.sub(r'[^\\w\\s-]', '', x); return x.strip().replace(' ', '-') heads = {anchor(m.group(1)) for m in (re.match(r'^### \\[(.*?)\\]\\(FDE/syllabus/Phase\\d+\\.md\\)\\s*$', l) for l in lines) if m} toc = [m.group(2) for m in (re.match(r'^- \\[(.*?)\\]\\(#(.*?)\\)$', l) for l in lines) if m] print('toc:', len(toc), 'headings:', len(heads), 'toc anchors missing:', [x for x in toc if x not in heads]) print('\\n== spacing ==') print('consecutive blank lines:', sum(1 for i in range(1, len(lines)) if lines[i] == '' and lines[i-1] == '')) print('table without blank line before:', [i+1 for i, l in enumerate(lines) if l.startswith('|') and i and lines[i-1].strip() and not lines[i-1].startswith('|')]) print('heading without blank line before:', [i+1 for i, l in enumerate(lines) if l.startswith('#') and i and lines[i-1].strip()]) print('file ends with newline:', t.endswith('\\n')) '@ | python - (execute)","@' lines = open('README.md', encoding='utf-8').read().split('\\n') for i in range(1, len(lines)): if lines[i] == '' and lines[i-1] == '': print('double blank at lines', i, i+1, '| context:', repr(lines[i-2][:50])) '@ | python - (execute)","@' import re p = 'README.md' t = open(p, encoding='utf-8').read() t2 = re.sub(r'\\n{3,}', '\\n\\n', t) open(p, 'w', encoding='utf-8', newline='\\n').write(t2) print('changed:', t != t2) '@ | python - (execute)"]} -->
+[Timestamp: 2026/12/16 02:11:34]
+
+**user**: fix
+[Timestamp: 2026/12/16 02:14:32]
+
+**ai**: Fixed both:
+
+1. **Heading renamed:** `## 8-Phase Macro Overview (46 Stages)` → `## Phase Overview (46 Stages)` (no longer says "8-Phase" over 20 sections).
+2. **Numbering caveat restored** under the master table heading:
+   > Stage numbers in this table follow the sequential P1–P20 order and can differ from the global stage numbers used in the phase tables below (where Frontend topics are F1–F5).
+
+No other references to the old heading existed, and no double blank lines remain.
+<!-- copilot-message {"tools":["edit (edit): README.md","@' import re lines = open('README.md', encoding='utf-8').read().split('\\n') print('old heading left:', sum(1 for l in lines if '8-Phase Macro Overview' in l)) print('new heading:', [l for l in lines if l.startswith('## Phase Overview')]) s = next(i for i, l in enumerate(lines) if l.startswith('## Master FDE Syllabus')) print('\\n'.join(lines[s:s+4])) print('double blanks:', sum(1 for i in range(1, len(lines)) if lines[i] == '' and lines[i-1] == '')) '@ | python - (execute)"]} -->
+[Timestamp: 2026/12/16 02:14:32]
+
+**user**: check all the links are working and navigation links are there for each phase stage and other
+[Timestamp: 2026/12/16 02:15:54]
+
+**ai**: Checked every link and navigation element in the vault:
+
+**Links**
+
+| Check | Result |
+|---|---|
+| Markdown links (all `.md` notes, indexes, phase files) | **0 broken** |
+| Wikilinks | All resolve. The one flagged was a false positive: `[[1](url), [2](url)]` is a citation group, not a wikilink |
+| `.html` links | 10 targets don't exist locally — by design, they only resolve on the published GitHub Pages site (`Software Engineer.html`, `Solution Engineer.html`, etc.) |
+
+**Navigation**
+
+- **Syllabus phase files:** all 20 (`FDE/syllabus/Phase1.md` … `Phase20.md`) have `← Previous | ↑ FDE Index | Next →`, and every one of those links resolves. Phase 1 starts at the index, Phase 20 ends at it.
+- **FDE topic notes:** of 100 notes, 77 have top + bottom navigation. **23 have none:**
+
+  - Docker: `Container.md`, `Docker.md`
+  - API scope: `PublicAPIs.md`, `PartnerAPIs.md`, `InternalAPIs.md`, `CompositeAPIs.md`
+  - API styles: `WebSocket.md`, `SSE.md`, `Webhook.md`, `SOAP.md`
+  - Microservices sub-notes: `MicroservicesPrinciples`, `ServiceModeling`, `Integration`, `Decomposition`, `Deployment`, `Testing`, `Monitoring`, `Security`, `Resilience` (all in `FDE/Phase6/`)
+  - AI: `AI Workflow 1.md`, `Ways to interact with AI.md`
+  - Nested Typescript vault: `Typescript.md`, `Basic types.md`
+
+Want me to add prev/up/next navigation to those 23 notes? I can chain them in their natural order (e.g. Public → Partner → Internal → Composite, WebSocket → SSE, Webhook → SOAP, Microservices sub-notes in book-index order) and skip the nested Typescript vault unless you want it touched too.
+<!-- copilot-message {"tools":["@' import re, glob, os, urllib.parse EXCL = r'^(quartz|copilot|node_modules|\\.obsidian|\\.trash|\\.claude|\\.opencode|Excalidraw|Untitled)' files = [p for p in glob.glob('**/*.md', recursive=True) if not re.match(EXCL, p)] names = {} for p in glob.glob('**/*.md', recursive=True): names.setdefault(os.path.splitext(os.path.basename(p))[0].lower(), []).append(p) broken_md, broken_html = {}, {} for p in files: t = open(p, encoding='utf-8').read() for m in re.finditer(r'\\[([^\\]]*)\\]\\(([^)]+)\\)', t): raw = m.group(2) u = urllib.parse.unquote(raw) if u.startswith(('http', '#', 'mailto')) or not u: continue target = os.path.normpath(os.path.join(os.path.dirname(p), u.split('#')[0])) if os.path.exists(target): continue d = broken_html if u.split('#')[0].endswith('.html') else broken_md d.setdefault(raw, []).append(p) print('== markdown links ==') print('broken .md/file links:', len(broken_md)) for k, v in sorted(broken_md.items(), key=lambda x: -len(x[1]))[:15]: print(f' {k} -\u003e {len(v)} (e.g. {v[0]})') print('broken .html links (site-only by design):', len(broken_html)) for k, v in sorted(broken_html.items(), key=lambda x: -len(x[1]))[:8]: print(f' {k} -\u003e {len(v)}') print('\\n== wikilinks ==') bad_wl = {} for p in files: for m in re.finditer(r'\\[\\[([^\\]|]+)', open(p, encoding='utf-8').read()): target = m.group(1).strip() base = os.path.splitext(target.split('/')[-1])[0].lower() if base not in names: bad_wl.setdefault(target, []).append(p) print('unresolved wikilinks:', len(bad_wl)) for k, v in list(bad_wl.items())[:10]: print(f' {k} -\u003e {len(v)} (e.g. {v[0]})') print('\\n== navigation ==') phases = sorted(glob.glob('FDE/syllabus/Phase*.md'), key=lambda s: int(re.search(r'(\\d+)', s).group(1))) miss = [] for i, p in enumerate(phases, 1): first = open(p, encoding='utf-8').read().split('\\n')[:4] nav = next((l for l in first if l.startswith('\u003e ')), '') ok = nav and f'Phase {i}' in nav and 'FDE Index' in nav if not ok: miss.append((p, nav[:60])) print(f'phase files: {len(phases)} | nav missing/odd: {len(miss)}', miss[:3]) notes = [p for p in glob.glob('FDE/**/*.md', recursive=True) if 'syllabus' not in p] no_nav = [p for p in notes if not re.search(r'^\u003e .*(FDE Index|←|←)', open(p, encoding='utf-8').read(), re.M)] print(f'FDE notes: {len(notes)} | without a nav line: {len(no_nav)}') for p in no_nav[:10]: print(' ', p) '@ | python - (execute)","@' import re, glob notes = [p for p in glob.glob('FDE/**/*.md', recursive=True) if 'syllabus' not in p] no_top, no_bottom = [], [] for p in notes: lines = [l for l in open(p, encoding='utf-8').read().split('\\n') if l.strip()] navs = [l for l in lines if l.startswith('\u003e ') and 'FDE Index' in l] if not navs: no_top.append(p) elif len(navs) < 2: no_bottom.append(p) print('FDE notes:', len(notes)) print('no nav at all:', len(no_top), no_top[:8]) print('only one nav line:', len(no_bottom), no_bottom[:8]) '@ | python -; \"--- wikilink 1 ---\"; Select-String -Path \"FDE/Phase8/Ways to interact with AI.md\" -Pattern \"\\[\\[1\" | ForEach-Object { \"$($_.LineNumber): $($_.Line.Substring(0, [Math]::Min(140, $_.Line.Length)))\" } (execute)","@' import re for p in ['FDE/Phase8/Ways to interact with AI.md']: t = open(p, encoding='utf-8').read() for m in re.finditer(r'\\[\\[([^\\]|]+)', t): print(p, repr(t[max(0,m.start()-60):m.end()+40])) '@ | python - (execute)","@' import re, glob files = [p for p in glob.glob('**/*.md', recursive=True) if not re.match(r'^(quartz|copilot|node_modules|\\.obsidian|\\.trash|\\.claude|\\.opencode)', p)] total = 0 for p in files: t = open(p, encoding='utf-8').read() new, n = re.subn(r'\\[\\[(\\d+)\\]\\(([^)]+)\\)\\]', r'[\\1](\\2)', t) if n: open(p, 'w', encoding='utf-8', newline='\\n').write(new) print(p, n) total += n print('total fixed', total) '@ | python - (execute)","@' import re p = 'FDE/Phase8/Ways to interact with AI.md' t = open(p, encoding='utf-8').read() for m in re.finditer(r'\\[\\[', t): print(repr(t[m.start():m.start()+120])) '@ | python - (execute)","@' import glob notes = [p for p in glob.glob('FDE/**/*.md', recursive=True) if 'syllabus' not in p and not p.endswith('README.md')] miss = [] for p in notes: txt = open(p, encoding='utf-8').read() if not any(l.startswith('\u003e ') and 'FDE Index' in l for l in txt.split('\\n')): miss.append(p.replace('\\\\', '/')) print(len(miss)) for p in miss: print(' ', p) '@ | python - (execute)"]} -->
+[Timestamp: 2026/12/16 02:15:54]
+
+**user**: 
+
+## Master FDE Syllabus: Sequential Tracks, Job Roles, SDLC & AI-SDLC move the job role column at last in table
+[Timestamp: 2026/12/16 02:18:44]
+
+**ai**: Done. In both copies of the master table ([[README]] and [[FDERoleResponsibility]]), **Job Roles is now the last column**:
+
+```
+| Track | Phase & Stage | Singular Focus Area | SDLC Alignment | AI-SDLC Alignment | Core Technologies & Deliverable | Job Roles |
+```
+
+- Header and all 46 rows reordered (empty continuation cells moved along with their rows).
+- Verified: every row still has exactly 7 columns, 46 stage rows intact, no data lost.
+<!-- copilot-message {"tools":["@' import re for path in ['README.md', 'FDE/Phase18/FDERoleResponsibility.md']: lines = open(path, encoding='utf-8').read().split('\\n') s = next((i for i, l in enumerate(lines) if l.startswith('## Master FDE Syllabus')), None) if s is None: print(path, 'no section'); continue e = next((i for i in range(s+1, len(lines)) if lines[i].startswith('## ')), len(lines)) n = 0 for i in range(s, e): l = lines[i] if not l.startswith('|'): continue cells = l.split('|') if len(cells) != 9: # leading + 7 cols + trailing print(path, 'unexpected cols', i+1, len(cells)); continue # cells: ['', Track, Job Roles, Phase & Stage, Focus, SDLC, AI-SDLC, Tech, ''] body = cells[1:-1] body = [body[0]] + body[2:] + [body[1]] lines[i] = '|' + '|'.join(body) + '|' n += 1 open(path, 'w', encoding='utf-8', newline='\\n').write('\\n'.join(lines)) print(path, 'rows updated', n) '@ | python - (execute)","@' import re for path in ['README.md', 'FDE/Phase18/FDERoleResponsibility.md']: lines = open(path, encoding='utf-8').read().split('\\n') s = next(i for i, l in enumerate(lines) if l.startswith('## Master FDE Syllabus')) e = next(i for i in range(s+1, len(lines)) if lines[i].startswith('## ')) tbl = [l for l in lines[s:e] if l.startswith('|')] print(path) print(' header:', tbl[0][:120]) print(' row1 :', tbl[2][:120]) print(' bad cols:', [i for i, l in enumerate(tbl) if l.count('|')-1 != 7]) print(' stage rows:', sum(1 for l in tbl if 'Stage' in l)) '@ | python - (execute)","@' lines = open('README.md', encoding='utf-8').read().split('\\n') s = next(i for i, l in enumerate(lines) if l.startswith('## Master FDE Syllabus')) tbl = [l for l in lines[s:s+60] if l.startswith('|')] for l in tbl[0:3]: print(l[-90:] if len(l) \u003e 90 else l) '@ | python - (execute)"]} -->
+[Timestamp: 2026/12/16 02:18:44]
+
+**user**: check if anything is missing
+[Timestamp: 2026/12/16 02:20:18]
+
+**ai**: 
+<!-- copilot-message {"tools":["@' import re, os, urllib.parse p = 'README.md' lines = open(p, encoding='utf-8').read().split('\\n') s = next(i for i, l in enumerate(lines) if l.startswith('## Master FDE Syllabus')) e = next(i for i in range(s+1, len(lines)) if lines[i].startswith('## ')) tbl = [l for l in lines[s:e] if l.startswith('|')] data = tbl[2:] print('rows:', len(data), '| all 7 cols:', all(l.count('|')-1 == 7 for l in tbl)) cols = [[c.strip() for c in l.strip().strip('|').split('|')] for l in data] print('stages:', len({c[1] for c in cols})) nums = [int(m.group(1)) for c in cols for m in [re.search(r'Stage (\\d+)', c[1])] if m] print('stage numbers:', len(nums), 'missing:', sorted(set(range(1,47))-set(nums)), 'dupes:', sorted({x for x in nums if nums.count(x)\u003e1})) print('tracks filled:', sum(1 for c in cols if c[0])) print('job roles filled:', sum(1 for c in cols if c[6])) print('focus empty:', sum(1 for c in cols if not c[2])) print('sdlc empty:', sum(1 for c in cols if not c[3])) print('ai-sdlc empty:', sum(1 for c in cols if not c[4])) print('tech/deliverable empty:', sum(1 for c in cols if not c[5])) print('phase&stage empty:', sum(1 for c in cols if not c[1])) '@ | python - (execute)","@' import re, os, urllib.parse p = 'README.md' t = open(p, encoding='utf-8').read() lines = t.split('\\n') bad = [] for m in re.finditer(r'\\[([^\\]]+)\\]\\(([^)]+)\\)', t): u = urllib.parse.unquote(m.group(2)) if u.startswith(('http', '#')) or not u: continue if not os.path.exists(os.path.normpath(os.path.join(os.path.dirname(p), u))): bad.append((m.group(1), u)) print('broken links:', len(bad), bad[:5]) def anchor(x): x = x.lower(); x = re.sub(r'[^\\w\\s-]', '', x); return x.strip().replace(' ', '-') heads = {anchor(m.group(1)) for m in (re.match(r'^### \\[(.*?)\\]\\(FDE/syllabus/Phase\\d+\\.md\\)\\s*$', l) for l in lines) if m} toc = [m.group(2) for m in (re.match(r'^- \\[(.*?)\\]\\(#(.*?)\\)$', l) for l in lines) if m] print('toc', len(toc), 'missing anchors', [x for x in toc if x not in heads]) ph = [l for l in lines if l.startswith('### [Phase')] print('phase headings', len(ph)) st = [l for l in lines if re.match(r'^\\|\\s*(F?\\d+)\\s*\\|', l)] print('macro rows', len(st), 'F', sum(1 for l in st if re.match(r'^\\|\\s*F\\d', l))) print('double blanks', sum(1 for i in range(1, len(lines)) if lines[i] == '' and lines[i-1] == '')) print('table w/o blank before', [i+1 for i, l in enumerate(lines) if l.startswith('|') and i and lines[i-1].strip() and not lines[i-1].startswith('|')]) '@ | python - (execute)"]} -->
+[Timestamp: 2026/12/16 02:20:18]

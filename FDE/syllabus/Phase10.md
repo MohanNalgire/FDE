@@ -1,14 +1,15 @@
-# Phase 10: Verification
+# Phase 10: Multimodal
 
 > [← Phase 9](Phase9.md) | [↑ FDE Index](../../README.md) | [Phase 11 →](Phase11.md)
 
-## 10.32 Stage 32 · Automated Testing and Evals (Week 33)
+## 10.31 Stage 31 · Real-Time Multimodal & Voice AI (Week 32)
 
-> **Prerequisite:** Stages 9, 22, 24, 26
-> **Core technologies:** Pytest, Testcontainers, RAGAS, LangSmith
-> **Hands-on deliverable:** Create a 50-question golden test suite that fails CI if retrieval recall or faithfulness drops.
+> **Prerequisite:** Stages 23, 30
+> **Core technologies:** LiveKit / Pipecat, Deepgram, WebSockets
+> **Hands-on deliverable:** Build a sub-500ms real-time voice/vision assistant that answers queries over your knowledge base with interruption handling.
 
-- **10.32.1** Unit/integration tests (Testcontainers)
-- **10.32.2** golden Q&A datasets
-- **10.32.3** RAG faithfulness/recall metrics
-- **10.32.4** LLM-as-a-Judge
+- **10.31.1** Low-latency WebSockets / WebRTC
+- **10.31.2** streaming Speech-to-Text (STT)
+- **10.31.3** Text-to-Speech (TTS)
+- **10.31.4** barge-in interruption
+- **10.31.5** vision parsing

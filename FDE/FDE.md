@@ -1,6 +1,6 @@
 # FDE (Forward Deployed Engineer)
 
-> [← Main Index](..%2FREADME.md) | [↑ FDE Index](README.md) | [Foundation & learn languages →](Foundation%20%26%20learn%20languages.md)
+> [← Main Index](..%2FREADME.md) | [↑ FDE Index](README.md) | [Foundation & learn languages →](Phase1/Foundation%20%26%20learn%20languages.md)
 
 A **Forward Deployed Engineer (FDE)** is a software engineer who works directly with customers to understand real problems and build, deploy, and adapt solutions in real-world environments.
 
@@ -13,11 +13,11 @@ The role is often associated with Palantir, where FDEs bridge the gap between pr
 - **Handle end-to-end delivery:** From discovery and data integration to deployment and iteration.
 
 ## Core Skills
-- Software engineering ([Software Engineer](Software%20Engineer.html))
-- Solution design and communication ([Solution Engineer](Solution%20Engineer.html))
-- System and architecture thinking ([Software Architecture](Software%20Architecture.md), [Enterprise Software Architecture](Enterprise%20Software%20Architecture.md))
-- Data and integration work ([API](API.md), [DataOps](DataOps.md))
-- Understanding of AI/platform workflows ([AI](AI.md), [AI Workflow 1](AI%20Workflow%201.md), [AI Agents](AI%20Agents.md))
+- Software engineering ([Software Engineer](Phase1/Software%20Engineer.html))
+- Solution design and communication ([Solution Engineer](Phase18/Solution%20Engineer.html))
+- System and architecture thinking ([Software Architecture](Phase6/Software%20Architecture.md), [Enterprise Software Architecture](Phase7/Enterprise%20Software%20Architecture.md))
+- Data and integration work ([API](Phase3/API.md), [DataOps](Phase8/DataOps.md))
+- Understanding of AI/platform workflows ([AI](Phase8/AI.md), [AI Workflow 1](Phase8/AI%20Workflow%201.md), [AI Agents](Phase8/AI%20Agents.md))
 
 ## FDE Roles / Career Progression
 
@@ -89,13 +89,14 @@ FDE roles typically progress from junior/associate levels to leadership roles. T
 | Measure of success | Customer adoption and outcome in the field | Product adoption, usability, and business impact |
 
 ## Related
+- [FDE Role & Responsibilities](Phase18/FDERoleResponsibility.md)
 - [FDE Syllabus](../README.md)
-- [Software Engineer](Software%20Engineer.html)
-- [Software Product Engineer](Software%20Product%20Engineer.html)
-- [Solution Engineer](Solution%20Engineer.html)
-- [Platform Engineer](Platform%20Engineer.html)
-- [SDLC](SDLC.md)
-- [Cloud](Cloud.md)
+- [Software Engineer](Phase1/Software%20Engineer.html)
+- [Software Product Engineer](Phase3/Software%20Product%20Engineer.html)
+- [Solution Engineer](Phase18/Solution%20Engineer.html)
+- [Platform Engineer](Phase14/Platform%20Engineer.html)
+- [SDLC](Phase1/SDLC.md)
+- [Cloud](Phase7/Cloud.md)
 
 ## Sources
 - [GSDC: The Complete Guide to Becoming a Forward Deployed Engineer (PDF)](https://gsdcdata.gsdcouncil.org/gsdc/pdf/final-the-complete-guide-to-becoming-a-forward-deployed-engineer.pdf)
@@ -105,4 +106,4 @@ FDE roles typically progress from junior/associate levels to leadership roles. T
 
 ---
 
-> [← Main Index](..%2FREADME.md) | [↑ FDE Index](README.md) | [Foundation & learn languages →](Foundation%20%26%20learn%20languages.md)
+> [← Main Index](..%2FREADME.md) | [↑ FDE Index](README.md) | [Foundation & learn languages →](Phase1/Foundation%20%26%20learn%20languages.md)

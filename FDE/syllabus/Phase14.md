@@ -1,25 +1,42 @@
-# Phase 14: Rollouts
+# Phase 14: Cloud-Native Deployment
 
 > [← Phase 13](Phase13.md) | [↑ FDE Index](../../README.md) | [Phase 15 →](Phase15.md)
 
-## 14.40 Stage 40 · Shadow Mode & Progressive Rollouts (Week 41)
+## 14.37 Stage 37 · Docker Containerization (Week 38)
 
-> **Prerequisite:** Stages 32, 39
-> **Core technologies:** LaunchDarkly / Unleash, Argo Rollouts
-> **Hands-on deliverable:** Configure a shadow-mode traffic splitter that logs AI vs. human responses silently before enabling user rollout.
+> **Prerequisite:** Stages 1, 15, 33
+> **Core technologies:** Docker, Docker Compose
+> **Hands-on deliverable:** Package microservices, Postgres (pgvector), Redis, Kafka, and UI into one docker-compose up stack.
 
-- **14.40.1** Shadow deployments (running AI silently beside human operators)
-- **14.40.2** feature flags
-- **14.40.3** canary traffic splitting
-- **14.40.4** UAT playbooks
+- **14.37.1** Multi-stage Dockerfiles
+- **14.37.2** container networking
+- **14.37.3** volumes
+- **14.37.4** healthchecks
+- **14.37.5** multi-service orchestration
 
-## 14.41 Stage 41 · Multi-Cloud AI Deployment Structures (Week 42)
+## 14.38 Stage 38 · Multi-Cloud Kubernetes (Week 39)
 
-> **Prerequisite:** Stages 20, 27, 39
-> **Core technologies:** Bedrock, Azure OpenAI, Vertex AI, vLLM, LiteLLM
-> **Hands-on deliverable:** Deploy an AI Gateway (LiteLLM) routing seamlessly across Bedrock, Azure OpenAI, and Vertex AI with failover.
+> **Prerequisite:** Stages 20, 37
+> **Core technologies:** Kubernetes, Helm
+> **Hands-on deliverable:** Write portable Helm charts and deploy your multi-service stack onto Kubernetes with HPA autoscaling.
 
-- **14.41.1** Private VPC Endpoints (Bedrock vs. Azure AI Foundry vs. Vertex AI)
-- **14.41.2** Self-Hosted GPU Inference (vLLM)
-- **14.41.3** AI Gateways
-- **14.41.4** Hybrid/Air-Gapped
+- **14.38.1** Pods
+- **14.38.2** Deployments
+- **14.38.3** Services
+- **14.38.4** Ingress
+- **14.38.5** ConfigMaps/Secrets
+- **14.38.6** HPA autoscaling
+- **14.38.7** Helm charts across EKS
+- **14.38.8** AKS
+- **14.38.9** GKE
+- **14.38.10** OpenShift
+
+## 14.39 Stage 39 · Multi-Cloud IaC and CI/CD (Week 40)
+
+> **Prerequisite:** Stages 20, 32, 38
+> **Core technologies:** Terraform / OpenTofu, GitHub Actions
+> **Hands-on deliverable:** Write modular Terraform scripts (for AWS/Azure/GCP) and a GitHub Actions workflow running Pytest/RAGAS.
+
+- **14.39.1** Multi-provider Infrastructure-as-Code modules
+- **14.39.2** workload identity federation (OIDC)
+- **14.39.3** automated test/deploy pipelines

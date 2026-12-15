@@ -137,52 +137,7 @@
             }
           },
           {
-            "id": "86fd1c8a608efd15",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "README_old.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "README_old"
-            }
-          },
-          {
-            "id": "1cf75ec045b54914",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "README_old.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "README_old"
-            }
-          },
-          {
-            "id": "90b114a91cc02198",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "FDE/syllabus/Phase8.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "Phase8"
-            }
-          },
-          {
-            "id": "8d1b762e0712b64e",
+            "id": "8f333615ac1e191e",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -197,7 +152,7 @@
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -379,54 +334,54 @@
       "terminal:Open terminal": false
     }
   },
-  "active": "f6d8b2b76d963e6a",
+  "active": "b4710e140ca09276",
   "lastOpenFiles": [
-    "quartz/public/mlops.html",
-    "quartz/public/microservices.html",
-    "quartz/public/microservices-patterns.html",
-    "quartz/public/microservice-architectures.html",
-    "quartz/public/machine-learning.html",
-    "quartz/public/llmops.html",
-    "quartz/public/llm.html",
-    "quartz/public/limited-memory-ai.html",
-    "quartz/public/language-model.html",
-    "quartz/public/javascript.html",
-    "quartz/public/graphql.html",
-    "quartz/public/syllabus/phase9-og-image.webp",
-    "quartz/public/syllabus/phase8-og-image.webp",
-    "quartz/public/syllabus/phase6-og-image.webp",
-    "quartz/public/syllabus/phase7-og-image.webp",
-    "quartz/public/syllabus/phase4-og-image.webp",
-    "quartz/public/syllabus/phase5-og-image.webp",
-    "quartz/public/syllabus/phase3-og-image.webp",
-    "quartz/public/syllabus/phase19-og-image.webp",
-    "quartz/public/syllabus/phase2-og-image.webp",
-    "quartz/public/syllabus/phase17-og-image.webp",
-    "FDE/syllabus/Phase19.md",
-    "FDE/syllabus/Phase18.md",
-    "FDE/syllabus/Phase17.md",
-    "FDE/syllabus/Phase16.md",
-    "FDE/syllabus/Phase15.md",
-    "FDE/syllabus/Phase14.md",
-    "FDE/syllabus/Phase13.md",
-    "FDE/syllabus/Phase12.md",
-    "FDE/syllabus/Phase11.md",
-    "FDE/syllabus/Phase10.md",
-    "FDE/syllabus/Phase9.md",
     "README.md",
+    "_tmp_fix_links3.py",
+    "quartz/public/phase18/fderoleresponsibility-og-image.webp",
+    "quartz/public/phase18/solution-engineer-og-image.webp",
+    "quartz/public/phase14/platform-engineer-og-image.webp",
+    "quartz/public/phase1/software-engineer-og-image.webp",
+    "quartz/public/phase3/software-product-engineer-og-image.webp",
+    "quartz/public/phase18/index.html",
+    "quartz/public/phase18/solution-engineer.html",
+    "quartz/public/phase18/fderoleresponsibility.html",
+    "quartz/public/phase18",
+    "quartz/public/phase14/platform-engineer.html",
+    "quartz/public/phase1/software-engineer.html",
+    "quartz/public/phase3/software-product-engineer.html",
+    "quartz/public/phase6/design-architecture-og-image.webp",
+    "quartz/public/phase6/design-architecture.html",
+    "FDE/Phase18/FDERoleResponsibility.md",
+    "FDE/Phase18/Solution Engineer.md",
+    "FDE/Phase14/Platform Engineer.md",
+    "FDE/Phase3/Software Product Engineer.md",
+    "FDE/Phase6/Design Architecture.md",
+    "FDE/Phase1/Software Engineer.md",
+    "_tmp_move2.py",
+    "FDE/FDE.md",
     "README_old.md",
-    "FDE/FDESyllabusGlance.md",
-    "FDE/syllabus/Phase8.md",
-    "FDE Index.md",
-    "FDE/syllabus/Phase2.md",
     "FDE/syllabus/Phase1.md",
-    "FDE/syllabus/Phase3.md",
-    "FDE/syllabus/Phase4.md",
-    "FDE/syllabus/Phase5.md",
-    "FDE/syllabus/Phase6.md",
-    "FDE/syllabus/Phase7.md",
-    "Phase 1.md",
-    "copilot/copilot-conversations/agent__From_the_index_file_read_the_not_linked_page_topics@20261215_215853.md",
+    "quartz/public/phase7/gcp-og-image.webp",
+    "quartz/public/phase8/dataops-og-image.webp",
+    "quartz/public/phase8/mlops-og-image.webp",
+    "quartz/public/phase8/predictive-ai-og-image.webp",
+    "FDE/Phase5/Webhook.md",
+    "FDE/Phase5/SOAP.md",
+    "FDE/Phase5/gRPC.md",
+    "FDE/Phase5/GraphQL.md",
+    "FDE/Phase4/WebSocket.md",
+    "FDE/Phase4/SSE.md",
+    "FDE/Phase17/NetOps.md",
+    "FDE/Phase17/AIOps.md",
+    "FDE/Phase16/FinOps.md",
+    "FDE/Phase16/BizOps.md",
+    "FDE/Phase14/Docker/Docker.md",
+    "FDE/Phase14/Docker/Container.md",
+    "FDE/Phase14/SysOps.md",
+    "FDE/Phase14/Pipeline.md",
+    "FDE/Phase14/NoOps.md",
+    "FDE/Phase14/GitOps.md",
     "quartz/docs/Canvas.canvas",
     "Untitled.canvas"
   ]
