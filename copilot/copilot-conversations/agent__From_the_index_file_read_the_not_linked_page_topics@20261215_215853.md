@@ -9,7 +9,7 @@ tags:
   - copilot-conversation
 sessionId: "ses_d8576e8feffen1D3QOShx9Tz8b"
 carriedMessages: 96
-usage: '{"usedTokens":300177,"contextWindow":4194304,"updatedAt":1797360256131}'
+usage: '{"usedTokens":302651,"contextWindow":4194304,"updatedAt":1797360646875}'
 ---
 
 **user**: From the index file read the not linked page topics and create a separate page for each topic and on the page create a detailed syllabus for each topic for the title 
@@ -2092,3 +2092,27 @@ Verified: 8 linked phase headings, 46 stage rows each with a phase link (62 syll
 - The syllabus file links are still available from the phase headings and the `Phase Page` column in each table.
 <!-- copilot-message {"tools":["@' import re path = 'README.md' lines = open(path, encoding='utf-8').read().split('\\n') def anchor(text): s = text.lower() s = re.sub(r'[^\\w\\s-]', '', s) return re.sub(r'\\s+', '-', s.strip()) headings = {} for l in lines: m = re.match(r'^### \\[(Phase \\d+: .*?)\\]\\(syllabus/Phase\\d\\.md\\)\\s*$', l) if m: headings[m.group(1)] = anchor(m.group(1)) overview = next(i for i, l in enumerate(lines) if l.startswith('## 8-Phase Macro Overview')) toc = next(i for i, l in enumerate(lines) if l.startswith('## Table of contents')) count = 0 for i in range(toc, overview): m = re.match(r'^(- )\\[(Phase \\d+: .*?)\\]\\(syllabus/Phase\\d\\.md\\)\\s*$', lines[i]) if m and m.group(2) in headings: lines[i] = f'- [{m.group(2)}](#{headings[m.group(2)]})' count += 1 open(path, 'w', encoding='utf-8', newline='\\n').write('\\n'.join(lines)) print('updated', count) for h, a in headings.items(): print(a) '@ | python - (execute)","@' import re path = 'README.md' lines = open(path, encoding='utf-8').read().split('\\n') def anchor(text): s = text.lower() s = re.sub(r'[^\\w\\s-]', '', s) return s.strip().replace(' ', '-') headings = {} for l in lines: m = re.match(r'^### \\[(Phase \\d+: .*?)\\]\\(syllabus/Phase\\d\\.md\\)\\s*$', l) if m: headings[m.group(1)] = anchor(m.group(1)) overview = next(i for i, l in enumerate(lines) if l.startswith('## 8-Phase Macro Overview')) toc = next(i for i, l in enumerate(lines) if l.startswith('## Table of contents')) count = 0 for i in range(toc, overview): m = re.match(r'^(- )\\[(Phase \\d+: .*?)\\]\\((#.*|syllabus/Phase\\d\\.md)\\)\\s*$', lines[i]) if m and m.group(2) in headings: lines[i] = f'- [{m.group(2)}](#{headings[m.group(2)]})' count += 1 open(path, 'w', encoding='utf-8', newline='\\n').write('\\n'.join(lines)) print('updated', count) '@ | python -; Select-String -Path \"README.md\" -Pattern \"^- \\[Phase\" | ForEach-Object { $_.Line } (execute)","@' t = open('README.md', encoding='utf-8').read().split('\\n') for l in t[:25]: if l.startswith('- [Phase 1'): print(repr(l)) for l in t: if l.startswith('### [Phase 1'): print(repr(l)) '@ | python - (execute)"]} -->
 [Timestamp: 2026/12/16 00:13:03]
+
+**user**: add the stage name column so we can show stages in one colum and name in other
+[Timestamp: 2026/12/16 00:19:51]
+
+**ai**: Done. The Stage column is now split into two columns in every phase table in [[README]]:
+
+```md
+| Stage | Name | Duration | Core Objective | Graduation Milestone | Phase Page |
+|---|---|---|---|---|---|
+| 1 | Terminal | Days 1–4 | … | … | [Phase 1](syllabus/Phase1.md) |
+| 2 | Python Programming | Weeks 1–2 | … | … | [Phase 1](syllabus/Phase1.md) |
+```
+
+- Stage number in one column, the topic name in the next.
+- All 46 rows converted; every table row has 6 columns and the en dashes in durations are preserved.
+<!-- copilot-message {"tools":["@' import re path = 'README.md' lines = open(path, encoding='utf-8').read().split('\\n') out = [] for l in lines: if l.startswith('| Stage | Duration'): out.append('| Stage | Name | Duration | Core Objective | Graduation Milestone | Phase Page |') continue if l.startswith('|') and set(l) <= set('|-: '): out.append('|---|---|---|---|---|---|') continue m = re.match(r'^\\| Stage (\\d+) · (.*?) \\| (.*)$', l) if m: out.append(f'| {m.group(1)} | {m.group(2)} | {m.group(3)}') continue out.append(l) open(path, 'w', encoding='utf-8', newline='\\n').write('\\n'.join(out)) bad = [(i+1, l.count('|')-1) for i, l in enumerate(out) if l.startswith('|') and l.count('|')-1 != 6] print('rows with != 6 cols:', len(bad), bad[:3]) '@ | python - (execute)","read (read): README.md","@' import re path = 'README.md' lines = open(path, encoding='utf-8').read().split('\\n') out = [] n = 0 for l in lines: m = re.match(r'^\\| (\\d+) \\| . (.*)$', l) if m: l = f'| {m.group(1)} | {m.group(2)}' n += 1 out.append(l) open(path, 'w', encoding='utf-8', newline='\\n').write('\\n'.join(out)) print('fixed', n) '@ | python -; Get-Content \"README.md\" -TotalCount 32 | Select-Object -Last 4 (execute)"]} -->
+[Timestamp: 2026/12/16 00:19:51]
+
+**user**: push changes
+[Timestamp: 2026/12/16 00:20:56]
+
+**ai**: 
+<!-- copilot-message {"tools":["git status --short | Select-Object -First 60; \"---\"; git status --short | Measure-Object | Select-Object -ExpandProperty Count (execute)","git log --oneline -5; \"---\"; git ls-files syllabus | Select-Object -First 10; \"---\"; git ls-files \"FDE Index.md\" (execute)","git add --all; git status --short; git commit -m \"Update README stage tables and workspace state\"; if ($LASTEXITCODE -eq 0) { git push } (execute)"]} -->
+[Timestamp: 2026/12/16 00:20:56]
