@@ -1,6 +1,6 @@
 # NLP (Natural Language Processing)
 
-> [← Deep Learning](Deep%20Learning.md) | [↑ FDE Index](README_old.md) | [Computer Vision →](Computer%20Vision.md)
+> [← Deep Learning](Deep%20Learning.md) | [↑ FDE Index](README.md) | [Computer Vision →](Computer%20Vision.md)
 
 Natural Language Processing (NLP) is a field of [AI](AI.md) focused on enabling machines to understand, interpret, and generate human language.
 
@@ -31,4 +31,4 @@ Natural Language Processing (NLP) is a field of [AI](AI.md) focused on enabling 
 
 ---
 
-> [← Deep Learning](Deep%20Learning.md) | [↑ FDE Index](README_old.md) | [Computer Vision →](Computer%20Vision.md)
+> [← Deep Learning](Deep%20Learning.md) | [↑ FDE Index](README.md) | [Computer Vision →](Computer%20Vision.md)

@@ -1,6 +1,6 @@
 # Computer Science Branches
 
-> [← Foundation & learn languages](Foundation%20%26%20learn%20languages.md) | [↑ FDE Index](README_old.md) | [Data Structure →](Data%20Structure.md)
+> [← Foundation & learn languages](Foundation%20%26%20learn%20languages.md) | [↑ FDE Index](README.md) | [Data Structure →](Data%20Structure.md)
 
 Computer science is a broad field. This page maps its major branches into four top-level groups so you can see where each topic fits — and, as an FDE, which branches you will actually touch in customer deployments.
 
@@ -108,7 +108,7 @@ Prioritize in this order:
 3. **Core Foundations & Systems** (group 1) — interviews and architecture judgment.
 4. **Emerging & Interdisciplinary** (group 4) — only as the customer domain requires.
 
-See the at-a-glance priority table in [README_old](README_old.md) for the topic-by-topic breakdown.
+See the at-a-glance priority table in [README_old](README.md) for the topic-by-topic breakdown.
 
 ## Related
 - [Foundation & learn languages](Foundation%20%26%20learn%20languages.md)
@@ -118,4 +118,4 @@ See the at-a-glance priority table in [README_old](README_old.md) for the topic-
 
 ---
 
-> [← Foundation & learn languages](Foundation%20%26%20learn%20languages.md) | [↑ FDE Index](README_old.md) | [Data Structure →](Data%20Structure.md)
+> [← Foundation & learn languages](Foundation%20%26%20learn%20languages.md) | [↑ FDE Index](README.md) | [Data Structure →](Data%20Structure.md)

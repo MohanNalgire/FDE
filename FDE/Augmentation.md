@@ -1,6 +1,6 @@
 # Augmentation
 
-> [← Automation](Automation.md) | [↑ FDE Index](README_old.md) | [Agency →](Agency.md)
+> [← Automation](Automation.md) | [↑ FDE Index](README.md) | [Agency →](Agency.md)
 
 Augmentation is a human-AI collaboration mode where AI assists and amplifies human thinking rather than fully replacing it.
 
@@ -16,4 +16,4 @@ Augmentation is a human-AI collaboration mode where AI assists and amplifies hum
 
 ---
 
-> [← Automation](Automation.md) | [↑ FDE Index](README_old.md) | [Agency →](Agency.md)
+> [← Automation](Automation.md) | [↑ FDE Index](README.md) | [Agency →](Agency.md)

@@ -1,6 +1,6 @@
 # Multi-Cloud
 
-> [← Cloud](Cloud.md) | [↑ FDE Index](README_old.md) | [Cloud Providers →](Cloud%20Providers.md)
+> [← Cloud](Cloud.md) | [↑ FDE Index](README.md) | [Cloud Providers →](Cloud%20Providers.md)
 
 Multi-cloud is a strategy that uses services from more than one cloud provider.
 
@@ -23,4 +23,4 @@ Multi-cloud is a strategy that uses services from more than one cloud provider.
 
 ---
 
-> [← Cloud](Cloud.md) | [↑ FDE Index](README_old.md) | [Cloud Providers →](Cloud%20Providers.md)
+> [← Cloud](Cloud.md) | [↑ FDE Index](README.md) | [Cloud Providers →](Cloud%20Providers.md)

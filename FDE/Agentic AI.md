@@ -1,6 +1,6 @@
 # Agentic AI
 
-> [← AI Agents](AI%20Agents.md) | [↑ FDE Index](README_old.md) | [Language Model →](Language%20Model.md)
+> [← AI Agents](AI%20Agents.md) | [↑ FDE Index](README.md) | [Language Model →](Language%20Model.md)
 
 Agentic AI refers to AI systems that can plan, take actions, use tools, and adapt over multiple steps to achieve a goal with limited human intervention.
 
@@ -18,4 +18,4 @@ Agentic AI refers to AI systems that can plan, take actions, use tools, and adap
 
 ---
 
-> [← AI Agents](AI%20Agents.md) | [↑ FDE Index](README_old.md) | [Language Model →](Language%20Model.md)
+> [← AI Agents](AI%20Agents.md) | [↑ FDE Index](README.md) | [Language Model →](Language%20Model.md)

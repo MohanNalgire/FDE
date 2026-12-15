@@ -1,6 +1,6 @@
 # Algorithmic complexity
 
-> [← System architecture](System%20architecture.md) | [↑ FDE Index](README_old.md) | [AI →](AI.md)
+> [← System architecture](System%20architecture.md) | [↑ FDE Index](README.md) | [AI →](AI.md)
 
 Algorithmic complexity describes how an algorithm's resource usage (time or space) grows as the input size grows. It helps compare algorithms, predict performance, and choose the right approach for a problem.
 
@@ -263,4 +263,4 @@ For recurrences of the form $T(n) = aT(n/b) + f(n)$, Master theorem gives asympt
 
 ---
 
-> [← System architecture](System%20architecture.md) | [↑ FDE Index](README_old.md) | [FDE Index →](README_old.md)
+> [← System architecture](System%20architecture.md) | [↑ FDE Index](README.md) | [FDE Index →](README.md)

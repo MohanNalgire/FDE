@@ -1,6 +1,6 @@
 # RAG
 
-> [← LLM](LLM.md) | [↑ FDE Index](README_old.md) | [AI Chatbots →](AI%20Chatbots.md)
+> [← LLM](LLM.md) | [↑ FDE Index](README.md) | [AI Chatbots →](AI%20Chatbots.md)
 
 Retrieval-Augmented Generation (RAG) is a pattern where a model retrieves relevant information from external sources and uses it to generate a grounded response.
 
@@ -21,4 +21,4 @@ Retrieval-Augmented Generation (RAG) is a pattern where a model retrieves releva
 
 ---
 
-> [← LLM](LLM.md) | [↑ FDE Index](README_old.md) | [AI Chatbots →](AI%20Chatbots.md)
+> [← LLM](LLM.md) | [↑ FDE Index](README.md) | [AI Chatbots →](AI%20Chatbots.md)

@@ -1,6 +1,6 @@
 # Predictive AI
 
-> [← Generative AI](Generative%20AI.md) | [↑ FDE Index](README_old.md) | [Machine Learning →](Machine%20Learning.md)
+> [← Generative AI](Generative%20AI.md) | [↑ FDE Index](README.md) | [Machine Learning →](Machine%20Learning.md)
 
 Predictive AI uses historical data and models to forecast outcomes, trends, or anomalies.
 
@@ -34,4 +34,4 @@ Predictive AI uses historical data and models to forecast outcomes, trends, or a
 
 ---
 
-> [← Generative AI](Generative%20AI.md) | [↑ FDE Index](README_old.md) | [Machine Learning →](Machine%20Learning.md)
+> [← Generative AI](Generative%20AI.md) | [↑ FDE Index](README.md) | [Machine Learning →](Machine%20Learning.md)

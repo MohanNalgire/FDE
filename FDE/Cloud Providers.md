@@ -1,6 +1,6 @@
 # Cloud Providers
 
-> [← Multi-Cloud](Multi-Cloud.md) | [↑ FDE Index](README_old.md) | [AWS →](AWS.md)
+> [← Multi-Cloud](Multi-Cloud.md) | [↑ FDE Index](README.md) | [AWS →](AWS.md)
 
 Cloud providers are companies that deliver cloud computing services such as compute, storage, networking, databases, security, and AI over the internet.
 
@@ -171,4 +171,4 @@ Related: [CloudOps](CloudOps.md), [FinOps](FinOps.md), [DevOps](DevOps.md)
 
 ---
 
-> [← Multi-Cloud](Multi-Cloud.md) | [↑ FDE Index](README_old.md) | [AWS →](AWS.md)
+> [← Multi-Cloud](Multi-Cloud.md) | [↑ FDE Index](README.md) | [AWS →](AWS.md)

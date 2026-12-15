@@ -1,6 +1,6 @@
 # Data, AI and Specialized Domain Ops
 
-> [← Pipeline](Pipeline.md) | [↑ FDE Index](README_old.md) | [DataOps →](DataOps.md)
+> [← Pipeline](Pipeline.md) | [↑ FDE Index](README.md) | [DataOps →](DataOps.md)
 
 This group covers operational practices for managing data, AI systems, and other specialized domains.
 
@@ -19,4 +19,4 @@ This group covers operational practices for managing data, AI systems, and other
 
 ---
 
-> [← Pipeline](Pipeline.md) | [↑ FDE Index](README_old.md) | [DataOps →](DataOps.md)
+> [← Pipeline](Pipeline.md) | [↑ FDE Index](README.md) | [DataOps →](DataOps.md)

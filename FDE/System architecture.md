@@ -1,6 +1,6 @@
 # System architecture
 
-> [← System Design](System%20Design.md) | [↑ FDE Index](README_old.md) | [Algorithmic complexity →](Algorithmic%20complexity.md)
+> [← System Design](System%20Design.md) | [↑ FDE Index](README.md) | [Algorithmic complexity →](Algorithmic%20complexity.md)
 
 System architecture defines the high-level structure of a software system: its components, their responsibilities, interactions, data flow, and the principles that guide decisions. It answers how a system is organized to meet functional and non-functional requirements.
 
@@ -263,4 +263,4 @@ System architecture defines the high-level structure of a software system: its c
 
 ---
 
-> [← System Design](System%20Design.md) | [↑ FDE Index](README_old.md) | [Algorithmic complexity →](Algorithmic%20complexity.md)
+> [← System Design](System%20Design.md) | [↑ FDE Index](README.md) | [Algorithmic complexity →](Algorithmic%20complexity.md)

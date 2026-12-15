@@ -1,5 +1,7 @@
 # Phase 1: Core Software Foundations (Weeks 1–5)
 
+> [← FDE Index](../../README.md) | [↑ FDE Index](../../README.md) | [Phase 2 →](Phase2.md)
+
 ## 1.1 Stage 1 · Terminal (Days 1–4)
 
 > **Prerequisite:** None (Start here)

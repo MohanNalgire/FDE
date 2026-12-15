@@ -1,6 +1,6 @@
 # JavaScript
 
-> [← Python](Python.md) | [↑ FDE Index](README_old.md) | [TypeScript →](TypeScript.md)
+> [← Python](Python.md) | [↑ FDE Index](README.md) | [TypeScript →](TypeScript.md)
 
 JavaScript is the core language of the web and a major server-side language through Node.js. For an FDE, JavaScript is essential for building integrations, web UIs, APIs, and event-driven systems.
 
@@ -235,4 +235,4 @@ JavaScript is the core language of the web and a major server-side language thro
 
 ---
 
-> [← Python](Python.md) | [↑ FDE Index](README_old.md) | [TypeScript →](TypeScript.md)
+> [← Python](Python.md) | [↑ FDE Index](README.md) | [TypeScript →](TypeScript.md)

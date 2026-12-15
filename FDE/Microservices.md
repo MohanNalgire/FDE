@@ -1,6 +1,6 @@
 # Microservices
 
-> [← Design Patterns](Design%20Patterns.md) | [↑ FDE Index](README_old.md) | [Microservices Patterns →](Microservices%20Patterns.md)
+> [← Design Patterns](Design%20Patterns.md) | [↑ FDE Index](README.md) | [Microservices Patterns →](Microservices%20Patterns.md)
 
 Microservices are an architectural style where an application is built as a collection of small, independent services that communicate over APIs.
 
@@ -46,4 +46,4 @@ Start with **Building Microservices** for the big-picture architecture, then use
 
 ---
 
-> [← Design Patterns](Design%20Patterns.md) | [↑ FDE Index](README_old.md) | [Microservices Patterns →](Microservices%20Patterns.md)
+> [← Design Patterns](Design%20Patterns.md) | [↑ FDE Index](README.md) | [Microservices Patterns →](Microservices%20Patterns.md)

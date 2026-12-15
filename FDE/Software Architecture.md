@@ -1,6 +1,6 @@
 # Software Architecture
 
-> [← Software Engineer](Software%20Engineer.html) | [↑ FDE Index](README_old.md) | [Software Product Engineer →](Software%20Product%20Engineer.html)
+> [← Software Engineer](Software%20Engineer.html) | [↑ FDE Index](README.md) | [Software Product Engineer →](Software%20Product%20Engineer.html)
 
 Software architecture defines the fundamental structure of a software system and the principles guiding its design and evolution.
 
@@ -18,4 +18,4 @@ Software architecture defines the fundamental structure of a software system and
 
 ---
 
-> [← Software Engineer](Software%20Engineer.html) | [↑ FDE Index](README_old.md) | [Software Product Engineer →](Software%20Product%20Engineer.html)
+> [← Software Engineer](Software%20Engineer.html) | [↑ FDE Index](README.md) | [Software Product Engineer →](Software%20Product%20Engineer.html)
