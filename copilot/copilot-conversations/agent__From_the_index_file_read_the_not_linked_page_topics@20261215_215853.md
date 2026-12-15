@@ -9,7 +9,7 @@ tags:
   - copilot-conversation
 sessionId: "ses_d8576e8feffen1D3QOShx9Tz8b"
 carriedMessages: 96
-usage: '{"usedTokens":484926,"contextWindow":4194304,"updatedAt":1797367775882}'
+usage: '{"usedTokens":486506,"contextWindow":4194304,"updatedAt":1797367887338}'
 ---
 
 **user**: From the index file read the not linked page topics and create a separate page for each topic and on the page create a detailed syllabus for each topic for the title 
@@ -2975,6 +2975,28 @@ Want me to add prev/up/next navigation to those 23 notes? I can chain them in th
 **user**: check if anything is missing
 [Timestamp: 2026/12/16 02:20:18]
 
-**ai**: 
+**ai**: Checked [[README]] after the column move — nothing is missing:
+
+| Check | Result |
+|---|---|
+| Master table rows | 46 |
+| Columns per row | 7 on every row |
+| Stage numbers | 1–46, no gaps, no duplicates |
+| Track / Job Roles | Filled on all 46 rows (6 tracks) |
+| Focus Area, SDLC, AI-SDLC, Tech & Deliverable, Phase & Stage | No empty cells |
+| Phase headings | 20, each linked to its syllabus file |
+| Phase-table rows | 46 stages + 5 frontend (F1–F5) |
+| Table of contents | 20 entries, all anchors resolve |
+| Links | 0 broken |
+| Blank lines before tables | All correct |
+
+The file is complete and consistent. The only known non-local links remain the `.html` role links, which resolve on the published GitHub Pages site.
 <!-- copilot-message {"tools":["@' import re, os, urllib.parse p = 'README.md' lines = open(p, encoding='utf-8').read().split('\\n') s = next(i for i, l in enumerate(lines) if l.startswith('## Master FDE Syllabus')) e = next(i for i in range(s+1, len(lines)) if lines[i].startswith('## ')) tbl = [l for l in lines[s:e] if l.startswith('|')] data = tbl[2:] print('rows:', len(data), '| all 7 cols:', all(l.count('|')-1 == 7 for l in tbl)) cols = [[c.strip() for c in l.strip().strip('|').split('|')] for l in data] print('stages:', len({c[1] for c in cols})) nums = [int(m.group(1)) for c in cols for m in [re.search(r'Stage (\\d+)', c[1])] if m] print('stage numbers:', len(nums), 'missing:', sorted(set(range(1,47))-set(nums)), 'dupes:', sorted({x for x in nums if nums.count(x)\u003e1})) print('tracks filled:', sum(1 for c in cols if c[0])) print('job roles filled:', sum(1 for c in cols if c[6])) print('focus empty:', sum(1 for c in cols if not c[2])) print('sdlc empty:', sum(1 for c in cols if not c[3])) print('ai-sdlc empty:', sum(1 for c in cols if not c[4])) print('tech/deliverable empty:', sum(1 for c in cols if not c[5])) print('phase&stage empty:', sum(1 for c in cols if not c[1])) '@ | python - (execute)","@' import re, os, urllib.parse p = 'README.md' t = open(p, encoding='utf-8').read() lines = t.split('\\n') bad = [] for m in re.finditer(r'\\[([^\\]]+)\\]\\(([^)]+)\\)', t): u = urllib.parse.unquote(m.group(2)) if u.startswith(('http', '#')) or not u: continue if not os.path.exists(os.path.normpath(os.path.join(os.path.dirname(p), u))): bad.append((m.group(1), u)) print('broken links:', len(bad), bad[:5]) def anchor(x): x = x.lower(); x = re.sub(r'[^\\w\\s-]', '', x); return x.strip().replace(' ', '-') heads = {anchor(m.group(1)) for m in (re.match(r'^### \\[(.*?)\\]\\(FDE/syllabus/Phase\\d+\\.md\\)\\s*$', l) for l in lines) if m} toc = [m.group(2) for m in (re.match(r'^- \\[(.*?)\\]\\(#(.*?)\\)$', l) for l in lines) if m] print('toc', len(toc), 'missing anchors', [x for x in toc if x not in heads]) ph = [l for l in lines if l.startswith('### [Phase')] print('phase headings', len(ph)) st = [l for l in lines if re.match(r'^\\|\\s*(F?\\d+)\\s*\\|', l)] print('macro rows', len(st), 'F', sum(1 for l in st if re.match(r'^\\|\\s*F\\d', l))) print('double blanks', sum(1 for i in range(1, len(lines)) if lines[i] == '' and lines[i-1] == '')) print('table w/o blank before', [i+1 for i, l in enumerate(lines) if l.startswith('|') and i and lines[i-1].strip() and not lines[i-1].startswith('|')]) '@ | python - (execute)"]} -->
 [Timestamp: 2026/12/16 02:20:18]
+
+**user**: push all
+[Timestamp: 2026/12/16 02:21:49]
+
+**ai**: 
+<!-- copilot-message {"tools":["git status --short | Select-Object -First 40; \"count: \" + (git status --short | Measure-Object).Count (execute)","git log --oneline -5; \"---\"; git add --all; git commit -m \"Update copilot conversation history\"; if ($LASTEXITCODE -eq 0) { git push } (execute)"]} -->
+[Timestamp: 2026/12/16 02:21:49]
