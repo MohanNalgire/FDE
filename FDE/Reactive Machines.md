@@ -1,6 +1,6 @@
 # Reactive Machines
 
-> [? ASI](ASI.md) | [? FDE Index](README.md) | [Limited Memory AI ?](Limited%20Memory%20AI.md)
+> [← ASI](ASI.md) | [↑ FDE Index](README.md) | [Limited Memory AI →](Limited%20Memory%20AI.md)
 
 Reactive Machines are AI systems that respond to current inputs without storing memories or learning from past experiences.
 
@@ -29,4 +29,4 @@ Reactive Machines are AI systems that respond to current inputs without storing 
 
 ---
 
-> [? ASI](ASI.md) | [? FDE Index](README.md) | [Limited Memory AI ?](Limited%20Memory%20AI.md)
+> [← ASI](ASI.md) | [↑ FDE Index](README.md) | [Limited Memory AI →](Limited%20Memory%20AI.md)

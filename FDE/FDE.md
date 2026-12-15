@@ -1,6 +1,6 @@
 # FDE (Forward Deployed Engineer)
 
-> [? Main Index](..%2FREADME.md) | [? FDE Index](README.md) | [Foundation & learn languages ?](Foundation%20%26%20learn%20languages.md)
+> [← Main Index](..%2FREADME.md) | [↑ FDE Index](README.md) | [Foundation & learn languages →](Foundation%20%26%20learn%20languages.md)
 
 A **Forward Deployed Engineer (FDE)** is a software engineer who works directly with customers to understand real problems and build, deploy, and adapt solutions in real-world environments.
 
@@ -49,6 +49,7 @@ FDE roles typically progress from junior/associate levels to leadership roles. T
 ## FDE vs Other Roles
 
 ### FDE vs Software Engineer
+
 | Difference Point | FDE (Forward Deployed Engineer) | Software Engineer |
 |---|---|---|
 | Primary focus | Solve customer problems in real deployment contexts | Build and maintain product/software features |
@@ -58,6 +59,7 @@ FDE roles typically progress from junior/associate levels to leadership roles. T
 | Customer interaction | High, frequent, direct | Low to medium (depends on team) |
 
 ### FDE vs Solution Engineer
+
 | Difference Point | FDE (Forward Deployed Engineer) | Solution Engineer |
 |---|---|---|
 | Primary focus | Build and deploy production-ready solutions | Design and demonstrate solutions to fit customer needs |
@@ -67,6 +69,7 @@ FDE roles typically progress from junior/associate levels to leadership roles. T
 | Output | Working deployed system | Demo, architecture proposal, or proof of concept |
 
 ### FDE vs Platform Engineer
+
 | Difference Point | FDE (Forward Deployed Engineer) | Platform Engineer |
 |---|---|---|
 | Primary focus | Customer-facing solutions on top of platforms | Internal developer platform and tooling |
@@ -76,6 +79,7 @@ FDE roles typically progress from junior/associate levels to leadership roles. T
 | Feedback loop | Directly from customer usage | From internal developer experience and operations |
 
 ### FDE vs Software Product Engineer
+
 | Difference Point | FDE (Forward Deployed Engineer) | Software Product Engineer |
 |---|---|---|
 | Primary focus | Deploy/adapt solutions for specific customer contexts | Build product features for broad user needs |
@@ -100,4 +104,4 @@ FDE roles typically progress from junior/associate levels to leadership roles. T
 
 ---
 
-> [? Main Index](..%2FREADME.md) | [? FDE Index](README.md) | [Foundation & learn languages ?](Foundation%20%26%20learn%20languages.md)
+> [← Main Index](..%2FREADME.md) | [↑ FDE Index](README.md) | [Foundation & learn languages →](Foundation%20%26%20learn%20languages.md)

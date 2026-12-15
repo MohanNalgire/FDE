@@ -1,6 +1,6 @@
 # Design Patterns
 
-> [? Design Architecture](Design%20Architecture.md) | [? FDE Index](README.md) | [Microservices ?](Microservices.md)
+> [← Design Architecture](Design%20Architecture.md) | [↑ FDE Index](README.md) | [Microservices →](Microservices.md)
 
 Design patterns are reusable solutions to common software design problems.
 
@@ -16,4 +16,4 @@ Design patterns are reusable solutions to common software design problems.
 
 ---
 
-> [? Design Architecture](Design%20Architecture.md) | [? FDE Index](README.md) | [Microservices ?](Microservices.md)
+> [← Design Architecture](Design%20Architecture.md) | [↑ FDE Index](README.md) | [Microservices →](Microservices.md)

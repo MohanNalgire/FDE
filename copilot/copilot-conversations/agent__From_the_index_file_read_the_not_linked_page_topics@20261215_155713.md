@@ -7,7 +7,7 @@ model: '{"baseModelId":"opencode/big-pickle","effort":null}'
 tags:
   - copilot-conversation
 topic: "FDE foundation to complexity syllabi"
-usage: '{"usedTokens":76346,"contextWindow":200000,"updatedAt":1797338676700}'
+usage: '{"usedTokens":90936,"contextWindow":200000,"updatedAt":1797339085693}'
 ---
 
 **user**: From the index file read the not linked page topics and create a separate page for each topic and on the page create a detailed syllabus for each topic for the title 
@@ -438,3 +438,28 @@ I’ve kept the updates in `FDE/` and updated the root [[README]] to link to `FD
 **ai**: 
 <!-- copilot-message {"tools":["Get-ChildItem \"quartz/content\" -Force | Select-Object Mode, Name | Format-Table -AutoSize (execute)","$fde = (Get-ChildItem \"FDE\" -Filter \"*.md\").Name $qc = (Get-ChildItem \"quartz/content\" -Filter \"*.md\").Name \"FDE md count=$($fde.Count); quartz/content md count=$($qc.Count)\" \"--- Only in quartz/content ---\" $qc | Where-Object { $fde -notcontains $_ } \"--- Only in FDE ---\" $fde | Where-Object { $qc -notcontains $_ } (execute)","Get-Item \"quartz/content/Python.md\",\"quartz/content/README.md\",\"quartz/content/index.md\" | Select-Object Name, LinkType, Target, Length (execute)","$i = Get-Item \"quartz/content/Python.md\"; \"LinkType=[$($i.LinkType)]\"; \"Attributes=$($i.Attributes)\"; \"Target=$($i.Target)\"; \"IsSymlink=$($i.Attributes -band [IO.FileAttributes]::ReparsePoint)\"; \"---\"; \"FDE Python Length=$((Get-Item 'FDE/Python.md').Length)\" (execute)","fsutil hardlink list \"quartz\\content\\Python.md\" 2\u003e&1 | Select-Object -First 5; \"--- fsutil reparse ---\"; fsutil reparsepoint query \"quartz\\content\\Python.md\" 2\u003e&1 | Select-Object -First 5 (execute)","foreach ($n in \"README.md\",\"index.md\",\"Algorithmic complexity.md\") { $p = \"quartz/content/$n\"; \"[$n]\"; fsutil hardlink list \"quartz\\content\\$n\" 2\u003e&1 | Select-Object -First 3 } (execute)"]} -->
 [Timestamp: 2026/12/15 18:13:12]
+
+**user**: https://mohannalgire.github.io/FDE/FDE/FDE.html the tables are not showing properly fix them for github pages
+[Timestamp: 2026/12/15 18:18:07]
+
+**ai**: I found the cause: in Quartz/GitHub Pages, a Markdown table must be preceded by a blank line. Several tables sit directly under a heading, so they render as raw text. I’ll add the missing blank lines across all notes.The tables are fixed. I also noticed the navigation arrows were mangled into `?` on the published pages (and in the source). I'll fix those too so the prev/up/next buttons display correctly.Fixed. The cause and resolution:
+
+**Problem:** In Quartz (GitHub Pages), a Markdown table must be preceded by a blank line. The tables under `### FDE vs ...` headings (and several others) had no blank line, so they rendered as raw text.
+
+**Changes made:**
+- Added a blank line before all affected tables in:
+  - `FDE/FDE.md` (the page you linked — all 4 "FDE vs ..." tables)
+  - `FDE/Data Structure.md`
+  - `FDE/Algorithmic complexity.md`
+  - `FDE/System Design.md`
+- Verified all notes: no table still directly follows a heading/text without a blank line.
+- Fixed the navigation arrows that were rendering as `?` (they’re now `←`, `↑`, `→`) across 76 FDE notes.
+
+The FDE notes are hard-linked into `quartz/content`, so the updated content is already visible to Quartz — no recopy needed. Rebuild/publish your Quartz site to see the tables render correctly:
+
+```powershell
+cd D:\Obsidion_notes\quartz
+npx quartz build
+```
+<!-- copilot-message {"tools":["grep (search): FDE/FDE.md","read (read): FDE/FDE.md","webfetch (fetch)","$lines = Get-Content \"FDE/FDE.md\"; foreach ($n in 27,53,62,71,80) { $l = $lines[$n-1]; $codes = ($l.ToCharArray() | Select-Object -First 12 | ForEach-Object { [int]$_ }) -join ','; \"line $n : $l\"; \" codes: $codes\" } (execute)","@' import os,re root=\"FDE\" issues=[] for fn in sorted(os.listdir(root)): if not fn.endswith('.md'): continue path=os.path.join(root,fn) lines=open(path,encoding='utf-8').read().split('\\n') for i,l in enumerate(lines): if l.startswith('|') and i\u003e0: prev=lines[i-1].strip() if prev!='' and not prev.startswith('|') and l.startswith('| '): # this is a table header directly after non-table text issues.append((fn,i+1,prev)) print(\"COUNT\",len(issues)) for x in issues[:60]: print(x) '@ | python - (execute)","edit (edit): FDE/FDE.md","edit (edit): FDE/Algorithmic complexity.md","edit (edit): FDE/Data Structure.md","edit (edit): FDE/System Design.md","@' import os root=\"FDE\" issues=[] for fn in sorted(os.listdir(root)): if not fn.endswith('.md'): continue lines=open(os.path.join(root,fn),encoding='utf-8').read().split('\\n') for i,l in enumerate(lines): if l.startswith('|') and i\u003e0: prev=lines[i-1].strip() if prev!='' and not prev.startswith('|') and l.startswith('| '): issues.append((fn,i+1,prev)) print(\"REMAINING\",len(issues)) for x in issues: print(x) '@ | python - (execute)","grep (search): FDE","write (edit): fix_nav.py","python fix_nav.py; Remove-Item \"fix_nav.py\" -Force (execute)","fsutil hardlink list \"quartz\\content\\FDE.md\"; \"--- compare ---\"; $a=(Get-FileHash \"FDE/FDE.md\").Hash; $b=(Get-FileHash \"quartz/content/FDE.md\").Hash; \"FDE=$a\"; \"quartz=$b\"; \"MATCH=$($a -eq $b)\" (execute)"]} -->
+[Timestamp: 2026/12/15 18:18:07]

@@ -1,6 +1,6 @@
 # LLM
 
-> [? Language Model](Language%20Model.md) | [? FDE Index](README.md) | [RAG ?](RAG.md)
+> [← Language Model](Language%20Model.md) | [↑ FDE Index](README.md) | [RAG →](RAG.md)
 
 A Large Language Model (LLM) is a language model trained on large amounts of text (and sometimes other data) to perform a wide range of language tasks.
 
@@ -18,4 +18,4 @@ A Large Language Model (LLM) is a language model trained on large amounts of tex
 
 ---
 
-> [? Language Model](Language%20Model.md) | [? FDE Index](README.md) | [RAG ?](RAG.md)
+> [← Language Model](Language%20Model.md) | [↑ FDE Index](README.md) | [RAG →](RAG.md)

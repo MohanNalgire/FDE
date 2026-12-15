@@ -1,6 +1,6 @@
 # Algorithmic complexity
 
-> [? System architecture](System%20architecture.md) | [? FDE Index](README.md) | [AI ?](AI.md)
+> [← System architecture](System%20architecture.md) | [↑ FDE Index](README.md) | [AI →](AI.md)
 
 Algorithmic complexity describes how an algorithm's resource usage (time or space) grows as the input size grows. It helps compare algorithms, predict performance, and choose the right approach for a problem.
 
@@ -171,6 +171,7 @@ For recurrences of the form $T(n) = aT(n/b) + f(n)$, Master theorem gives asympt
 ### 10. Complexity of common data structures
 
 #### Arrays
+
 | Operation | Complexity |
 |---|---:|
 | Access | $O(1)$ |
@@ -179,6 +180,7 @@ For recurrences of the form $T(n) = aT(n/b) + f(n)$, Master theorem gives asympt
 | Append (dynamic) | Amortized $O(1)$ |
 
 #### Hash map / set (average)
+
 | Operation | Average | Worst |
 |---|---:|---:|
 | Lookup | $O(1)$ | $O(n)$ |
@@ -186,6 +188,7 @@ For recurrences of the form $T(n) = aT(n/b) + f(n)$, Master theorem gives asympt
 | Delete | $O(1)$ | $O(n)$ |
 
 #### Balanced BST
+
 | Operation | Complexity |
 |---|---:|
 | Search | $O(\log n)$ |
@@ -193,6 +196,7 @@ For recurrences of the form $T(n) = aT(n/b) + f(n)$, Master theorem gives asympt
 | Delete | $O(\log n)$ |
 
 #### Heap
+
 | Operation | Complexity |
 |---|---:|
 | Peek | $O(1)$ |
@@ -259,4 +263,4 @@ For recurrences of the form $T(n) = aT(n/b) + f(n)$, Master theorem gives asympt
 
 ---
 
-> [? System architecture](System%20architecture.md) | [? FDE Index](README.md) | [FDE Index ?](README.md)
+> [← System architecture](System%20architecture.md) | [↑ FDE Index](README.md) | [FDE Index →](README.md)

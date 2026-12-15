@@ -1,6 +1,6 @@
 # Data Structure
 
-> [? TypeScript](TypeScript.md) | [? FDE Index](README.md) | [System Design ?](System%20Design.md)
+> [← TypeScript](TypeScript.md) | [↑ FDE Index](README.md) | [System Design →](System%20Design.md)
 
 A data structure is a way to organize, store, and access data so operations can be performed efficiently. Choosing the right data structure is a core engineering skill and the foundation for algorithms, system design, and performance.
 
@@ -51,6 +51,7 @@ A data structure is a way to organize, store, and access data so operations can 
 - Fixed-size in low-level languages; dynamic arrays in Python/JS.
 
 #### 2.2 Operations and complexity
+
 | Operation | Typical complexity | Notes |
 |---|---:|---|
 | Access by index | $O(1)$ | Direct address |
@@ -97,6 +98,7 @@ A data structure is a way to organize, store, and access data so operations can 
 - Circular linked list.
 
 #### 4.3 Operations and complexity
+
 | Operation | Singly linked | Notes |
 |---|---:|---|
 | Access by index | $O(n)$ | Traverse from head |
@@ -146,6 +148,7 @@ A data structure is a way to organize, store, and access data so operations can 
 - Priority queue (often heap-backed).
 
 #### 6.3 Complexity
+
 | Structure | Enqueue | Dequeue | Notes |
 |---|---:|---:|---|
 | Queue (linked list/deque) | $O(1)$ | $O(1)$ | Efficient ends |
@@ -171,6 +174,7 @@ A data structure is a way to organize, store, and access data so operations can 
 - Load factor and resizing/rehashing.
 
 #### 7.3 Operations and complexity
+
 | Operation | Average | Worst case | Notes |
 |---|---:|---:|---|
 | Insert | $O(1)$ | $O(n)$ | Worst case with many collisions |
@@ -238,6 +242,7 @@ A data structure is a way to organize, store, and access data so operations can 
 - DAG (Directed Acyclic Graph).
 
 #### 9.2 Representations
+
 | Representation | Space | Good for |
 |---|---:|---|
 | Adjacency list | $O(V + E)$ | Sparse graphs |
@@ -316,4 +321,4 @@ A data structure is a way to organize, store, and access data so operations can 
 
 ---
 
-> [? TypeScript](TypeScript.md) | [? FDE Index](README.md) | [System Design ?](System%20Design.md)
+> [← TypeScript](TypeScript.md) | [↑ FDE Index](README.md) | [System Design →](System%20Design.md)

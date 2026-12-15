@@ -1,6 +1,6 @@
 # System Design
 
-> [? Data Structure](Data%20Structure.md) | [? FDE Index](README.md) | [System architecture ?](System%20architecture.md)
+> [← Data Structure](Data%20Structure.md) | [↑ FDE Index](README.md) | [System architecture →](System%20architecture.md)
 
 System design is the process of defining components, data flows, interfaces, and trade-offs to meet functional and non-functional requirements. For an FDE, system design means building solutions that are reliable, scalable, secure, and practical for customer environments.
 
@@ -137,6 +137,7 @@ System design is the process of defining components, data flows, interfaces, and
 ### 7. Data storage
 
 #### 7.1 Database types
+
 | Type | Examples | Best for |
 |---|---|---|
 | Relational (SQL) | PostgreSQL, MySQL | Structured data, transactions, joins |
@@ -306,4 +307,4 @@ For each problem, practice:
 
 ---
 
-> [? Data Structure](Data%20Structure.md) | [? FDE Index](README.md) | [System architecture ?](System%20architecture.md)
+> [← Data Structure](Data%20Structure.md) | [↑ FDE Index](README.md) | [System architecture →](System%20architecture.md)

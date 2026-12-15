@@ -1,6 +1,6 @@
 # API
 
-> [? Microservice Architectures](Microservice%20Architectures.md) | [? FDE Index](README.md) | [API Architectures ?](API%20Architectures.md)
+> [← Microservice Architectures](Microservice%20Architectures.md) | [↑ FDE Index](README.md) | [API Architectures →](API%20Architectures.md)
 
 An API (Application Programming Interface) is a contract that allows software systems to communicate with each other.
 
@@ -19,4 +19,4 @@ An API (Application Programming Interface) is a contract that allows software sy
 
 ---
 
-> [? Microservice Architectures](Microservice%20Architectures.md) | [? FDE Index](README.md) | [API Architectures ?](API%20Architectures.md)
+> [← Microservice Architectures](Microservice%20Architectures.md) | [↑ FDE Index](README.md) | [API Architectures →](API%20Architectures.md)

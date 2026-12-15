@@ -1,6 +1,6 @@
 # FDE Index
 
-> [? Main Index](../README.md) | [Open FDE Folder](./) | [Next: Forward Deployed Engineer (FDE) ?](FDE.md)
+> [← Main Index](../README.md) | [Open FDE Folder](./) | [Next: Forward Deployed Engineer (FDE) →](FDE.md)
 
 This folder is the knowledge base for the **Forward Deployed Engineer (FDE)** learning path. Use this README as the main index for all topics.
 

@@ -1,6 +1,6 @@
 # gRPC
 
-> [? GraphQL](GraphQL.md) | [? FDE Index](README.md) | [Cloud ?](Cloud.md)
+> [← GraphQL](GraphQL.md) | [↑ FDE Index](README.md) | [Cloud →](Cloud.md)
 
 gRPC is a high-performance RPC (Remote Procedure Call) framework that uses Protocol Buffers and HTTP/2.
 
@@ -17,4 +17,4 @@ gRPC is a high-performance RPC (Remote Procedure Call) framework that uses Proto
 
 ---
 
-> [? GraphQL](GraphQL.md) | [? FDE Index](README.md) | [Cloud ?](Cloud.md)
+> [← GraphQL](GraphQL.md) | [↑ FDE Index](README.md) | [Cloud →](Cloud.md)

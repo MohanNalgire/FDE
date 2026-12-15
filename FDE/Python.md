@@ -1,6 +1,6 @@
 # Python
 
-> [? Foundation & learn languages](Foundation%20%26%20learn%20languages.md) | [? FDE Index](README.md) | [JavaScript ?](JavaScript.md)
+> [← Foundation & learn languages](Foundation%20%26%20learn%20languages.md) | [↑ FDE Index](README.md) | [JavaScript →](JavaScript.md)
 
 Python is a high-level, general-purpose language valued for readability, rapid development, and a rich ecosystem. For an FDE, Python is essential for scripting, automation, APIs, data handling, and AI/ML-adjacent workflows.
 
@@ -266,4 +266,4 @@ Python is a high-level, general-purpose language valued for readability, rapid d
 
 ---
 
-> [? Foundation & learn languages](Foundation%20%26%20learn%20languages.md) | [? FDE Index](README.md) | [JavaScript ?](JavaScript.md)
+> [← Foundation & learn languages](Foundation%20%26%20learn%20languages.md) | [↑ FDE Index](README.md) | [JavaScript →](JavaScript.md)

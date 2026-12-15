@@ -1,6 +1,6 @@
 # AI Agents
 
-> [? Computer Vision](Computer%20Vision.md) | [? FDE Index](README.md) | [Agentic AI ?](Agentic%20AI.md)
+> [← Computer Vision](Computer%20Vision.md) | [↑ FDE Index](README.md) | [Agentic AI →](Agentic%20AI.md)
 
 An AI agent is a system that can perceive context, reason, and take actions to achieve a goal.
 
@@ -18,4 +18,4 @@ An AI agent is a system that can perceive context, reason, and take actions to a
 
 ---
 
-> [? Computer Vision](Computer%20Vision.md) | [? FDE Index](README.md) | [Agentic AI ?](Agentic%20AI.md)
+> [← Computer Vision](Computer%20Vision.md) | [↑ FDE Index](README.md) | [Agentic AI →](Agentic%20AI.md)

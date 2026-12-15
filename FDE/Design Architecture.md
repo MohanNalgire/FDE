@@ -1,6 +1,6 @@
 # Design Architecture
 
-> [? AI Chatbots](AI%20Chatbots.md) | [? FDE Index](README.md) | [Design Patterns ?](Design%20Patterns.md)
+> [← AI Chatbots](AI%20Chatbots.md) | [↑ FDE Index](README.md) | [Design Patterns →](Design%20Patterns.md)
 
 Design architecture defines the high-level structure of a system, its components, and how they interact.
 
@@ -18,4 +18,4 @@ Design architecture defines the high-level structure of a system, its components
 
 ---
 
-> [? AI Chatbots](AI%20Chatbots.md) | [? FDE Index](README.md) | [Design Patterns ?](Design%20Patterns.md)
+> [← AI Chatbots](AI%20Chatbots.md) | [↑ FDE Index](README.md) | [Design Patterns →](Design%20Patterns.md)

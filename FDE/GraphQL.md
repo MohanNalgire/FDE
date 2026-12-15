@@ -1,6 +1,6 @@
 # GraphQL
 
-> [? REST](REST.md) | [? FDE Index](README.md) | [gRPC ?](gRPC.md)
+> [← REST](REST.md) | [↑ FDE Index](README.md) | [gRPC →](gRPC.md)
 
 GraphQL is a query language and API runtime that lets clients request exactly the data they need.
 
@@ -17,4 +17,4 @@ GraphQL is a query language and API runtime that lets clients request exactly th
 
 ---
 
-> [? REST](REST.md) | [? FDE Index](README.md) | [gRPC ?](gRPC.md)
+> [← REST](REST.md) | [↑ FDE Index](README.md) | [gRPC →](gRPC.md)

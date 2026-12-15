@@ -1,6 +1,6 @@
 # AWS
 
-> [? Cloud Providers](Cloud%20Providers.md) | [? FDE Index](README.md) | [Azure ?](Azure.md)
+> [← Cloud Providers](Cloud%20Providers.md) | [↑ FDE Index](README.md) | [Azure →](Azure.md)
 
 Amazon Web Services (AWS) is a cloud computing platform providing a broad set of infrastructure and application services.
 
@@ -17,4 +17,4 @@ Amazon Web Services (AWS) is a cloud computing platform providing a broad set of
 
 ---
 
-> [? Cloud Providers](Cloud%20Providers.md) | [? FDE Index](README.md) | [Azure ?](Azure.md)
+> [← Cloud Providers](Cloud%20Providers.md) | [↑ FDE Index](README.md) | [Azure →](Azure.md)

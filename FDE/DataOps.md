@@ -1,6 +1,6 @@
 # DataOps
 
-> [? Data, AI and Specialized Domain Ops](Data%2C%20AI%20and%20Specialized%20Domain%20Ops.md) | [? FDE Index](README.md) | [MLOps ?](MLOps.md)
+> [← Data, AI and Specialized Domain Ops](Data%2C%20AI%20and%20Specialized%20Domain%20Ops.md) | [↑ FDE Index](README.md) | [MLOps →](MLOps.md)
 
 DataOps applies agile and DevOps practices to data management to improve the quality, speed, and reliability of data pipelines and analytics.
 
@@ -17,4 +17,4 @@ DataOps applies agile and DevOps practices to data management to improve the qua
 
 ---
 
-> [? Data, AI and Specialized Domain Ops](Data%2C%20AI%20and%20Specialized%20Domain%20Ops.md) | [? FDE Index](README.md) | [MLOps ?](MLOps.md)
+> [← Data, AI and Specialized Domain Ops](Data%2C%20AI%20and%20Specialized%20Domain%20Ops.md) | [↑ FDE Index](README.md) | [MLOps →](MLOps.md)

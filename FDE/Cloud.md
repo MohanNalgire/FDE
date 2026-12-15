@@ -1,6 +1,6 @@
 # Cloud Computing
 
-> [? gRPC](gRPC.md) | [? FDE Index](README.md) | [Multi-Cloud ?](Multi-Cloud.md)
+> [← gRPC](gRPC.md) | [↑ FDE Index](README.md) | [Multi-Cloud →](Multi-Cloud.md)
 
 Cloud computing is the on-demand delivery of computing resources over the internet ("the cloud") so users can access servers, storage, databases, networking, software, analytics, and AI without owning and managing all physical infrastructure themselves.
 
@@ -371,4 +371,4 @@ Cloud services are the actual capabilities offered by providers.
 
 ---
 
-> [? gRPC](gRPC.md) | [? FDE Index](README.md) | [Multi-Cloud ?](Multi-Cloud.md)
+> [← gRPC](gRPC.md) | [↑ FDE Index](README.md) | [Multi-Cloud →](Multi-Cloud.md)

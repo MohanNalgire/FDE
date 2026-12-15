@@ -1,6 +1,6 @@
 # Software Product Engineer
 
-> [? Software Architecture](Software%20Architecture.md) | [? FDE Index](README.md) | [Platform Engineer ?](Platform%20Engineer.md)
+> [← Software Architecture](Software%20Architecture.md) | [↑ FDE Index](README.md) | [Platform Engineer →](Platform%20Engineer.md)
 
 A software product engineer builds software with strong focus on product outcomes, user needs, and business impact.
 
@@ -16,4 +16,4 @@ A software product engineer builds software with strong focus on product outcome
 
 ---
 
-> [? Software Architecture](Software%20Architecture.md) | [? FDE Index](README.md) | [Platform Engineer ?](Platform%20Engineer.md)
+> [← Software Architecture](Software%20Architecture.md) | [↑ FDE Index](README.md) | [Platform Engineer →](Platform%20Engineer.md)

@@ -1,6 +1,6 @@
 # ASI (Artificial Superintelligence)
 
-> [? AGI](AGI.md) | [? FDE Index](README.md) | [Reactive Machines ?](Reactive%20Machines.md)
+> [← AGI](AGI.md) | [↑ FDE Index](README.md) | [Reactive Machines →](Reactive%20Machines.md)
 
 ## Definition
 
@@ -31,4 +31,4 @@
 
 ---
 
-> [? AGI](AGI.md) | [? FDE Index](README.md) | [Reactive Machines ?](Reactive%20Machines.md)
+> [← AGI](AGI.md) | [↑ FDE Index](README.md) | [Reactive Machines →](Reactive%20Machines.md)

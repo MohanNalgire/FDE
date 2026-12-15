@@ -1,6 +1,6 @@
 # AI Chatbots
 
-> [? RAG](RAG.md) | [? FDE Index](README.md) | [Design Architecture ?](Design%20Architecture.md)
+> [← RAG](RAG.md) | [↑ FDE Index](README.md) | [Design Architecture →](Design%20Architecture.md)
 
 AI chatbots are conversational systems that interact with users through text or voice to answer questions, complete tasks, or provide support.
 
@@ -18,4 +18,4 @@ AI chatbots are conversational systems that interact with users through text or 
 
 ---
 
-> [? RAG](RAG.md) | [? FDE Index](README.md) | [Design Architecture ?](Design%20Architecture.md)
+> [← RAG](RAG.md) | [↑ FDE Index](README.md) | [Design Architecture →](Design%20Architecture.md)

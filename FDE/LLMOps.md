@@ -1,6 +1,6 @@
 # LLMOps
 
-> [? GenAIOps](GenAIOps.md) | [? FDE Index](README.md) | [NetOps ?](NetOps.md)
+> [← GenAIOps](GenAIOps.md) | [↑ FDE Index](README.md) | [NetOps →](NetOps.md)
 
 LLMOps is the set of practices and tools for deploying, monitoring, and maintaining LLM-powered applications.
 
@@ -18,4 +18,4 @@ LLMOps is the set of practices and tools for deploying, monitoring, and maintain
 
 ---
 
-> [? GenAIOps](GenAIOps.md) | [? FDE Index](README.md) | [NetOps ?](NetOps.md)
+> [← GenAIOps](GenAIOps.md) | [↑ FDE Index](README.md) | [NetOps →](NetOps.md)

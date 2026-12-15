@@ -1,6 +1,6 @@
 # API Types
 
-> [? API Architectures](API%20Architectures.md) | [? FDE Index](README.md) | [REST ?](REST.md)
+> [← API Architectures](API%20Architectures.md) | [↑ FDE Index](README.md) | [REST →](REST.md)
 
 APIs can be categorized by audience, protocol/style, and access level.
 
@@ -17,4 +17,4 @@ APIs can be categorized by audience, protocol/style, and access level.
 
 ---
 
-> [? API Architectures](API%20Architectures.md) | [? FDE Index](README.md) | [REST ?](REST.md)
+> [← API Architectures](API%20Architectures.md) | [↑ FDE Index](README.md) | [REST →](REST.md)
