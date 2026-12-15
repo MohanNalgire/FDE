@@ -1,6 +1,6 @@
 # AIOps
 
-> [← MLOps](MLOps.md) | [↑ FDE Index](README.md) | [GenAIOps →](GenAIOps.md)
+> [← MLOps](MLOps.md) | [↑ FDE Index](README_old.md) | [GenAIOps →](GenAIOps.md)
 
 AIOps uses AI and machine learning to automate and improve IT operations.
 
@@ -17,4 +17,4 @@ AIOps uses AI and machine learning to automate and improve IT operations.
 
 ---
 
-> [← MLOps](MLOps.md) | [↑ FDE Index](README.md) | [GenAIOps →](GenAIOps.md)
+> [← MLOps](MLOps.md) | [↑ FDE Index](README_old.md) | [GenAIOps →](GenAIOps.md)

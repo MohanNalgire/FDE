@@ -1,6 +1,6 @@
 # Enterprise Software Architecture
 
-> [← SDLC](SDLC.md) | [↑ FDE Index](README.md) | [AI Workflow →](AI%20Workflow.md)
+> [← SDLC](SDLC.md) | [↑ FDE Index](README_old.md) | [AI Workflow →](AI%20Workflow.md)
 
 Enterprise software architecture aligns technology systems with business goals across an organization.
 
@@ -18,4 +18,4 @@ Enterprise software architecture aligns technology systems with business goals a
 
 ---
 
-> [← SDLC](SDLC.md) | [↑ FDE Index](README.md) | [AI Workflow →](AI%20Workflow.md)
+> [← SDLC](SDLC.md) | [↑ FDE Index](README_old.md) | [AI Workflow →](AI%20Workflow.md)

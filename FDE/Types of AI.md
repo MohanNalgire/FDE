@@ -1,6 +1,6 @@
 # Types of AI
 
-> [← AI](AI.md) | [↑ FDE Index](README.md) | [Narrow AI →](Narrow%20AI.md)
+> [← AI](AI.md) | [↑ FDE Index](README_old.md) | [Narrow AI →](Narrow%20AI.md)
 
 AI can be classified in multiple ways depending on **capability**, **functionality**, and **practical use/technology**.
 
@@ -148,4 +148,4 @@ This classification is based on what AI systems do in practice and the technique
 
 ---
 
-> [← AI](AI.md) | [↑ FDE Index](README.md) | [Narrow AI →](Narrow%20AI.md)
+> [← AI](AI.md) | [↑ FDE Index](README_old.md) | [Narrow AI →](Narrow%20AI.md)

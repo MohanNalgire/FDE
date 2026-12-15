@@ -1,6 +1,6 @@
 # gRPC
 
-> [← GraphQL](GraphQL.md) | [↑ FDE Index](README.md) | [WebSocket →](WebSocket.md)
+> [← GraphQL](GraphQL.md) | [↑ FDE Index](README_old.md) | [WebSocket →](WebSocket.md)
 
 gRPC is a high-performance RPC (Remote Procedure Call) framework that uses Protocol Buffers and HTTP/2. It provides synchronous RPC and streaming with binary payloads over HTTP/2, and is designed for low-latency internal microservices.
 
@@ -31,4 +31,4 @@ gRPC is a high-performance RPC (Remote Procedure Call) framework that uses Proto
 
 ---
 
-> [← GraphQL](GraphQL.md) | [↑ FDE Index](README.md) | [WebSocket →](WebSocket.md)
+> [← GraphQL](GraphQL.md) | [↑ FDE Index](README_old.md) | [WebSocket →](WebSocket.md)

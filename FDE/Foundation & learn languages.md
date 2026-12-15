@@ -1,6 +1,6 @@
 # Foundation & learn languages
 
-> [← FDE](FDE.md) | [↑ FDE Index](README.md) | [Python →](Python.md)
+> [← FDE](FDE.md) | [↑ FDE Index](README_old.md) | [Python →](Python.md)
 
 This page defines the foundational programming knowledge an FDE needs before moving into data structures, system design, and architecture. The goal is not just to "know syntax" but to think clearly, model problems, write reliable code, and learn new languages quickly.
 
@@ -216,4 +216,4 @@ When learning a new language, map these concepts:
 
 ---
 
-> [↑ FDE Index](README.md) | [↑ FDE Index](README.md) | [Python →](Python.md)
+> [↑ FDE Index](README_old.md) | [↑ FDE Index](README_old.md) | [Python →](Python.md)

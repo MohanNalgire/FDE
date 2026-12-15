@@ -1,6 +1,6 @@
 # Azure
 
-> [← AWS](AWS.md) | [↑ FDE Index](README.md) | [GCP →](GCP.md)
+> [← AWS](AWS.md) | [↑ FDE Index](README_old.md) | [GCP →](GCP.md)
 
 Microsoft Azure is a cloud computing platform offering services for compute, storage, networking, data, AI, and DevOps.
 
@@ -17,4 +17,4 @@ Microsoft Azure is a cloud computing platform offering services for compute, sto
 
 ---
 
-> [← AWS](AWS.md) | [↑ FDE Index](README.md) | [GCP →](GCP.md)
+> [← AWS](AWS.md) | [↑ FDE Index](README_old.md) | [GCP →](GCP.md)

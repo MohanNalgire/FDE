@@ -1,6 +1,6 @@
 # FDE (Forward Deployed Engineer)
 
-> [← Main Index](..%2FREADME.md) | [↑ FDE Index](README.md) | [Foundation & learn languages →](Foundation%20%26%20learn%20languages.md)
+> [← Main Index](..%2FREADME.md) | [↑ FDE Index](README_old.md) | [Foundation & learn languages →](Foundation%20%26%20learn%20languages.md)
 
 A **Forward Deployed Engineer (FDE)** is a software engineer who works directly with customers to understand real problems and build, deploy, and adapt solutions in real-world environments.
 
@@ -105,4 +105,4 @@ FDE roles typically progress from junior/associate levels to leadership roles. T
 
 ---
 
-> [← Main Index](..%2FREADME.md) | [↑ FDE Index](README.md) | [Foundation & learn languages →](Foundation%20%26%20learn%20languages.md)
+> [← Main Index](..%2FREADME.md) | [↑ FDE Index](README_old.md) | [Foundation & learn languages →](Foundation%20%26%20learn%20languages.md)

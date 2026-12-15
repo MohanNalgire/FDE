@@ -1,6 +1,6 @@
 # TypeScript
 
-> [← JavaScript](JavaScript.md) | [↑ FDE Index](README.md) | [Data Structure →](Data%20Structure.md)
+> [← JavaScript](JavaScript.md) | [↑ FDE Index](README_old.md) | [Data Structure →](Data%20Structure.md)
 
 TypeScript is a typed superset of JavaScript that compiles to JavaScript. It adds static type checking, better tooling, and safer refactoring. For an FDE, TypeScript is essential for building maintainable applications and understanding modern JS codebases.
 
@@ -225,4 +225,4 @@ TypeScript is a typed superset of JavaScript that compiles to JavaScript. It add
 
 ---
 
-> [← JavaScript](JavaScript.md) | [↑ FDE Index](README.md) | [Data Structure →](Data%20Structure.md)
+> [← JavaScript](JavaScript.md) | [↑ FDE Index](README_old.md) | [Data Structure →](Data%20Structure.md)

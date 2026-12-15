@@ -1,6 +1,6 @@
 # Machine Learning
 
-> [← Predictive AI](Predictive%20AI.md) | [↑ FDE Index](README.md) | [Deep Learning →](Deep%20Learning.md)
+> [← Predictive AI](Predictive%20AI.md) | [↑ FDE Index](README_old.md) | [Deep Learning →](Deep%20Learning.md)
 
 Machine Learning (ML) is a subset of [AI](AI.md) where systems learn patterns from data to make predictions or decisions without being explicitly programmed for every rule.
 
@@ -29,4 +29,4 @@ Machine Learning (ML) is a subset of [AI](AI.md) where systems learn patterns fr
 
 ---
 
-> [← Predictive AI](Predictive%20AI.md) | [↑ FDE Index](README.md) | [Deep Learning →](Deep%20Learning.md)
+> [← Predictive AI](Predictive%20AI.md) | [↑ FDE Index](README_old.md) | [Deep Learning →](Deep%20Learning.md)

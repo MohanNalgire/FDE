@@ -1,6 +1,6 @@
 # Data Structure
 
-> [← TypeScript](TypeScript.md) | [↑ FDE Index](README.md) | [System Design →](System%20Design.md)
+> [← TypeScript](TypeScript.md) | [↑ FDE Index](README_old.md) | [System Design →](System%20Design.md)
 
 A data structure is a way to organize, store, and access data so operations can be performed efficiently. Choosing the right data structure is a core engineering skill and the foundation for algorithms, system design, and performance.
 
@@ -321,4 +321,4 @@ A data structure is a way to organize, store, and access data so operations can 
 
 ---
 
-> [← TypeScript](TypeScript.md) | [↑ FDE Index](README.md) | [System Design →](System%20Design.md)
+> [← TypeScript](TypeScript.md) | [↑ FDE Index](README_old.md) | [System Design →](System%20Design.md)

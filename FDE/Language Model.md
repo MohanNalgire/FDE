@@ -1,6 +1,6 @@
 # Language Model
 
-> [← Agentic AI](Agentic%20AI.md) | [↑ FDE Index](README.md) | [LLM →](LLM.md)
+> [← Agentic AI](Agentic%20AI.md) | [↑ FDE Index](README_old.md) | [LLM →](LLM.md)
 
 A language model is an AI model trained to understand and generate human language by predicting tokens based on context.
 
@@ -17,4 +17,4 @@ A language model is an AI model trained to understand and generate human languag
 
 ---
 
-> [← Agentic AI](Agentic%20AI.md) | [↑ FDE Index](README.md) | [LLM →](LLM.md)
+> [← Agentic AI](Agentic%20AI.md) | [↑ FDE Index](README_old.md) | [LLM →](LLM.md)

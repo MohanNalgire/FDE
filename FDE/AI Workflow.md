@@ -1,6 +1,6 @@
 # AI Workflow
 
-> [← Enterprise Software Architecture](Enterprise%20Software%20Architecture.md) | [↑ FDE Index](README.md) | [Ways to interact with AI →](Ways%20to%20interact%20with%20AI.md)
+> [← Enterprise Software Architecture](Enterprise%20Software%20Architecture.md) | [↑ FDE Index](README_old.md) | [Ways to interact with AI →](Ways%20to%20interact%20with%20AI.md)
 
 An AI workflow is a structured sequence of steps that uses AI models and tools to complete a task or process.
 
@@ -20,4 +20,4 @@ An AI workflow is a structured sequence of steps that uses AI models and tools t
 
 ---
 
-> [← Enterprise Software Architecture](Enterprise%20Software%20Architecture.md) | [↑ FDE Index](README.md) | [Ways to interact with AI →](Ways%20to%20interact%20with%20AI.md)
+> [← Enterprise Software Architecture](Enterprise%20Software%20Architecture.md) | [↑ FDE Index](README_old.md) | [Ways to interact with AI →](Ways%20to%20interact%20with%20AI.md)

@@ -1,6 +1,6 @@
 # API Architectures
 
-> [← API](API.md) | [↑ FDE Index](README.md) | [API Types →](API%20Types.md)
+> [← API](API.md) | [↑ FDE Index](README_old.md) | [API Types →](API%20Types.md)
 
 API architectures define the style and structure used to design and expose APIs. The six primary styles are **REST, GraphQL, gRPC, WebSocket, Webhook, and SOAP**, each optimized for different communication patterns, payload constraints, and latency requirements.
 
@@ -99,4 +99,4 @@ API architectures define the style and structure used to design and expose APIs.
 
 ---
 
-> [← API](API.md) | [↑ FDE Index](README.md) | [API Types →](API%20Types.md)
+> [← API](API.md) | [↑ FDE Index](README_old.md) | [API Types →](API%20Types.md)

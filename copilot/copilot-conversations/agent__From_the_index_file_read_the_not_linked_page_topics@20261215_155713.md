@@ -73,7 +73,7 @@ Note: historical Copilot conversation logs still contain old `FDE/index` referen
 <!-- copilot-message {"notes":["quartz/content/README 1.md"]} -->
 [Timestamp: 2026/12/15 17:06:08]
 
-**ai**: Updated the root [[README]] to point to the FDE folder index:
+**ai**: Updated the root [[README_old]] to point to the FDE folder index:
 
 - Vault link: [[FDE/README|Forward Deployed Engineer (FDE) Index]]
 - Web link: [FDE Index](https://mohannalgire.github.io/FDE/)
@@ -86,7 +86,7 @@ This replaces the placeholder table with a proper link to the FDE notes.
 <!-- copilot-message {"notes":["quartz/content/README 1.md"]} -->
 [Timestamp: 2026/12/15 17:08:17]
 
-**ai**: Imported the full content from `FDE/index.md` / `FDE/README.md` into the root [[README]] so the outer README now contains the same FDE index.
+**ai**: Imported the full content from `FDE/index.md` / `FDE/README.md` into the root [[README_old]] so the outer README now contains the same FDE index.
 <!-- copilot-message {"tools":["read (read): FDE/README.md","write (edit): README.md"]} -->
 [Timestamp: 2026/12/15 17:08:17]
 
@@ -102,7 +102,7 @@ This replaces the placeholder table with a proper link to the FDE notes.
 - **Spaces/special characters**: filenames with spaces/commas need URL-encoded links (e.g. `Data%20Structure.md`).
 
 I updated these to GitHub-friendly Markdown links:
-- [[README]] (root)
+- [[README_old]] (root)
 - `FDE/README.md`
 - `FDE/index.md`
 
@@ -414,13 +414,13 @@ git push
 
 **ai**: Updated navigation across the FDE notes (in `FDE/`):
 
-- Fixed the root [[README]] to point to the `FDE/` folder pages (not `quartz/content/...`).
+- Fixed the root [[README_old]] to point to the `FDE/` folder pages (not `quartz/content/...`).
 - Added top/bottom navigation links on FDE pages in index order: **← Previous | ↑ FDE Index | Next →** (back/forth + up).
 - Added navigation to `FDE/README.md` and `FDE/index.md` (back to main index / next topic).
 
 Notes:
 - These are Markdown navigation links (work in Obsidian and GitHub). Obsidian doesn’t have native “buttons” in plain Markdown, but these act as clickable prev/next/up controls.
-- If you want, I can also make the root [[README]] use Obsidian wikilinks (`[[FDE/README|...]]`) instead of Markdown links for Obsidian-only use.
+- If you want, I can also make the root [[README_old]] use Obsidian wikilinks (`[[FDE/README|...]]`) instead of Markdown links for Obsidian-only use.
 <!-- copilot-message {"tools":["Get-Item \"FDE\" -ErrorAction SilentlyContinue | Select-Object Name, LinkType, Target; Get-Item \"quartz/content/FDE\" -ErrorAction SilentlyContinue | Select-Object Name, LinkType, Target (execute)","Test-Path \"FDE\"; Test-Path \"quartz/content/FDE\" (execute)","write (edit): README.md","@' import os from urllib.parse import quote base = \"FDE\" pages = [ (\"Foundation & learn languages.md\", \"Foundation & learn languages\"), (\"Python.md\", \"Python\"), (\"JavaScript.md\", \"JavaScript\"), (\"TypeScript.md\", \"TypeScript\"), (\"Data Structure.md\", \"Data Structure\"), (\"System Design.md\", \"System Design\"), (\"System architecture.md\", \"System architecture\"), (\"Algorithmic complexity.md\", \"Algorithmic complexity\"), ] def link(fn, label): return f\"[{label}]({quote(fn, safe='')})\" for i,(fn,title) in enumerate(pages): path = os.path.join(base, fn) text = open(path, encoding='utf-8').read() prev = link(pages[i-1][0], f\"← {pages[i-1][1]}\") if i\u003e0 else link(\"README.md\",\"← FDE Index\") up = link(\"README.md\", \"↑ FDE Index\") nxt = link(pages[i+1][0], f\"{pages[i+1][1]} →\") if i < len(pages)-1 else link(\"README.md\",\"FDE Index →\") nav = f\"\u003e {prev} | {up} | {nxt}\" lines = text.split('\\n') for j,l in enumerate(lines): if l.startswith('# '): k=j+1 # skip blank line if k < len(lines) and lines[k].strip()=='': k += 1 # replace existing parent/nav line if k < len(lines) and (lines[k].startswith('\u003e Parent:') or lines[k].startswith('\u003e [←') or lines[k].startswith('\u003e ←')): lines[k] = nav else: lines.insert(j+1, '') lines.insert(j+2, nav) break new = '\\n'.join(lines) # add bottom nav bottom = f\"---\\n\\n{prev} | {up} | {nxt}\\n\" if new.rstrip().endswith(\"FDE Index →\") or new.rstrip().endswith(\"↑ FDE Index\"): pass else: if not new.endswith('\\n'): new += '\\n' new += \"\\n---\\n\\n\" + nav + \"\\n\" open(path,'w',encoding='utf-8',newline='\\n').write(new) print('ok', fn) '@ | python - (execute)","@' import re, os from urllib.parse import quote, unquote readme = open('README.md',encoding='utf-8').read() # extract FDE links in order links = re.findall(r'\\((FDE/[^)]+\\.md)\\)', readme) # dedupe while preserving order seen=set(); ordered=[] for l in links: name = unquote(l.replace('FDE/','')) if name.lower() not in seen: seen.add(name.lower()); ordered.append(name) def mlink(fn,label): return f\"[{label}]({quote(fn,safe='')})\" for i, fn in enumerate(ordered): path = os.path.join('FDE', fn) if not os.path.exists(path): continue text = open(path,encoding='utf-8').read() prev = mlink(ordered[i-1], f\"← {os.path.splitext(ordered[i-1])[0]}\") if i\u003e0 else mlink('../README.md','← Main Index') up = mlink('README.md','↑ FDE Index') nxt = mlink(ordered[i+1], f\"{os.path.splitext(ordered[i+1])[0]} →\") if i < len(ordered)-1 else mlink('../README.md','Main Index →') nav = f\"\u003e {prev} | {up} | {nxt}\" # skip if already has this nav style if nav in text: continue lines = text.split('\\n') inserted=False for j,l in enumerate(lines): if l.startswith('# '): k=j+1 if k < len(lines) and lines[k].strip()=='': k+=1 if k < len(lines) and (lines[k].startswith('\u003e [←') or lines[k].startswith('\u003e ←') or lines[k].startswith('\u003e Parent:')): lines[k]=nav else: lines.insert(j+1,'') lines.insert(j+2,nav) inserted=True break if not inserted: continue new='\\n'.join(lines) if not new.rstrip().endswith(nxt) and '\\n---\\n\\n\u003e ' not in new[-200:]: if not new.endswith('\\n'): new+='\\n' new += f\"\\n---\\n\\n{nav}\\n\" open(path,'w',encoding='utf-8',newline='\\n').write(new) print('done') '@ | python - (execute)","@' import os from urllib.parse import quote path='FDE/README.md' text=open(path,encoding='utf-8').read() nav='\u003e [← Main Index](../README.md) | [Open FDE Folder](./) | [Next: Forward Deployed Engineer (FDE) →](FDE.md)' if nav not in text: text=text.replace('# FDE Index\\n', '# FDE Index\\n\\n'+nav+'\\n',1) open(path,'w',encoding='utf-8',newline='\\n').write(text) path2='FDE/index.md' if os.path.exists(path2): text=open(path2,encoding='utf-8').read() if nav not in text: text=text.replace('# FDE Index\\n', '# FDE Index\\n\\n'+nav+'\\n',1) open(path2,'w',encoding='utf-8',newline='\\n').write(text) print('ok') '@ | python - (execute)"]} -->
 [Timestamp: 2026/12/15 18:10:23]
 
@@ -429,7 +429,7 @@ Notes:
 
 **ai**: Understood — the notes are in `FDE/` (not `quartz/content/`).
 
-I’ve kept the updates in `FDE/` and updated the root [[README]] to link to `FDE/...`. If you want, I can also clean up the leftover duplicate note files in `quartz/content/`.
+I’ve kept the updates in `FDE/` and updated the root [[README_old]] to link to `FDE/...`. If you want, I can also clean up the leftover duplicate note files in `quartz/content/`.
 [Timestamp: 2026/12/15 18:12:34]
 
 **user**: sure do that
@@ -619,7 +619,7 @@ Note: this fixes the published site only — Obsidian won't treat `.html` links 
 <!-- copilot-message {"notes":["README.md"]} -->
 [Timestamp: 2026/12/15 18:38:59]
 
-**ai**: I'll check for duplicate and overlapping topics in the index, and compare it with the other index files.No exact duplicates: [[README]] has 73 labelled topics, 75 links, with **no repeated topic names and no repeated link targets**. But there are several topics that are effectively "the same" or heavily overlapping:
+**ai**: I'll check for duplicate and overlapping topics in the index, and compare it with the other index files.No exact duplicates: [[README_old]] has 73 labelled topics, 75 links, with **no repeated topic names and no repeated link targets**. But there are several topics that are effectively "the same" or heavily overlapping:
 
 ### Likely duplicates / same topic
 | Entries | Why they overlap |
@@ -640,7 +640,7 @@ Note: this fixes the published site only — Obsidian won't treat `.html` links 
 - There's also a duplicate *file* not listed in the index: `AI Workflow 1.md` alongside `AI Workflow.md` (entry 32 links to the correct one).
 
 ### Compared with the other indexes
-- [[FDE/index]] has the **same 71 topic targets** as [[README]] — they're the same list; the only differences are the four role links (root has `.md`, the FDE copy has the fixed `.html`) plus nav links.
+- [[FDE/index]] has the **same 71 topic targets** as [[README_old]] — they're the same list; the only differences are the four role links (root has `.md`, the FDE copy has the fixed `.html`) plus nav links.
 - [[FDE/README]] has the **same topic list too**, but written with Obsidian `[[wikilinks]]` instead of Markdown links.
 
 Do you want me to merge/remove the overlapping topics, or keep them as-is?
@@ -656,7 +656,7 @@ Do you want me to merge/remove the overlapping topics, or keep them as-is?
 Two things to flag before you push:
 
 1. **All note navigation is unaffected** — every `↑ FDE Index` link points to `README.md`, which is still in place, so those links stay intact.
-2. **The published landing page will break.** `/FDE/FDE/` (and `index.html`) was generated from this file. After pushing, that URL will likely 404 unless GitHub Pages falls back to `README.md`. [[README]] at the repo root remains the main index, but it lives one level up.
+2. **The published landing page will break.** `/FDE/FDE/` (and `index.html`) was generated from this file. After pushing, that URL will likely 404 unless GitHub Pages falls back to `README.md`. [[README_old]] at the repo root remains the main index, but it lives one level up.
 
 Also, in my previous answer I listed two "index" files — [[FDE/index]] and [[FDE/README]]. I deleted the one literally named `index.md`. If you actually meant `FDE/README.md`, tell me and I'll restore this one and delete that instead.
 
@@ -755,7 +755,7 @@ check these points and update me which are same in table
 <!-- copilot-message {"notes":["README.md"]} -->
 [Timestamp: 2026/12/15 18:41:38]
 
-**ai**: I checked every numbered entry in [[README]]. There are **no exact duplicates** — all 73 labelled topics have unique names and unique link targets. But these groups are effectively "the same" topic split across entries:
+**ai**: I checked every numbered entry in [[README_old]]. There are **no exact duplicates** — all 73 labelled topics have unique names and unique link targets. But these groups are effectively "the same" topic split across entries:
 
 ### Same / overlapping — candidates to merge
 
@@ -873,7 +873,7 @@ Examples of the FDE angle:
 
 I used **space-free filenames** for the new notes deliberately: those links work both in Obsidian (Markdown `.md` links) and on GitHub Pages (Jekyll converts them to `.html`, unlike `%20` links). Validation found **0 broken links** across the 12 affected files.
 
-Nothing is committed or pushed yet — including the earlier `FDE/index.md` deletion. Tell me if you want both pushed together, or if you want these new notes added as subtopics under item 16 in [[README]].
+Nothing is committed or pushed yet — including the earlier `FDE/index.md` deletion. Tell me if you want both pushed together, or if you want these new notes added as subtopics under item 16 in [[README_old]].
 <!-- copilot-message {"tools":["webfetch (fetch)","$url=\"https://book.northwind.ir/bookfiles/building-microservices/Building.Microservices.pdf\"; $out=Join-Path $env:TEMP \"Building.Microservices.pdf\"; try { Invoke-WebRequest -Uri $url -OutFile $out -TimeoutSec 120; $f=Get-Item $out; \"DOWNLOADED $($f.Length) bytes -\u003e $out\" } catch { \"ERROR: $($_.Exception.Message)\" } (execute)","read (read)","@' mods=[\"pypdf\",\"PyPDF2\",\"fitz\",\"pdfminer\"] for m in mods: try: __import__(m); print(m,\"OK\") except Exception as e: print(m,\"NO\") '@ | python - (execute)","python -m pip install --quiet pypdf 2\u003e&1 | Select-Object -Last 5; \"---\"; python -c \"import pypdf; print('pypdf', pypdf.__version__)\" (execute)","@' from pypdf import PdfReader import os p=os.path.join(os.environ[\"TEMP\"],\"Building.Microservices.pdf\") r=PdfReader(p) print(\"PAGES\",len(r.pages)) for i in range(min(14,len(r.pages))): t=r.pages[i].extract_text() or \"\" print(\"=\"*20,\"PAGE\",i+1,\"=\"*20) print(t[:2500]) '@ | python - (execute)","@' import logging,os logging.getLogger(\"pypdf\").setLevel(logging.ERROR) from pypdf import PdfReader p=os.path.join(os.environ[\"TEMP\"],\"Building.Microservices.pdf\") r=PdfReader(p) with open(os.path.join(os.environ[\"TEMP\"],\"bm_toc.txt\"),\"w\",encoding=\"utf-8\") as f: for i in range(4,13): f.write(\"\\n===== PDF PAGE %d =====\\n\"%(i+1)) f.write(r.pages[i].extract_text() or \"\") print(\"written\") '@ | python -; Get-Content (Join-Path $env:TEMP \"bm_toc.txt\") -TotalCount 260 (execute)","write (edit): FDE/MicroservicesPrinciples.md","write (edit): FDE/MicroservicesServiceModeling.md","write (edit): FDE/MicroservicesIntegration.md","write (edit): FDE/MicroservicesDecomposition.md","write (edit): FDE/MicroservicesDeployment.md","write (edit): FDE/MicroservicesTesting.md","write (edit): FDE/MicroservicesMonitoring.md","write (edit): FDE/MicroservicesSecurity.md","write (edit): FDE/MicroservicesResilience.md","edit (edit): FDE/Microservices.md","@' import os,re,urllib.parse files=[\"FDE/Microservices.md\"]+[os.path.join(\"FDE\",f) for f in os.listdir(\"FDE\") if f.startswith(\"Microservices\") and f.endswith(\".md\")] bad=[] for path in files: text=open(path,encoding=\"utf-8\").read() for m in re.finditer(r'\\[([^\\]]+)\\]\\(([^)]+)\\)', text): url=urllib.parse.unquote(m.group(2)) if url.startswith((\"http\",\"#\")) or url==\"\": continue target=os.path.normpath(os.path.join(os.path.dirname(path),url)) if not os.path.exists(target): bad.append((path,m.group(1),url)) print(\"checked\",len(files),\"files; broken links:\",len(bad)) for b in bad: print(\" \",b) '@ | python - (execute)","read (read): FDE/Microservices.md"]} -->
 [Timestamp: 2026/12/15 19:01:14]
 
@@ -881,7 +881,7 @@ Nothing is committed or pushed yet — including the earlier `FDE/index.md` dele
 <!-- copilot-message {"notes":["README.md"]} -->
 [Timestamp: 2026/12/15 19:13:53]
 
-**ai**: I don't see any content after "use the following" — no text, URL, or file came through with your message (the only attached vault item was [[README]]).
+**ai**: I don't see any content after "use the following" — no text, URL, or file came through with your message (the only attached vault item was [[README_old]]).
 
 Please send the source you want me to use — paste the text, drop a file in the vault, or give me a URL — and I'll update `FDE/API Architectures.md` the same way I did for Microservices (index table + FDE-focused subnotes).
 
@@ -1007,7 +1007,7 @@ Everything is still uncommitted — including the earlier Microservices notes an
 <!-- copilot-message {"notes":["README.md"]} -->
 [Timestamp: 2026/12/15 19:19:05]
 
-**ai**: I'll convert the topic list in [[README]] into a table, preserving the hierarchy numbers in the Sr column.I'll verify the README table conversion that was just applied, then check its links before reporting back.The table is in place. Let me validate its structure and link targets before reporting.Done — [[README]] is now a table, and I verified the conversion.
+**ai**: I'll convert the topic list in [[README_old]] into a table, preserving the hierarchy numbers in the Sr column.I'll verify the README table conversion that was just applied, then check its links before reporting back.The table is in place. Let me validate its structure and link targets before reporting.Done — [[README_old]] is now a table, and I verified the conversion.
 
 ### Result
 - **73 topic rows**, each with the structure you asked for: `Sr` | `Topic` | 4 empty columns.
@@ -1034,7 +1034,7 @@ Nothing has been committed or pushed. Still pending in the working tree: this RE
 <!-- copilot-message {"notes":["README.md"]} -->
 [Timestamp: 2026/12/15 19:33:16]
 
-**ai**: I'll review the index and a few key notes so the at-a-glance suggestions are grounded in what your vault actually covers.I reviewed [[README]] (73 topics) alongside [[FDE]]'s core-skills list, which anchors what actually matters on the job: software engineering, solution design, system/architecture thinking, data & integration (API/DataOps), and AI/platform workflows.
+**ai**: I'll review the index and a few key notes so the at-a-glance suggestions are grounded in what your vault actually covers.I reviewed [[README_old]] (73 topics) alongside [[FDE]]'s core-skills list, which anchors what actually matters on the job: software engineering, solution design, system/architecture thinking, data & integration (API/DataOps), and AI/platform workflows.
 
 Below is a proposed **at-a-glance** fill for the 4 empty columns. I've defined them as: **Priority** (Must / High / Useful / Optional) · **At a Glance** (why an FDE cares) · **Phase** (Foundation → Core → Advanced) · **Status** (tick as you go).
 
@@ -1116,7 +1116,7 @@ Below is a proposed **at-a-glance** fill for the 4 empty columns. I've defined t
 
 **Suggested study order from this:** start with the **Must + Foundation** rows (1 → 2.x → 3 → 6), then **Must + Core** (4, 5, 7.3, 7.5.1, 13, 14, 14.6.1, 15.1, 16, 16.1, 16.2), then **High/Advanced** AI and Ops topics. The **Optional** rows are awareness-only and can be skipped.
 
-Want me to write these four columns into the actual table in [[README]] (replacing the empty ones)? I can also swap "Status" for a different column if you'd prefer something like *Interview relevance*, *Study order #*, or *Resource/link*.
+Want me to write these four columns into the actual table in [[README_old]] (replacing the empty ones)? I can also swap "Status" for a different column if you'd prefer something like *Interview relevance*, *Study order #*, or *Resource/link*.
 <!-- copilot-message {"tools":["read (read): FDE/FDE.md"]} -->
 [Timestamp: 2026/12/15 19:33:16]
 
@@ -1177,7 +1177,7 @@ create a page as Computer science branches
 
 Validation: **0 broken internal links**, **0 tables missing a blank line**, Mermaid fence correctly opened and closed.
 
-One thing to note: the new page is **not yet linked from [[README]]**, so it won't appear in your main index. Want me to add it as a row (e.g. under topic 2 "Foundation & learn languages") and wire the neighbouring pages' next/previous links to it? Nothing is committed or pushed yet.
+One thing to note: the new page is **not yet linked from [[README_old]]**, so it won't appear in your main index. Want me to add it as a row (e.g. under topic 2 "Foundation & learn languages") and wire the neighbouring pages' next/previous links to it? Nothing is committed or pushed yet.
 <!-- copilot-message {"tools":["glob (search)","read (read): FDE/Foundation & learn languages.md","write (edit): FDE/ComputerScienceBranches.md","@' import re, urllib.parse, os p=\"FDE/ComputerScienceBranches.md\" text=open(p,encoding=\"utf-8\").read() bad=[] for m in re.finditer(r'\\[([^\\]]+)\\]\\(([^)]+)\\)',text): u=urllib.parse.unquote(m.group(2)) if u.startswith((\"http\",\"#\")) or not u: continue t=os.path.normpath(os.path.join(os.path.dirname(p),u)) if not os.path.exists(t): bad.append((m.group(1),u)) print(\"broken internal links:\",len(bad),bad) lines=text.split(\"\\n\") tbl=[] for i,l in enumerate(lines): if l.startswith(\"|\") and i\u003e0 and lines[i-1].strip() and not lines[i-1].startswith(\"|\"): tbl.append((i+1,lines[i-1][:60])) print(\"tables missing blank line before:\",len(tbl),tbl) print(\"mermaid fences:\",text.count(\"```mermaid\"),\"closed:\",text.count(\"```\")) '@ | python - (execute)"]} -->
 [Timestamp: 2026/12/15 19:41:07]
 
@@ -1424,7 +1424,7 @@ from this use the 8 phase and 46 stages properly
 
 Validation: **8 phase rows**, **46 stage rows**, **0 broken internal links**, tables have a blank line before them.
 
-I also added it to the Related section in [[FDE]] so it’s reachable. I did **not** add a row to [[README]] yet (that would change the index numbering/structure you just set) — if you want, I can add it as `1.1 | FDE Syllabus |  |  |  |  |`.
+I also added it to the Related section in [[FDE]] so it’s reachable. I did **not** add a row to [[README_old]] yet (that would change the index numbering/structure you just set) — if you want, I can add it as `1.1 | FDE Syllabus |  |  |  |  |`.
 
 Nothing is committed or pushed.
 <!-- copilot-message {"tools":["write (edit): FDE/FDE Syllabus.md","@' import re, urllib.parse, os p=\"FDE/FDE Syllabus.md\" text=open(p,encoding=\"utf-8\").read() bad=[] for m in re.finditer(r'\\[([^\\]]+)\\]\\(([^)]+)\\)',text): u=urllib.parse.unquote(m.group(2)) if u.startswith((\"http\",\"#\")) or not u: continue t=os.path.normpath(os.path.join(os.path.dirname(p),u)) if not os.path.exists(t): bad.append((m.group(1),u)) print(\"broken internal links:\",len(bad)); [print(\" \",b) for b in bad] lines=text.split(\"\\n\") tbl=[] for i,l in enumerate(lines): if l.startswith(\"|\") and i\u003e0 and lines[i-1].strip() and not lines[i-1].startswith(\"|\"): tbl.append((i+1,lines[i-1][:50])) print(\"tables missing blank line before:\",len(tbl),tbl) # count stage rows stage_rows=[l for l in lines if re.match(r'^\\| P\\d+ · Stage ',l)] phase_rows=[l for l in lines if re.match(r'^\\| \\*\\*Phase \\d+:',l)] print(\"phase rows:\",len(phase_rows),\"stage rows:\",len(stage_rows)) '@ | python - (execute)","@' import re text=open(\"FDE/FDE Syllabus.md\",encoding=\"utf-8\").read() lines=text.split(\"\\n\") # debug for l in lines: if \"Stage 1 (Days\" in l: print(repr(l[:30])) print(\"match\", bool(re.match(r'^\\| P\\d+ . Stage ',l))) break stage_rows=[l for l in lines if \"· Stage\" in l and l.startswith(\"| P\")] print(\"stage rows:\",len(stage_rows)) '@ | python - (execute)","@' import re text=open(\"FDE/FDE Syllabus.md\",encoding=\"utf-8\").read() lines=text.split(\"\\n\") stage_rows=[l for l in lines if re.match(r'^\\| P\\d+\\s',l) and 'Stage' in l] print(\"stage rows:\",len(stage_rows)) '@ | python - (execute)","edit (edit): FDE/FDE.md","Move-Item -LiteralPath \"FDE\\FDE Syllabus.md\" -Destination \"FDE\\FDESyllabus.md\" -Force; \"renamed\" (execute)","@' import re, urllib.parse, os p=\"FDE/FDESyllabus.md\" text=open(p,encoding=\"utf-8\").read() bad=[] for m in re.finditer(r'\\[([^\\]]+)\\]\\(([^)]+)\\)',text): u=urllib.parse.unquote(m.group(2)) if u.startswith((\"http\",\"#\")) or not u: continue t=os.path.normpath(os.path.join(os.path.dirname(p),u)) if not os.path.exists(t): bad.append((m.group(1),u)) print(\"broken:\",len(bad),bad) print(\"stage rows:\",len([l for l in text.split('\\n') if re.match(r'^\\| P\\d+\\s',l) and 'Stage' in l])) '@ | python - (execute)"]} -->

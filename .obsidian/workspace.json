@@ -142,13 +142,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "README_old.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "README_old"
             }
           },
           {
@@ -157,13 +157,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "FDE/FDESyllabusGlance.md",
+                "file": "README_old.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "FDESyllabusGlance"
+              "title": "README_old"
             }
           },
           {
@@ -179,6 +179,21 @@
               },
               "icon": "lucide-file",
               "title": "Phase8"
+            }
+          },
+          {
+            "id": "8d1b762e0712b64e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "README.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "README"
             }
           }
         ],
@@ -329,6 +344,16 @@
               "icon": "git-pull-request",
               "title": "Source Control"
             }
+          },
+          {
+            "id": "78799a00dcaf2475",
+            "type": "leaf",
+            "state": {
+              "type": "advanced-tables-toolbar",
+              "state": {},
+              "icon": "spreadsheet",
+              "title": "Advanced Tables"
+            }
           }
         ],
         "currentTab": 4
@@ -356,8 +381,15 @@
   },
   "active": "b4710e140ca09276",
   "lastOpenFiles": [
-    "syllabus/Phase8.md",
+    "README.md",
+    "_tmp_stage_table.py",
+    "_tmp_sep.py",
+    "_tmp_perstage3.py",
+    "_tmp_perstage2.py",
+    "_tmp_perstage.py",
+    "README_old.md",
     "FDE/FDESyllabusGlance.md",
+    "syllabus/Phase8.md",
     "_tmp_macro_table.py",
     "quartz/public/fdesyllabusglance-og-image.webp",
     "quartz/public/fdesyllabusglance.html",
@@ -373,13 +405,7 @@
     "_tmp_move_phase1.py",
     "Phase 1.md",
     "Untitled",
-    "syllabus",
-    "quartz/public/static/resource-after-c5bf3219.js",
-    "quartz/public/static/resource-after-4d17ca64.js",
-    "_tmp_nest_index.py",
-    "quartz/public/ai-workflow-1.html",
     "copilot/copilot-conversations/agent__From_the_index_file_read_the_not_linked_page_topics@20261215_215853.md",
-    "README.md",
     "quartz/public/fdesyllabus-og-image.webp",
     "quartz/public/fde-syllabus-og-image.webp",
     "FDE/FDE Syllabus.md",
@@ -400,7 +426,6 @@
     "FDE/Webhook.md",
     "FDE/WebSocket.md",
     "FDE/MicroservicesResilience.md",
-    "FDE/MicroservicesSecurity.md",
     "quartz/docs/Canvas.canvas",
     "Untitled.canvas"
   ]

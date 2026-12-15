@@ -1,6 +1,6 @@
 # SysOps
 
-> [← GitOps](GitOps.md) | [↑ FDE Index](README.md) | [NoOps →](NoOps.md)
+> [← GitOps](GitOps.md) | [↑ FDE Index](README_old.md) | [NoOps →](NoOps.md)
 
 SysOps (Systems Operations) focuses on deploying, managing, and monitoring IT systems and infrastructure.
 
@@ -16,4 +16,4 @@ SysOps (Systems Operations) focuses on deploying, managing, and monitoring IT sy
 
 ---
 
-> [← GitOps](GitOps.md) | [↑ FDE Index](README.md) | [NoOps →](NoOps.md)
+> [← GitOps](GitOps.md) | [↑ FDE Index](README_old.md) | [NoOps →](NoOps.md)
