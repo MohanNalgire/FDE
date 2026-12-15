@@ -8,8 +8,8 @@ Agency is the ability of an AI system to take goal-directed actions across multi
 - Humans set goals, constraints, and approvals
 
 ## Related
-- [[Ways to interact with AI]]
-- [[Automation]]
-- [[Augmentation]]
-- [[Agentic AI]]
-- [[AI Agents]]
+- [Ways to interact with AI](Ways%20to%20interact%20with%20AI.md)
+- [Automation](Automation.md)
+- [Augmentation](Augmentation.md)
+- [Agentic AI](Agentic%20AI.md)
+- [AI Agents](AI%20Agents.md)

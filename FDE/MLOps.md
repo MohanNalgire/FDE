@@ -9,7 +9,7 @@ MLOps is the practice of deploying, monitoring, and maintaining machine learning
 - Monitoring and retraining
 
 ## Related
-- [[DataOps]]
-- [[LLMOps]]
-- [[DevOps]]
-- [[Pipeline]]
+- [DataOps](DataOps.md)
+- [LLMOps](LLMOps.md)
+- [DevOps](DevOps.md)
+- [Pipeline](Pipeline.md)

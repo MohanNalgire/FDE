@@ -8,6 +8,6 @@ NoOps is an approach where infrastructure operations are highly automated, reduc
 - Often relies on PaaS/serverless platforms
 
 ## Related
-- [[DevOps]]
-- [[Cloud]]
-- [[Platform Engineer]]
+- [DevOps](DevOps.md)
+- [Cloud](Cloud.md)
+- [Platform Engineer](Platform%20Engineer.md)

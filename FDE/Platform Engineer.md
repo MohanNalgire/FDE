@@ -9,6 +9,6 @@ A platform engineer builds and maintains internal platforms that help developers
 - Reliability and security guardrails
 
 ## Related
-- [[DevOps]]
-- [[CloudOps]]
-- [[NoOps]]
+- [DevOps](DevOps.md)
+- [CloudOps](CloudOps.md)
+- [NoOps](NoOps.md)

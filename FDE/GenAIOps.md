@@ -9,6 +9,6 @@ GenAIOps focuses on operating and governing generative AI applications in produc
 - Cost and latency optimization
 
 ## Related
-- [[LLMOps]]
-- [[MLOps]]
-- [[RAG]]
+- [LLMOps](LLMOps.md)
+- [MLOps](MLOps.md)
+- [RAG](RAG.md)

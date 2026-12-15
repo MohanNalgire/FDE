@@ -17,6 +17,6 @@ SDLC (Software Development Life Cycle) is the process used to plan, build, test,
 - DevOps-oriented lifecycle
 
 ## Related
-- [[DevOps]]
-- [[Software Engineer]]
-- [[Software Architecture]]
+- [DevOps](DevOps.md)
+- [Software Engineer](Software%20Engineer.md)
+- [Software Architecture](Software%20Architecture.md)

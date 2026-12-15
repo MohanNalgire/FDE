@@ -8,6 +8,6 @@ Design patterns are reusable solutions to common software design problems.
 - **Behavioral:** Strategy, Observer, Command
 
 ## Related
-- [[Design Architecture]]
-- [[Microservices Patterns]]
-- [[Software Architecture]]
+- [Design Architecture](Design%20Architecture.md)
+- [Microservices Patterns](Microservices%20Patterns.md)
+- [Software Architecture](Software%20Architecture.md)

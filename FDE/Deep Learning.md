@@ -1,6 +1,6 @@
 # Deep Learning
 
-Deep Learning is a subset of [[Machine Learning]] that uses neural networks with multiple layers to learn complex patterns.
+Deep Learning is a subset of [Machine Learning](Machine%20Learning.md) that uses neural networks with multiple layers to learn complex patterns.
 
 ## Key Characteristics
 - Multi-layer neural networks
@@ -8,10 +8,10 @@ Deep Learning is a subset of [[Machine Learning]] that uses neural networks with
 - Performs well on large, complex datasets
 
 ## Common Uses
-- Image recognition ([[Computer Vision]])
+- Image recognition ([Computer Vision](Computer%20Vision.md))
 - Speech recognition
-- Language tasks ([[NLP]], [[LLM]])
-- Generative models ([[Generative AI]])
+- Language tasks ([NLP](NLP.md), [LLM](LLM.md))
+- Generative models ([Generative AI](Generative%20AI.md))
 
 ## Challenges
 - Requires large data and compute
@@ -19,7 +19,7 @@ Deep Learning is a subset of [[Machine Learning]] that uses neural networks with
 - Can be costly to train and deploy
 
 ## Related
-- [[Machine Learning]]
-- [[NLP]]
-- [[Computer Vision]]
-- [[LLM]]
+- [Machine Learning](Machine%20Learning.md)
+- [NLP](NLP.md)
+- [Computer Vision](Computer%20Vision.md)
+- [LLM](LLM.md)

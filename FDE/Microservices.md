@@ -13,6 +13,6 @@ Microservices are an architectural style where an application is built as a coll
 - **Cons:** Operational complexity, distributed-system challenges
 
 ## Related
-- [[Microservice Architectures]]
-- [[Microservices Patterns]]
-- [[API]]
+- [Microservice Architectures](Microservice%20Architectures.md)
+- [Microservices Patterns](Microservices%20Patterns.md)
+- [API](API.md)

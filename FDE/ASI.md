@@ -2,7 +2,7 @@
 
 ## Definition
 
-**Artificial Superintelligence (ASI)** is a hypothetical form of [[AI]] that would surpass human intelligence across virtually all fields, including creativity, decision-making, and social intelligence.
+**Artificial Superintelligence (ASI)** is a hypothetical form of [AI](AI.md) that would surpass human intelligence across virtually all fields, including creativity, decision-making, and social intelligence.
 
 ## Key Characteristics
 - Beyond human-level performance in most domains
@@ -23,6 +23,6 @@
 - Societal and economic disruption
 
 ## Related
-- [[Types of AI]]
-- [[AGI]]
-- [[Narrow AI]]
+- [Types of AI](Types%20of%20AI.md)
+- [AGI](AGI.md)
+- [Narrow AI](Narrow%20AI.md)

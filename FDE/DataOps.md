@@ -9,6 +9,6 @@ DataOps applies agile and DevOps practices to data management to improve the qua
 - Collaboration across data teams
 
 ## Related
-- [[Pipeline]]
-- [[DevOps]]
-- [[MLOps]]
+- [Pipeline](Pipeline.md)
+- [DevOps](DevOps.md)
+- [MLOps](MLOps.md)

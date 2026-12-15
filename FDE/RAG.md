@@ -6,7 +6,7 @@ Retrieval-Augmented Generation (RAG) is a pattern where a model retrieves releva
 1. User asks a question.
 2. System retrieves relevant documents/data.
 3. Retrieved context is added to the prompt.
-4. [[LLM]] generates an answer using that context.
+4. [LLM](LLM.md) generates an answer using that context.
 
 ## Benefits
 - More up-to-date and domain-specific answers
@@ -14,5 +14,5 @@ Retrieval-Augmented Generation (RAG) is a pattern where a model retrieves releva
 - Can cite sources
 
 ## Related
-- [[AI Agents]]
-- [[AI Workflow 1]]
+- [AI Agents](AI%20Agents.md)
+- [AI Workflow 1](AI%20Workflow%201.md)

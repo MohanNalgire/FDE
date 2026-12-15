@@ -9,6 +9,6 @@ Amazon Web Services (AWS) is a cloud computing platform providing a broad set of
 - Networking: VPC, CloudFront
 
 ## Related
-- [[Cloud]]
-- [[Multi-Cloud]]
-- [[DevOps]]
+- [Cloud](Cloud.md)
+- [Multi-Cloud](Multi-Cloud.md)
+- [DevOps](DevOps.md)

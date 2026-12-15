@@ -9,6 +9,6 @@ GraphQL is a query language and API runtime that lets clients request exactly th
 - Mutations for writes, subscriptions for real-time updates
 
 ## Related
-- [[API]]
-- [[API Architectures]]
-- [[REST]]
+- [API](API.md)
+- [API Architectures](API%20Architectures.md)
+- [REST](REST.md)

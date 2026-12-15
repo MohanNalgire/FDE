@@ -8,6 +8,6 @@ Augmentation is a human-AI collaboration mode where AI assists and amplifies hum
 - Human keeps judgment, context, and final decision
 
 ## Related
-- [[Ways to interact with AI]]
-- [[Automation]]
-- [[Agency]]
+- [Ways to interact with AI](Ways%20to%20interact%20with%20AI.md)
+- [Automation](Automation.md)
+- [Agency](Agency.md)

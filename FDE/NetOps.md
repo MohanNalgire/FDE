@@ -9,5 +9,5 @@ NetOps (Network Operations) focuses on managing, monitoring, and optimizing netw
 - Security and policy enforcement
 
 ## Related
-- [[DevOps]]
-- [[AIOps]]
+- [DevOps](DevOps.md)
+- [AIOps](AIOps.md)

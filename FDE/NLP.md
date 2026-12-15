@@ -1,6 +1,6 @@
 # NLP (Natural Language Processing)
 
-Natural Language Processing (NLP) is a field of [[AI]] focused on enabling machines to understand, interpret, and generate human language.
+Natural Language Processing (NLP) is a field of [AI](AI.md) focused on enabling machines to understand, interpret, and generate human language.
 
 ## Core Tasks
 - Text classification
@@ -11,18 +11,18 @@ Natural Language Processing (NLP) is a field of [[AI]] focused on enabling machi
 - Question answering
 
 ## Examples
-- [[AI Chatbots]]
+- [AI Chatbots](AI%20Chatbots.md)
 - Search and autocomplete
 - Voice assistants
 - Document processing
 
 ## Key Technologies
-- [[Machine Learning]]
-- [[Deep Learning]]
-- [[Language Model]]
-- [[LLM]]
+- [Machine Learning](Machine%20Learning.md)
+- [Deep Learning](Deep%20Learning.md)
+- [Language Model](Language%20Model.md)
+- [LLM](LLM.md)
 
 ## Related
-- [[Types of AI]]
-- [[Generative AI]]
-- [[RAG]]
+- [Types of AI](Types%20of%20AI.md)
+- [Generative AI](Generative%20AI.md)
+- [RAG](RAG.md)

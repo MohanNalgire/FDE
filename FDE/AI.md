@@ -5,10 +5,10 @@ Artificial Intelligence (AI) is the field of building systems that can perform t
 ## Key Ideas
 - **Goal:** Make machines perform cognitive tasks.
 - **Core methods:** Rules, machine learning, deep learning, and foundation models.
-- **Related:** [[Types of AI]], [[AI Agents]], [[Agentic AI]], [[Language Model]]
+- **Related:** [Types of AI](Types%20of%20AI.md), [AI Agents](AI%20Agents.md), [Agentic AI](Agentic%20AI.md), [Language Model](Language%20Model.md)
 
 ## Common Applications
-- [[AI Chatbots]]
+- [AI Chatbots](AI%20Chatbots.md)
 - Recommendation systems
 - Computer vision and speech recognition
 - Automation and decision support

@@ -1,6 +1,6 @@
 # TypeScript
 
-> Parent: [[Foundation & learn languages]] | Index: [[FDE/README|FDE Index]]
+> Parent: [Foundation & learn languages](Foundation%20%26%20learn%20languages.md) | Index: [FDE Index](README.md)
 
 TypeScript is a typed superset of JavaScript that compiles to JavaScript. It adds static type checking, better tooling, and safer refactoring. For an FDE, TypeScript is essential for building maintainable applications and understanding modern JS codebases.
 

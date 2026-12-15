@@ -9,6 +9,6 @@ gRPC is a high-performance RPC (Remote Procedure Call) framework that uses Proto
 - Strongly typed service definitions
 
 ## Related
-- [[API]]
-- [[API Architectures]]
-- [[Microservices]]
+- [API](API.md)
+- [API Architectures](API%20Architectures.md)
+- [Microservices](Microservices.md)

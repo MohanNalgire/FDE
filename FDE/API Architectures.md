@@ -3,9 +3,9 @@
 API architectures define the style and structure used to design and expose APIs.
 
 ## Common Styles
-- [[REST]]
-- [[GraphQL]]
-- [[gRPC]]
+- [REST](REST.md)
+- [GraphQL](GraphQL.md)
+- [gRPC](gRPC.md)
 - SOAP
 - Event-driven APIs (webhooks, async messaging)
 

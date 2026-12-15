@@ -6,14 +6,14 @@ Narrow AI (also called Weak AI) is AI designed to perform a specific task or a l
 - Task-specific intelligence
 - Trained for a defined domain
 - No general reasoning across unrelated tasks
-- Most current [[AI]] systems are Narrow AI
+- Most current [AI](AI.md) systems are Narrow AI
 
 ## Examples
 - Spam detection
 - Recommendation systems
 - Voice assistants
 - Image classification
-- [[AI Chatbots]]
+- [AI Chatbots](AI%20Chatbots.md)
 
 ## Strengths
 - High accuracy in specific tasks
@@ -26,7 +26,7 @@ Narrow AI (also called Weak AI) is AI designed to perform a specific task or a l
 - Lacks human-like general understanding
 
 ## Related
-- [[Types of AI]]
-- [[AGI]]
-- [[Machine Learning]]
-- [[LLM]]
+- [Types of AI](Types%20of%20AI.md)
+- [AGI](AGI.md)
+- [Machine Learning](Machine%20Learning.md)
+- [LLM](LLM.md)

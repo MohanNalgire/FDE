@@ -9,7 +9,7 @@ Enterprise software architecture aligns technology systems with business goals a
 - Scalability and long-term maintainability
 
 ## Related
-- [[Software Architecture]]
-- [[Design Architecture]]
-- [[Microservice Architectures]]
-- [[Cloud]]
+- [Software Architecture](Software%20Architecture.md)
+- [Design Architecture](Design%20Architecture.md)
+- [Microservice Architectures](Microservice%20Architectures.md)
+- [Cloud](Cloud.md)

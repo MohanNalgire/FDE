@@ -9,13 +9,13 @@ Limited Memory AI systems use recent or historical data to make better decisions
 
 ## Examples
 - Self-driving vehicle perception systems
-- [[AI Chatbots]]
+- [AI Chatbots](AI%20Chatbots.md)
 - Recommendation systems
-- [[LLM]]-based applications
+- [LLM](LLM.md)-based applications
 - Fraud detection models
 
 ## Strengths
-- More adaptive than [[Reactive Machines]]
+- More adaptive than [Reactive Machines](Reactive%20Machines.md)
 - Supports real-world, dynamic tasks
 
 ## Limitations
@@ -23,7 +23,7 @@ Limited Memory AI systems use recent or historical data to make better decisions
 - Does not imply human-like understanding
 
 ## Related
-- [[Types of AI]]
-- [[Reactive Machines]]
-- [[Machine Learning]]
-- [[Generative AI]]
+- [Types of AI](Types%20of%20AI.md)
+- [Reactive Machines](Reactive%20Machines.md)
+- [Machine Learning](Machine%20Learning.md)
+- [Generative AI](Generative%20AI.md)

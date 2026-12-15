@@ -9,7 +9,7 @@ Software architecture defines the fundamental structure of a software system and
 - Standards and patterns
 
 ## Related
-- [[Design Architecture]]
-- [[Design Patterns]]
-- [[Enterprise Software Architecture]]
-- [[Microservice Architectures]]
+- [Design Architecture](Design%20Architecture.md)
+- [Design Patterns](Design%20Patterns.md)
+- [Enterprise Software Architecture](Enterprise%20Software%20Architecture.md)
+- [Microservice Architectures](Microservice%20Architectures.md)

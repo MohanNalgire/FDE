@@ -1,6 +1,6 @@
 # Data Structure
 
-> Parent: [[Foundation & learn languages]] | Index: [[FDE/README|FDE Index]] | Related: [[Algorithmic complexity]]
+> Parent: [Foundation & learn languages](Foundation%20%26%20learn%20languages.md) | Index: [FDE Index](README.md) | Related: [Algorithmic complexity](Algorithmic%20complexity.md)
 
 A data structure is a way to organize, store, and access data so operations can be performed efficiently. Choosing the right data structure is a core engineering skill and the foundation for algorithms, system design, and performance.
 
@@ -9,7 +9,7 @@ A data structure is a way to organize, store, and access data so operations can 
 - Understand common data structures and their trade-offs.
 - Choose the right structure based on access patterns and constraints.
 - Analyze time and space complexity of operations.
-- Implement core data structures in [[Python]] or [[JavaScript]].
+- Implement core data structures in [Python](Python.md) or [JavaScript](JavaScript.md).
 - Recognize data structures used in real systems.
 
 ## Syllabus

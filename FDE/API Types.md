@@ -8,7 +8,7 @@ APIs can be categorized by audience, protocol/style, and access level.
 - **Private/Internal APIs:** Used within an organization.
 
 ## By Style
-- [[REST]]
-- [[GraphQL]]
-- [[gRPC]]
+- [REST](REST.md)
+- [GraphQL](GraphQL.md)
+- [gRPC](gRPC.md)
 - Webhooks / event-driven APIs

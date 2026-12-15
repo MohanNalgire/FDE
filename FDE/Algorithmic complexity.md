@@ -1,6 +1,6 @@
 # Algorithmic complexity
 
-> Parent: [[Foundation & learn languages]] | Index: [[FDE/README|FDE Index]] | Related: [[Data Structure]]
+> Parent: [Foundation & learn languages](Foundation%20%26%20learn%20languages.md) | Index: [FDE Index](README.md) | Related: [Data Structure](Data%20Structure.md)
 
 Algorithmic complexity describes how an algorithm's resource usage (time or space) grows as the input size grows. It helps compare algorithms, predict performance, and choose the right approach for a problem.
 

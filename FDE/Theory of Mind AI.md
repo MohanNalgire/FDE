@@ -21,7 +21,7 @@ Theory of Mind AI is a theoretical type of AI that would understand human emotio
 - Bias, privacy, and ethical concerns
 
 ## Related
-- [[Types of AI]]
-- [[Limited Memory AI]]
-- [[Self-Aware AI]]
-- [[NLP]]
+- [Types of AI](Types%20of%20AI.md)
+- [Limited Memory AI](Limited%20Memory%20AI.md)
+- [Self-Aware AI](Self-Aware%20AI.md)
+- [NLP](NLP.md)

@@ -9,7 +9,7 @@ Design architecture defines the high-level structure of a system, its components
 - Trade-offs and constraints
 
 ## Related
-- [[Design Patterns]]
-- [[Software Architecture]]
-- [[Microservice Architectures]]
-- [[API Architectures]]
+- [Design Patterns](Design%20Patterns.md)
+- [Software Architecture](Software%20Architecture.md)
+- [Microservice Architectures](Microservice%20Architectures.md)
+- [API Architectures](API%20Architectures.md)

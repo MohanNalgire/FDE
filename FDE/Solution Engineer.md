@@ -9,6 +9,6 @@ A solution engineer designs and demonstrates technical solutions that solve cust
 - Communicate technical value and trade-offs
 
 ## Related
-- [[Software Engineer]]
-- [[Software Architecture]]
-- [[Enterprise Software Architecture]]
+- [Software Engineer](Software%20Engineer.md)
+- [Software Architecture](Software%20Architecture.md)
+- [Enterprise Software Architecture](Enterprise%20Software%20Architecture.md)

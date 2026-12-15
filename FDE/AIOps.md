@@ -9,6 +9,6 @@ AIOps uses AI and machine learning to automate and improve IT operations.
 - Automated remediation
 
 ## Related
-- [[DevOps]]
-- [[CloudOps]]
-- [[AI]]
+- [DevOps](DevOps.md)
+- [CloudOps](CloudOps.md)
+- [AI](AI.md)

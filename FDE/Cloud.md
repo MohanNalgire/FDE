@@ -31,10 +31,10 @@ Instead of buying and maintaining hardware in a local data center, organizations
 - Access to managed services (databases, AI, analytics, security)
 
 ### Related
-- [[DevOps]]
-- [[CloudOps]]
-- [[FinOps]]
-- [[Multi-Cloud]]
+- [DevOps](DevOps.md)
+- [CloudOps](CloudOps.md)
+- [FinOps](FinOps.md)
+- [Multi-Cloud](Multi-Cloud.md)
 
 ---
 
@@ -45,7 +45,7 @@ Deployment models define **where cloud infrastructure runs** and **who can acces
 ### 2.1 Public Cloud
 - **Definition:** Infrastructure owned and operated by a third-party cloud provider and delivered over the internet.
 - **Access:** Shared by multiple customers (multi-tenant), with logical isolation.
-- **Examples:** [[AWS]], [[Azure]], [[GCP]].
+- **Examples:** [AWS](AWS.md), [Azure](Azure.md), [GCP](GCP.md).
 - **Pros:**
   - Low upfront cost
   - High scalability
@@ -94,9 +94,9 @@ Deployment models define **where cloud infrastructure runs** and **who can acces
 - **Cons:**
   - Operational complexity
   - Different APIs, billing, security models
-  - Requires strong governance and [[FinOps]]
+  - Requires strong governance and [FinOps](FinOps.md)
 - **Best for:** Organizations needing redundancy, specialized services, or vendor diversification.
-- **Related:** [[Multi-Cloud]]
+- **Related:** [Multi-Cloud](Multi-Cloud.md)
 
 ### 2.5 Community Cloud
 - **Definition:** Cloud infrastructure shared by several organizations with common goals, security, or compliance requirements.
@@ -184,9 +184,9 @@ Service models define **how much of the technology stack you manage vs. the prov
 Cloud providers offer cloud infrastructure and services globally.
 
 ### Major Global Providers
-- **[[AWS]] (Amazon Web Services):** Broadest service portfolio, strong global adoption.
-- **[[Azure]] (Microsoft Azure):** Strong enterprise integration, Microsoft ecosystem, hybrid tools.
-- **[[GCP]] (Google Cloud Platform):** Strong data, analytics, Kubernetes, and AI/ML offerings.
+- **[AWS](AWS.md) (Amazon Web Services):** Broadest service portfolio, strong global adoption.
+- **[Azure](Azure.md) (Microsoft Azure):** Strong enterprise integration, Microsoft ecosystem, hybrid tools.
+- **[GCP](GCP.md) (Google Cloud Platform):** Strong data, analytics, Kubernetes, and AI/ML offerings.
 
 ### Other Providers (Examples)
 - IBM Cloud
@@ -244,7 +244,7 @@ Cloud services are the actual capabilities offered by providers.
 - Monitoring, logging, observability
 - Infrastructure as Code (IaC)
 - Configuration and patch management
-- Related: [[DevOps]], [[Pipeline]]
+- Related: [DevOps](DevOps.md), [Pipeline](Pipeline.md)
 
 ### 5.7 Data, Analytics, and AI Services
 - Data lakes and warehouses
@@ -252,7 +252,7 @@ Cloud services are the actual capabilities offered by providers.
 - Streaming data platforms
 - Machine learning platforms
 - Generative AI services
-- Related: [[DataOps]], [[MLOps]], [[AIOps]], [[LLMOps]]
+- Related: [DataOps](DataOps.md), [MLOps](MLOps.md), [AIOps](AIOps.md), [LLMOps](LLMOps.md)
 
 ### 5.8 Application and Integration Services
 - API gateways
@@ -283,10 +283,10 @@ Cloud services are the actual capabilities offered by providers.
 - RTO/RPO planning
 
 ### Cloud-Native Concepts
-- Microservices ([[Microservices]])
+- Microservices ([Microservices](Microservices.md))
 - Containers and Kubernetes
 - Serverless
-- API-first design ([[API]])
+- API-first design ([API](API.md))
 - Observability and automation
 
 ---
@@ -305,7 +305,7 @@ Cloud services are the actual capabilities offered by providers.
 
 ## 8) Challenges and Risks
 
-- **Cost overruns:** Poor monitoring can increase bills (use [[FinOps]]).
+- **Cost overruns:** Poor monitoring can increase bills (use [FinOps](FinOps.md)).
 - **Vendor lock-in:** Hard to migrate if tightly coupled to provider services.
 - **Security misconfiguration:** Common cause of cloud incidents.
 - **Compliance complexity:** Data residency/regulatory requirements.
@@ -342,21 +342,21 @@ Cloud services are the actual capabilities offered by providers.
 ## 11) Summary
 
 - **Cloud** = on-demand IT resources over the internet.
-- **Deployment models** = where/how cloud is deployed (Public, Private, Hybrid, [[Multi-Cloud]], Community).
+- **Deployment models** = where/how cloud is deployed (Public, Private, Hybrid, [Multi-Cloud](Multi-Cloud.md), Community).
 - **Service models** = what you consume (IaaS, PaaS, SaaS, FaaS).
 - **Providers** = AWS, Azure, GCP, etc.
 - **Services** = compute, storage, networking, databases, security, DevOps, AI/data, and more.
 
 ## Related Notes
-- [[Multi-Cloud]]
-- [[AWS]]
-- [[Azure]]
-- [[GCP]]
-- [[DevOps]]
-- [[CloudOps]]
-- [[FinOps]]
-- [[API]]
-- [[Microservices]]
+- [Multi-Cloud](Multi-Cloud.md)
+- [AWS](AWS.md)
+- [Azure](Azure.md)
+- [GCP](GCP.md)
+- [DevOps](DevOps.md)
+- [CloudOps](CloudOps.md)
+- [FinOps](FinOps.md)
+- [API](API.md)
+- [Microservices](Microservices.md)
 
 ## Sources
 - [Gcore: Cloud computing types, deployment models, and benefits](https://gcore.com/learning/cloud-computing)

@@ -9,6 +9,6 @@ Google Cloud Platform (GCP) is Google's cloud computing platform for building, d
 - AI: Vertex AI
 
 ## Related
-- [[Cloud]]
-- [[Multi-Cloud]]
-- [[DevOps]]
+- [Cloud](Cloud.md)
+- [Multi-Cloud](Multi-Cloud.md)
+- [DevOps](DevOps.md)

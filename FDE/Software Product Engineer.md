@@ -9,5 +9,5 @@ A software product engineer builds software with strong focus on product outcome
 - Shipping and iterating based on feedback
 
 ## Related
-- [[Software Engineer]]
-- [[SDLC]]
+- [Software Engineer](Software%20Engineer.md)
+- [SDLC](SDLC.md)

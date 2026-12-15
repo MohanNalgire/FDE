@@ -21,6 +21,6 @@ Reactive Machines are AI systems that respond to current inputs without storing 
 - Not suitable for complex, changing contexts
 
 ## Related
-- [[Types of AI]]
-- [[Limited Memory AI]]
-- [[Narrow AI]]
+- [Types of AI](Types%20of%20AI.md)
+- [Limited Memory AI](Limited%20Memory%20AI.md)
+- [Narrow AI](Narrow%20AI.md)

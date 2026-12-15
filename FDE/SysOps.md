@@ -9,5 +9,5 @@ SysOps (Systems Operations) focuses on deploying, managing, and monitoring IT sy
 - Performance and availability management
 
 ## Related
-- [[DevOps]]
-- [[CloudOps]]
+- [DevOps](DevOps.md)
+- [CloudOps](CloudOps.md)

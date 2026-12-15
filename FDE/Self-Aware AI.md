@@ -17,6 +17,6 @@ Self-Aware AI is a hypothetical AI stage where a system would have consciousness
 - What rights/responsibilities would apply?
 
 ## Related
-- [[Types of AI]]
-- [[Theory of Mind AI]]
-- [[ASI]]
+- [Types of AI](Types%20of%20AI.md)
+- [Theory of Mind AI](Theory%20of%20Mind%20AI.md)
+- [ASI](ASI.md)

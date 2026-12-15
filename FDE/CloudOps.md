@@ -9,6 +9,6 @@ CloudOps is the practice of managing and optimizing cloud infrastructure and ser
 - Security and compliance in cloud environments
 
 ## Related
-- [[DevOps]]
-- [[Cloud]]
-- [[FinOps]]
+- [DevOps](DevOps.md)
+- [Cloud](Cloud.md)
+- [FinOps](FinOps.md)

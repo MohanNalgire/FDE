@@ -1,6 +1,6 @@
 # Computer Vision
 
-Computer Vision is a field of [[AI]] that enables machines to interpret and understand visual information from images and videos.
+Computer Vision is a field of [AI](AI.md) that enables machines to interpret and understand visual information from images and videos.
 
 ## Core Tasks
 - Image classification
@@ -17,12 +17,12 @@ Computer Vision is a field of [[AI]] that enables machines to interpret and unde
 - Document scanning
 
 ## Key Technologies
-- [[Machine Learning]]
-- [[Deep Learning]]
+- [Machine Learning](Machine%20Learning.md)
+- [Deep Learning](Deep%20Learning.md)
 - Convolutional neural networks (CNNs)
 - Vision transformers
 
 ## Related
-- [[Types of AI]]
-- [[Generative AI]]
-- [[NLP]]
+- [Types of AI](Types%20of%20AI.md)
+- [Generative AI](Generative%20AI.md)
+- [NLP](NLP.md)

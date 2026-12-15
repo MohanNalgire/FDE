@@ -11,10 +11,10 @@ Multi-cloud is a strategy that uses services from more than one cloud provider.
 ## Challenges
 - Operational complexity
 - Security and identity consistency
-- Cost management ([[FinOps]])
+- Cost management ([FinOps](FinOps.md))
 
 ## Related
-- [[Cloud]]
-- [[AWS]]
-- [[Azure]]
-- [[GCP]]
+- [Cloud](Cloud.md)
+- [AWS](AWS.md)
+- [Azure](Azure.md)
+- [GCP](GCP.md)

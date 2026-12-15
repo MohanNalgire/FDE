@@ -1,6 +1,6 @@
 # System Design
 
-> Parent: [[Foundation & learn languages]] | Index: [[FDE/README|FDE Index]] | Related: [[System architecture]], [[Data Structure]], [[Algorithmic complexity]]
+> Parent: [Foundation & learn languages](Foundation%20%26%20learn%20languages.md) | Index: [FDE Index](README.md) | Related: [System architecture](System%20architecture.md), [Data Structure](Data%20Structure.md), [Algorithmic complexity](Algorithmic%20complexity.md)
 
 System design is the process of defining components, data flows, interfaces, and trade-offs to meet functional and non-functional requirements. For an FDE, system design means building solutions that are reliable, scalable, secure, and practical for customer environments.
 
@@ -88,7 +88,7 @@ System design is the process of defining components, data flows, interfaces, and
 - CDN.
 
 #### 4.2 API styles
-- REST, GraphQL, gRPC (see [[API Types]]).
+- REST, GraphQL, gRPC (see [API Types](API%20Types.md)).
 - Request/response vs streaming.
 - Idempotency.
 - Pagination, filtering, versioning.

@@ -9,7 +9,7 @@ A Large Language Model (LLM) is a language model trained on large amounts of tex
 - **Fine-tuning / adaptation:** Customizing behavior for specific tasks.
 
 ## Related
-- [[Language Model]]
-- [[RAG]]
-- [[LLMOps]]
-- [[AI Chatbots]]
+- [Language Model](Language%20Model.md)
+- [RAG](RAG.md)
+- [LLMOps](LLMOps.md)
+- [AI Chatbots](AI%20Chatbots.md)

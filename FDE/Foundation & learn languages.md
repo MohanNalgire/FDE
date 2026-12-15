@@ -1,6 +1,6 @@
 # Foundation & learn languages
 
-> Parent: [[FDE/README|FDE Index]]
+> Parent: [FDE Index](README.md)
 
 This page defines the foundational programming knowledge an FDE needs before moving into data structures, system design, and architecture. The goal is not just to "know syntax" but to think clearly, model problems, write reliable code, and learn new languages quickly.
 
@@ -10,7 +10,7 @@ This page defines the foundational programming knowledge an FDE needs before mov
 - Write clean, readable, testable code.
 - Debug systematically and reason about program behavior.
 - Choose the right language/tool for a problem.
-- Build a strong base for [[Python]], [[JavaScript]], and [[TypeScript]].
+- Build a strong base for [Python](Python.md), [JavaScript](JavaScript.md), and [TypeScript](TypeScript.md).
 
 ## Syllabus
 
@@ -151,7 +151,7 @@ This page defines the foundational programming knowledge an FDE needs before mov
 - Stack vs heap (conceptual).
 - Time and space trade-offs.
 - Avoid unnecessary work in loops.
-- Understand Big-O at a basic level (see [[Algorithmic complexity]]).
+- Understand Big-O at a basic level (see [Algorithmic complexity](Algorithmic%20complexity.md)).
 - Profiling before optimizing.
 
 ### 7. Concurrency and async (intro)
@@ -184,18 +184,18 @@ When learning a new language, map these concepts:
 
 | Language | Role | Why it matters | Page |
 |---|---|---|---|
-| Python | Must | Automation, scripting, data/AI workflows, backend services | [[Python]] |
-| JavaScript | Must | Web runtime, Node.js, async/event-driven programming | [[JavaScript]] |
-| TypeScript | Must | Typed JavaScript for safer large-scale applications | [[TypeScript]] |
+| Python | Must | Automation, scripting, data/AI workflows, backend services | [Python](Python.md) |
+| JavaScript | Must | Web runtime, Node.js, async/event-driven programming | [JavaScript](JavaScript.md) |
+| TypeScript | Must | Typed JavaScript for safer large-scale applications | [TypeScript](TypeScript.md) |
 
 ### 10. Suggested progression
 
 1. Learn programming fundamentals (this page).
-2. Complete [[Python]] for scripting and problem solving.
-3. Complete [[JavaScript]] for web/runtime fundamentals.
-4. Complete [[TypeScript]] for typed application development.
-5. Apply skills in [[Data Structure]] and [[Algorithmic complexity]].
-6. Move to [[System Design]] and [[System architecture]].
+2. Complete [Python](Python.md) for scripting and problem solving.
+3. Complete [JavaScript](JavaScript.md) for web/runtime fundamentals.
+4. Complete [TypeScript](TypeScript.md) for typed application development.
+5. Apply skills in [Data Structure](Data%20Structure.md) and [Algorithmic complexity](Algorithmic%20complexity.md).
+6. Move to [System Design](System%20Design.md) and [System architecture](System%20architecture.md).
 
 ## Practice checklist
 

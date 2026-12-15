@@ -10,5 +10,5 @@ DevSecOps integrates security practices into every stage of the DevOps lifecycle
 - Compliance as code
 
 ## Related
-- [[DevOps]]
-- [[Pipeline]]
+- [DevOps](DevOps.md)
+- [Pipeline](Pipeline.md)

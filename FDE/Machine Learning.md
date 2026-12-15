@@ -1,6 +1,6 @@
 # Machine Learning
 
-Machine Learning (ML) is a subset of [[AI]] where systems learn patterns from data to make predictions or decisions without being explicitly programmed for every rule.
+Machine Learning (ML) is a subset of [AI](AI.md) where systems learn patterns from data to make predictions or decisions without being explicitly programmed for every rule.
 
 ## Core Types
 - **Supervised learning:** Learns from labeled data.
@@ -17,10 +17,10 @@ Machine Learning (ML) is a subset of [[AI]] where systems learn patterns from da
 - Spam filtering
 - Fraud detection
 - Recommendation engines
-- [[Predictive AI]] systems
+- [Predictive AI](Predictive%20AI.md) systems
 
 ## Related
-- [[Deep Learning]]
-- [[Types of AI]]
-- [[MLOps]]
-- [[DataOps]]
+- [Deep Learning](Deep%20Learning.md)
+- [Types of AI](Types%20of%20AI.md)
+- [MLOps](MLOps.md)
+- [DataOps](DataOps.md)

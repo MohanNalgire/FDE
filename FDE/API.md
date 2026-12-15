@@ -9,8 +9,8 @@ An API (Application Programming Interface) is a contract that allows software sy
 - **Rate limits:** Controls usage.
 
 ## Related
-- [[API Types]]
-- [[API Architectures]]
-- [[REST]]
-- [[GraphQL]]
-- [[gRPC]]
+- [API Types](API%20Types.md)
+- [API Architectures](API%20Architectures.md)
+- [REST](REST.md)
+- [GraphQL](GraphQL.md)
+- [gRPC](gRPC.md)

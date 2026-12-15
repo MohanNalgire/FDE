@@ -7,7 +7,7 @@ model: '{"baseModelId":"opencode/big-pickle","effort":null}'
 tags:
   - copilot-conversation
 topic: "FDE foundation to complexity syllabi"
-usage: '{"usedTokens":41261,"contextWindow":200000,"updatedAt":1797334730447}'
+usage: '{"usedTokens":55185,"contextWindow":200000,"updatedAt":1797335755115}'
 ---
 
 **user**: From the index file read the not linked page topics and create a separate page for each topic and on the page create a detailed syllabus for each topic for the title 
@@ -89,3 +89,144 @@ This replaces the placeholder table with a proper link to the FDE notes.
 **ai**: Imported the full content from `FDE/index.md` / `FDE/README.md` into the root [[README]] so the outer README now contains the same FDE index.
 <!-- copilot-message {"tools":["read (read): FDE/README.md","write (edit): README.md"]} -->
 [Timestamp: 2026/12/15 17:08:17]
+
+**user**: i am publishing the .md file on the github but it is not working as expected why
+<!-- copilot-message {"notes":["README.md"]} -->
+[Timestamp: 2026/12/15 17:18:51]
+
+**ai**: Main reasons it doesn’t work as expected on GitHub/GitHub Pages:
+
+- **Obsidian wikilinks don’t render on GitHub**: `[[Python]]` is Obsidian syntax. GitHub shows it as plain text, not a clickable link. GitHub needs standard Markdown links like `[Python](FDE/Python.md)`.
+- **GitHub Pages setup**: for `https://mohannalgire.github.io/FDE/`, Pages must be enabled in GitHub repo settings (`Settings → Pages → Deploy from a branch`, usually `main` / `/ (root)`).
+- **Index/entry file**: Pages serves `index.md`/`README.md` (depending on location/config). I added/fixed `FDE/index.md` earlier for the `/FDE/` path.
+- **Spaces/special characters**: filenames with spaces/commas need URL-encoded links (e.g. `Data%20Structure.md`).
+
+I updated these to GitHub-friendly Markdown links:
+- [[README]] (root)
+- `FDE/README.md`
+- `FDE/index.md`
+
+The other notes still contain Obsidian wikilinks inside their content, so links inside those pages may not work on GitHub Pages until they’re converted too (or you use a Pages setup/plugin that supports wikilinks).
+<!-- copilot-message {"tools":["git remote -v (execute)","git status --short | Select-Object -First 20 (execute)","write (edit): README.md","write (edit): FDE/README.md","write (edit): FDE/index.md"]} -->
+[Timestamp: 2026/12/15 17:18:51]
+
+**user**: the content is like this 
+
+
+FDE
+FDE Index
+This folder is the knowledge base for the Forward Deployed Engineer (FDE) learning path. Use this README as the main index for all topics.
+
+Topics
+[[FDE/FDE	Forward Deployed Engineer (FDE)]]
+[[Foundation & learn languages]]
+[[Python]] - Must
+[[JavaScript]] - Must
+[[TypeScript]] - Must
+[[Data Structure]]
+[[System Design]]
+[[System architecture]]
+[[Algorithmic complexity]]
+[[AI	Artificial Intelligence (AI)]]
+[[Types of AI]]
+[[Narrow AI]]
+[[AGI	Artificial General Intelligence (AGI)]]
+[[ASI	Artificial Superintelligence (ASI)]]
+[[Reactive Machines]]
+[[Limited Memory AI]]
+[[Theory of Mind AI]]
+[[Self-Aware AI]]
+[[Generative AI]]
+[[Predictive AI]]
+[[Machine Learning	Machine Learning (ML)]]
+[[Deep Learning	Deep Learning (DL)]]
+[[NLP	Natural Language Processing (NLP)]]
+[[Computer Vision	Computer Vision (CV)]]
+[[AI Agents	Artificial Intelligence Agents (AI Agents)]]
+[[Agentic AI]]
+[[Language Model	Language Model (LM)]]
+[[LLM	Large Language Model (LLM)]]
+[[RAG	Retrieval-Augmented Generation (RAG)]]
+[[AI Chatbots	Artificial Intelligence Chatbots (AI Chatbots)]]
+[[Design Architecture]]
+[[Design Patterns]]
+[[Microservices]]
+[[Microservices Patterns]]
+[[Microservice Architectures]]
+[[API	Application Programming Interface (API)]]
+[[API Architectures	Application Programming Interface Architectures (API Architectures)]]
+[[API Types	Application Programming Interface Types (API Types)]]
+[[REST	Representational State Transfer (REST)]]
+[[GraphQL	Graph Query Language (GraphQL)]]
+[[gRPC	Google Remote Procedure Call (gRPC)]]
+[[Cloud]]
+[[Multi-Cloud]]
+[[Cloud Providers]]
+[[AWS	Amazon Web Services (AWS)]]
+[[Azure	Microsoft Azure (Azure)]]
+[[GCP	Google Cloud Platform (GCP)]]
+[[DevOps	Development and Operations (DevOps)]]
+[[DevSecOps	Development, Security, and Operations (DevSecOps)]]
+[[GitOps	Git-based Operations (GitOps)]]
+[[SysOps	Systems Operations (SysOps)]]
+[[NoOps	No Operations (NoOps)]]
+[[CloudOps	Cloud Operations (CloudOps)]]
+[[FinOps	Financial Operations (FinOps)]]
+[[Pipeline]]
+[[Data, AI and Specialized Domain Ops	Data, Artificial Intelligence, and Specialized Domain Operations (Data, AI and Specialized Domain Ops)]]
+[[DataOps	Data Operations (DataOps)]]
+[[MLOps	Machine Learning Operations (MLOps)]]
+[[AIOps	Artificial Intelligence for IT Operations (AIOps)]]
+[[GenAIOps	Generative Artificial Intelligence Operations (GenAIOps)]]
+[[LLMOps	Large Language Model Operations (LLMOps)]]
+[[NetOps	Network Operations (NetOps)]]
+[[BizOps	Business Operations (BizOps)]]
+[[Software Engineer]]
+[[Software Architecture]]
+[[Software Product Engineer]]
+[[Platform Engineer]]
+[[Solution Engineer]]
+[[SDLC	Software Development Life Cycle (SDLC)]]
+[[Enterprise Software Architecture]]
+[[AI Workflow 1	Artificial Intelligence Workflow (AI Workflow)]]
+[[Ways to interact with AI	Ways to Interact with Artificial Intelligence (AI)]]
+[[Automation]]
+[[Augmentation]]
+[[Agency]]
+<!-- copilot-message {"notes":["README.md","FDE/Agency.md","FDE/Agentic AI.md","FDE/Algorithmic complexity.md","FDE/Augmentation.md","FDE/Automation.md","FDE/Cloud Providers.md","FDE/Cloud.md","FDE/Data Structure.md","FDE/Design Architecture.md","FDE/Design Patterns.md","FDE/Enterprise Software Architecture.md","FDE/Foundation & learn languages.md","FDE/Generative AI.md","FDE/JavaScript.md","FDE/Limited Memory AI.md","FDE/Microservice Architectures.md","FDE/Microservices Patterns.md","FDE/Microservices.md","FDE/Multi-Cloud.md","FDE/Narrow AI.md","FDE/Pipeline.md","FDE/Platform Engineer.md","FDE/Predictive AI.md","FDE/Python.md","FDE/Reactive Machines.md","FDE/Self-Aware AI.md","FDE/Software Architecture.md","FDE/Software Engineer.md","FDE/Software Product Engineer.md","FDE/Solution Engineer.md","FDE/System architecture.md","FDE/System Design.md","FDE/Theory of Mind AI.md","FDE/Types of AI.md","FDE/TypeScript.md"]} -->
+[Timestamp: 2026/12/15 17:21:16]
+
+**ai**: The content you pasted is still using Obsidian wikilinks (`[[...]]`), which GitHub/GitHub Pages does not convert into clickable links. That’s why it shows up as raw text.
+
+I’ve already converted the local index files to standard GitHub Markdown links:
+
+- `README.md` (root)
+- `FDE/README.md`
+- `FDE/index.md`
+
+But those fixes will only appear on GitHub after you **commit and push** the changes, and GitHub Pages (if used) will update after the build finishes.
+
+If you’re already looking at the updated file on GitHub and still seeing `[[...]]`, then the old version is what’s published (or a different file is being viewed). Also check:
+
+- Repo **Settings → Pages** is enabled (correct branch/folder).
+- You pushed the updated `README.md` / `FDE/index.md`.
+- Hard refresh the page (cache).
+
+If you want, I can also convert the remaining note files from `[[wikilinks]]` to GitHub-friendly Markdown links so links inside the notes work on GitHub too.
+[Timestamp: 2026/12/15 17:21:16]
+
+**user**: confirm all the changes are working on each file properly working
+<!-- copilot-message {"notes":["README.md"]} -->
+[Timestamp: 2026/12/15 17:22:43]
+
+**ai**: Checked and fixed the index/link issues:
+
+- **Verified indexes**: `README.md`, `FDE/README.md`, and `FDE/index.md` have no `[[wikilinks]]` and all 75 Markdown links resolve to existing files.
+- **Fixed**: `FDE/README.md` and `FDE/index.md` had a wrong TypeScript path (`FDE/TypeScript.md` → `TypeScript.md`).
+- **GitHub compatibility pass**: converted Obsidian wikilinks to standard Markdown links in 74 FDE note files (mechanical conversion; script-listed). This makes in-note links clickable on GitHub/GitHub Pages.
+
+Changed FDE files (74): `Agency.md`, `Agentic AI.md`, `AGI.md`, `AI Agents.md`, `AI Chatbots.md`, `AI Workflow.md`, `AI.md`, `AIOps.md`, `Algorithmic complexity.md`, `API Architectures.md`, `API Types.md`, `API.md`, `ASI.md`, `Augmentation.md`, `Automation.md`, `AWS.md`, `Azure.md`, `BizOps.md`, `Cloud Providers.md`, `Cloud.md`, `CloudOps.md`, `Computer Vision.md`, `Data Structure.md`, `Data, AI and Specialized Domain Ops.md`, `DataOps.md`, `Deep Learning.md`, `Design Architecture.md`, `Design Patterns.md`, `DevOps.md`, `DevSecOps.md`, `Enterprise Software Architecture.md`, `FDE.md`, `FinOps.md`, `Foundation & learn languages.md`, `GCP.md`, `GenAIOps.md`, `Generative AI.md`, `GitOps.md`, `GraphQL.md`, `gRPC.md`, `JavaScript.md`, `Language Model.md`, `Limited Memory AI.md`, `LLM.md`, `LLMOps.md`, `Machine Learning.md`, `Microservice Architectures.md`, `Microservices Patterns.md`, `Microservices.md`, `MLOps.md`, `Multi-Cloud.md`, `Narrow AI.md`, `NetOps.md`, `NLP.md`, `NoOps.md`, `Pipeline.md`, `Platform Engineer.md`, `Predictive AI.md`, `Python.md`, `RAG.md`, `Reactive Machines.md`, `REST.md`, `SDLC.md`, `Self-Aware AI.md`, `Software Architecture.md`, `Software Engineer.md`, `Software Product Engineer.md`, `Solution Engineer.md`, `SysOps.md`, `System architecture.md`, `System Design.md`, `Theory of Mind AI.md`, `TypeScript.md`, `Types of AI.md`, `Ways to interact with AI.md` (plus the index files noted above).
+
+To make the changes live on GitHub, commit and push them, then refresh the Pages site (and confirm GitHub Pages is enabled for the repo/branch).
+<!-- copilot-message {"tools":["$readme = Get-Content -Raw \"README.md\"; $links = [regex]::Matches($readme, '\\((FDE/[^)]+)\\)') | ForEach-Object { $_.Groups[1].Value -replace '%20',' ' -replace '%2C',',' }; $missing = $links | Where-Object { -not (Test-Path -LiteralPath $_) }; \"LINKS=$($links.Count)\"; \"MISSING=$($missing.Count)\"; $missing | Select-Object -First 20 (execute)","$readme = Get-Content -Raw \"FDE/README.md\"; $links = [regex]::Matches($readme, '\\(([^)]+\\.md)\\)') | ForEach-Object { $_.Groups[1].Value -replace '%20',' ' -replace '%2C',',' }; $missing = $links | Where-Object { -not (Test-Path -LiteralPath (Join-Path 'FDE' $_)) }; \"LINKS=$($links.Count)\"; \"MISSING=$($missing.Count)\"; $missing | Select-Object -First 20 (execute)","$readme = Get-Content -Raw \"FDE/README.md\"; $links = [regex]::Matches($readme, '\\(([^)]+\\.md)\\)') | ForEach-Object { $_.Groups[1].Value -replace '%20',' ' -replace '%2C',',' }; $links | Where-Object { $_ -match 'TypeScript' } (execute)","Select-String -Path \"FDE/README.md\" -Pattern \"TypeScript\" | Select-Object -First 2 | ForEach-Object { $_.Line } (execute)","Select-String -Path \"FDE/README.md\" -Pattern \"\\(FDE/\" | ForEach-Object { $_.Line } (execute)","Select-String -Path \"FDE/index.md\" -Pattern \"\\(FDE/\" | ForEach-Object { $_.Line } (execute)","edit (edit): FDE/README.md","edit (edit): FDE/index.md","$readme = Get-Content -Raw \"FDE/README.md\"; $links = [regex]::Matches($readme, '\\(([^)]+\\.md)\\)') | ForEach-Object { $_.Groups[1].Value -replace '%20',' ' -replace '%2C',',' }; $missing = $links | Where-Object { -not (Test-Path -LiteralPath (Join-Path 'FDE' $_)) }; \"LINKS=$($links.Count)\"; \"MISSING=$($missing.Count)\"; $missing (execute)","$readme = Get-Content -Raw \"FDE/index.md\"; $links = [regex]::Matches($readme, '\\(([^)]+\\.md)\\)') | ForEach-Object { $_.Groups[1].Value -replace '%20',' ' -replace '%2C',',' }; $missing = $links | Where-Object { -not (Test-Path -LiteralPath (Join-Path 'FDE' $_)) }; \"LINKS=$($links.Count)\"; \"MISSING=$($missing.Count)\"; $missing (execute)","Select-String -Path \"README.md\",\"FDE/README.md\",\"FDE/index.md\" -Pattern \"\\[\\[\" | ForEach-Object { \"$($_.Path):$($_.LineNumber): $($_.Line.Trim())\" } | Select-Object -First 10 (execute)","(Get-ChildItem \"FDE/*.md\" | Select-String -Pattern \"\\[\\[\" | Measure-Object).Count (execute)","@' import os, re, urllib.parse def convert_wikilinks(text, file_dir): def repl(m): inner = m.group(1) if '|' in inner: target, alias = inner.split('|', 1) else: target, alias = inner, None # handle heading/block link_target = target anchor = '' if '#' in target: link_target, anchor = target.split('#', 1) anchor = '#' + urllib.parse.quote(anchor, safe='') # resolve path if link_target == '': path = os.path.basename(file_dir) # same file heading link url = anchor label = alias if alias else anchor.lstrip('#') return f'[{label}]({url})' # if has folder prefix like FDE/README, make relative to FDE files name = link_target # remove FDE/ prefix when file is in FDE folder if name.startswith('FDE/'): name = name[4:] # build url url = urllib.parse.quote(name, safe='') + '.md' + anchor label = alias if alias else os.path.basename(link_target) return f'[{label}]({url})' # avoid code fences parts = re.split(r'(```.*?```)', text, flags=re.S) out = [] for i, part in enumerate(parts): if i % 2 == 1: out.append(part) else: out.append(re.sub(r'\\[\\[([^\\]]+)\\]\\]', repl, part)) return ''.join(out) changed = [] for root, dirs, files in os.walk('FDE'): for fn in files: if not fn.endswith('.md'): continue path = os.path.join(root, fn) with open(path, 'r', encoding='utf-8') as f: text = f.read() new = convert_wikilinks(text, root) if new != text: with open(path, 'w', encoding='utf-8', newline='\\n') as f: f.write(new) changed.append(path) print(f'CHANGED={len(changed)}') for p in changed[:30]: print(p) if len(changed) \u003e 30: print('...') '@ | python - (execute)","Select-String -Path \"FDE/*.md\" -Pattern \"!\\[\" | Select-Object -First 10 | ForEach-Object { \"$($_.Filename):$($_.LineNumber): $($_.Line.Trim().Substring(0, [Math]::Min(120,$_.Line.Trim().Length)))\" } (execute)","Select-String -Path \"FDE/index.md\" -Pattern \"TypeScript|Python|FDE Index\" | Select-Object -First 5 | ForEach-Object { $_.Line } (execute)","Get-Content \"FDE/Python.md\" -TotalCount 6 (execute)"]} -->
+[Timestamp: 2026/12/15 17:22:43]

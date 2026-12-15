@@ -10,7 +10,7 @@ Artificial General Intelligence (AGI), sometimes called Strong AI, is a theoreti
 
 ## Current Status
 - AGI does **not** exist today.
-- Modern systems like [[LLM]]s are powerful but still considered [[Narrow AI]] in most classifications.
+- Modern systems like [LLM](LLM.md)s are powerful but still considered [Narrow AI](Narrow%20AI.md) in most classifications.
 
 ## Potential Capabilities
 - Cross-domain problem solving
@@ -23,7 +23,7 @@ Artificial General Intelligence (AGI), sometimes called Strong AI, is a theoreti
 - Evaluation of true general intelligence
 
 ## Related
-- [[Types of AI]]
-- [[Narrow AI]]
-- [[ASI]]
-- [[AI]]
+- [Types of AI](Types%20of%20AI.md)
+- [Narrow AI](Narrow%20AI.md)
+- [ASI](ASI.md)
+- [AI](AI.md)

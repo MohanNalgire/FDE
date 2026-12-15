@@ -8,7 +8,7 @@ FinOps is a practice that brings finance, engineering, and business teams togeth
 - Optimization and cost control
 
 ## Related
-- [[Cloud]]
-- [[CloudOps]]
-- [[Multi-Cloud]]
-- [[Pipeline]]
+- [Cloud](Cloud.md)
+- [CloudOps](CloudOps.md)
+- [Multi-Cloud](Multi-Cloud.md)
+- [Pipeline](Pipeline.md)

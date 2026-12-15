@@ -11,6 +11,6 @@ Microservices patterns are common solutions to recurring problems in microservic
 - **Strangler Fig:** Incremental migration from monolith
 
 ## Related
-- [[Microservices]]
-- [[Microservice Architectures]]
-- [[Design Patterns]]
+- [Microservices](Microservices.md)
+- [Microservice Architectures](Microservice%20Architectures.md)
+- [Design Patterns](Design%20Patterns.md)

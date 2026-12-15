@@ -9,5 +9,5 @@ BizOps (Business Operations) connects business goals with data, operations, and 
 - Data-driven decision support
 
 ## Related
-- [[DevOps]]
-- [[DataOps]]
+- [DevOps](DevOps.md)
+- [DataOps](DataOps.md)

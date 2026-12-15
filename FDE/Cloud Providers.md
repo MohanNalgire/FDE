@@ -14,15 +14,15 @@ A cloud provider typically provides:
 - **Global delivery:** Regions and availability zones for performance and resilience
 - **Billing & management:** Usage tracking, cost tools, APIs, dashboards
 
-Related: [[Cloud]], [[Multi-Cloud]], [[FinOps]]
+Related: [Cloud](Cloud.md), [Multi-Cloud](Multi-Cloud.md), [FinOps](FinOps.md)
 
 ---
 
 ## 2) Major Cloud Providers (Big Three)
 
-The three dominant hyperscalers are [[AWS]], [[Azure]], and [[GCP]].
+The three dominant hyperscalers are [AWS](AWS.md), [Azure](Azure.md), and [GCP](GCP.md).
 
-### 2.1 [[AWS|Amazon Web Services (AWS)]]
+### 2.1 [Amazon Web Services (AWS)](AWS.md)
 - **Provider:** Amazon
 - **Launched:** 2006
 - **Market position:** Largest cloud provider by market share (roughly ~30-33% in recent 2025-2026 estimates, varies by source)
@@ -38,7 +38,7 @@ The three dominant hyperscalers are [[AWS]], [[Azure]], and [[GCP]].
   - General-purpose cloud infrastructure
 - **Examples of services:** EC2, S3, RDS, Lambda, EKS
 
-### 2.2 [[Azure|Microsoft Azure (Azure)]]
+### 2.2 [Microsoft Azure (Azure)](Azure.md)
 - **Provider:** Microsoft
 - **Launched:** 2010
 - **Market position:** Second largest (roughly ~21-25% in recent estimates)
@@ -52,7 +52,7 @@ The three dominant hyperscalers are [[AWS]], [[Azure]], and [[GCP]].
   - Corporate IT modernization
 - **Examples of services:** Azure Virtual Machines, Azure App Service, Azure SQL, AKS, Azure Functions
 
-### 2.3 [[GCP|Google Cloud Platform (GCP)]]
+### 2.3 [Google Cloud Platform (GCP)](GCP.md)
 - **Provider:** Google
 - **Launched:** 2008
 - **Market position:** Third largest (roughly ~11-14% in recent estimates)
@@ -68,7 +68,7 @@ The three dominant hyperscalers are [[AWS]], [[Azure]], and [[GCP]].
 
 ### Big Three Comparison (Approximate)
 
-| Feature | [[AWS]] | [[Azure]] | [[GCP]] |
+| Feature | [AWS](AWS.md) | [Azure](Azure.md) | [GCP](GCP.md) |
 |---|---|---|---|
 | Full Name | Amazon Web Services | Microsoft Azure | Google Cloud Platform |
 | Parent Company | Amazon | Microsoft | Google |
@@ -122,7 +122,7 @@ Most cloud providers offer services across these categories:
 - **DevOps & Management:** Monitoring, IaC, CI/CD, logging
 - **Data & AI:** Analytics, ML platforms, generative AI services
 
-See: [[Cloud]]
+See: [Cloud](Cloud.md)
 
 ---
 
@@ -146,18 +146,18 @@ Many organizations use more than one provider.
 
 - **Single cloud:** Simpler operations
 - **Hybrid cloud:** Mix private/on-prem with public cloud
-- **[[Multi-Cloud]]:** Use multiple providers for resilience, best-of-breed services, or lock-in reduction
+- **[Multi-Cloud](Multi-Cloud.md):** Use multiple providers for resilience, best-of-breed services, or lock-in reduction
 
-Related: [[CloudOps]], [[FinOps]], [[DevOps]]
+Related: [CloudOps](CloudOps.md), [FinOps](FinOps.md), [DevOps](DevOps.md)
 
 ## Related Notes
-- [[Cloud]]
-- [[Multi-Cloud]]
-- [[AWS]]
-- [[Azure]]
-- [[GCP]]
-- [[DevOps]]
-- [[FinOps]]
+- [Cloud](Cloud.md)
+- [Multi-Cloud](Multi-Cloud.md)
+- [AWS](AWS.md)
+- [Azure](Azure.md)
+- [GCP](GCP.md)
+- [DevOps](DevOps.md)
+- [FinOps](FinOps.md)
 
 ## Sources
 - [Synergy Research Group (via CRN): Cloud Market Share Q4 2025](https://www.crn.com/news/cloud/2026/cloud-market-share-q4-2025-aws-dips-microsoft-and-google-show-growth)

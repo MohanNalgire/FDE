@@ -8,6 +8,6 @@ A pipeline is an automated sequence of steps that builds, tests, and delivers so
 - **ML pipeline:** Train, evaluate, and deploy models
 
 ## Related
-- [[DevOps]]
-- [[GitOps]]
-- [[MLOps]]
+- [DevOps](DevOps.md)
+- [GitOps](GitOps.md)
+- [MLOps](MLOps.md)

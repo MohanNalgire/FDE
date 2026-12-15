@@ -1,6 +1,6 @@
 # System architecture
 
-> Parent: [[Foundation & learn languages]] | Index: [[FDE/README|FDE Index]] | Related: [[System Design]], [[Software Architecture]], [[Design Architecture]], [[Enterprise Software Architecture]], [[Microservices]]
+> Parent: [Foundation & learn languages](Foundation%20%26%20learn%20languages.md) | Index: [FDE Index](README.md) | Related: [System Design](System%20Design.md), [Software Architecture](Software%20Architecture.md), [Design Architecture](Design%20Architecture.md), [Enterprise Software Architecture](Enterprise%20Software%20Architecture.md), [Microservices](Microservices.md)
 
 System architecture defines the high-level structure of a software system: its components, their responsibilities, interactions, data flow, and the principles that guide decisions. It answers how a system is organized to meet functional and non-functional requirements.
 
@@ -24,9 +24,9 @@ System architecture defines the high-level structure of a software system: its c
 
 #### 1.2 Architecture vs related concepts
 - **System architecture**: overall system structure and infrastructure.
-- **Software architecture**: software structure and code-level organization (see [[Software Architecture]]).
-- **System design**: solving a specific product/problem with concrete components (see [[System Design]]).
-- **Design patterns**: reusable solutions to local design problems (see [[Design Patterns]]).
+- **Software architecture**: software structure and code-level organization (see [Software Architecture](Software%20Architecture.md)).
+- **System design**: solving a specific product/problem with concrete components (see [System Design](System%20Design.md)).
+- **Design patterns**: reusable solutions to local design problems (see [Design Patterns](Design%20Patterns.md)).
 
 #### 1.3 Architectural drivers
 - Functional requirements.
@@ -77,7 +77,7 @@ System architecture defines the high-level structure of a software system: its c
 
 #### 4.4 Service-oriented / Microservices
 - System split into independent services.
-- See [[Microservices]], [[Microservice Architectures]], [[Microservices Patterns]].
+- See [Microservices](Microservices.md), [Microservice Architectures](Microservice%20Architectures.md), [Microservices Patterns](Microservices%20Patterns.md).
 - **Pros**: independent deployment/scaling, team autonomy.
 - **Cons**: distributed complexity, network failures, data consistency.
 
@@ -155,9 +155,9 @@ System architecture defines the high-level structure of a software system: its c
 
 ### 8. Deployment and infrastructure architecture
 
-- On-prem, cloud, hybrid, multi-cloud (see [[Cloud]], [[Multi-Cloud]]).
+- On-prem, cloud, hybrid, multi-cloud (see [Cloud](Cloud.md), [Multi-Cloud](Multi-Cloud.md)).
 - VMs, containers, orchestration (Kubernetes awareness).
-- CI/CD pipelines (see [[Pipeline]], [[DevOps]]).
+- CI/CD pipelines (see [Pipeline](Pipeline.md), [DevOps](DevOps.md)).
 - Environments: dev, staging, prod.
 - Infrastructure as Code (IaC) awareness.
 - Blue/green, canary, rolling deployments.

@@ -4,13 +4,13 @@ Microservice architectures describe how microservices are structured, deployed, 
 
 ## Key Elements
 - Service boundaries and domain ownership
-- Inter-service communication ([[API]], messaging)
+- Inter-service communication ([API](API.md), messaging)
 - Data per service
 - Observability and resilience
 - Deployment and orchestration
 
 ## Related
-- [[Microservices]]
-- [[Microservices Patterns]]
-- [[Cloud]]
-- [[DevOps]]
+- [Microservices](Microservices.md)
+- [Microservices Patterns](Microservices%20Patterns.md)
+- [Cloud](Cloud.md)
+- [DevOps](DevOps.md)

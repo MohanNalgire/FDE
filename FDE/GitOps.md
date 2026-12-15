@@ -9,6 +9,6 @@ GitOps is an operational model where Git is the source of truth for infrastructu
 - Pull requests for change management
 
 ## Related
-- [[DevOps]]
-- [[Pipeline]]
-- [[Cloud]]
+- [DevOps](DevOps.md)
+- [Pipeline](Pipeline.md)
+- [Cloud](Cloud.md)

@@ -5,8 +5,8 @@ AI chatbots are conversational systems that interact with users through text or 
 ## Types
 - Rule-based chatbots
 - LLM-powered chatbots
-- [[RAG]]-based chatbots
-- Agentic chatbots ([[AI Agents]])
+- [RAG](RAG.md)-based chatbots
+- Agentic chatbots ([AI Agents](AI%20Agents.md))
 
 ## Use Cases
 - Customer support

@@ -9,6 +9,6 @@ REST (Representational State Transfer) is an API architectural style that uses s
 - Cacheable responses when possible
 
 ## Related
-- [[API]]
-- [[API Architectures]]
-- [[API Types]]
+- [API](API.md)
+- [API Architectures](API%20Architectures.md)
+- [API Types](API%20Types.md)

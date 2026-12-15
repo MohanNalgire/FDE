@@ -5,10 +5,10 @@ Generative AI is a type of AI that creates new content such as text, images, cod
 ## How It Works
 - Learns patterns from training data
 - Generates outputs based on prompts/context
-- Often uses [[Deep Learning]] and foundation models
+- Often uses [Deep Learning](Deep%20Learning.md) and foundation models
 
 ## Common Examples
-- Text generation with [[LLM]]s
+- Text generation with [LLM](LLM.md)s
 - Image generation
 - Code assistants
 - Audio/video generation
@@ -17,7 +17,7 @@ Generative AI is a type of AI that creates new content such as text, images, cod
 - Content drafting and summarization
 - Brainstorming and design
 - Software development assistance
-- Knowledge assistants ([[RAG]], [[AI Chatbots]])
+- Knowledge assistants ([RAG](RAG.md), [AI Chatbots](AI%20Chatbots.md))
 
 ## Risks and Limitations
 - Hallucinations/inaccurate outputs
@@ -25,8 +25,8 @@ Generative AI is a type of AI that creates new content such as text, images, cod
 - Data privacy and security risks
 
 ## Related
-- [[Types of AI]]
-- [[Predictive AI]]
-- [[Agentic AI]]
-- [[NLP]]
-- [[Computer Vision]]
+- [Types of AI](Types%20of%20AI.md)
+- [Predictive AI](Predictive%20AI.md)
+- [Agentic AI](Agentic%20AI.md)
+- [NLP](NLP.md)
+- [Computer Vision](Computer%20Vision.md)

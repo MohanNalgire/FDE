@@ -9,6 +9,6 @@ Microsoft Azure is a cloud computing platform offering services for compute, sto
 - AI: Azure OpenAI, Azure AI services
 
 ## Related
-- [[Cloud]]
-- [[Multi-Cloud]]
-- [[DevOps]]
+- [Cloud](Cloud.md)
+- [Multi-Cloud](Multi-Cloud.md)
+- [DevOps](DevOps.md)
