@@ -1,0 +1,14 @@
+# GenAIOps
+
+GenAIOps focuses on operating and governing generative AI applications in production.
+
+## Focus Areas
+- Prompt and model versioning
+- Evaluation and quality monitoring
+- Safety, guardrails, and compliance
+- Cost and latency optimization
+
+## Related
+- [[LLMOps]]
+- [[MLOps]]
+- [[RAG]]

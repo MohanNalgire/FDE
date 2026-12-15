@@ -1,0 +1,31 @@
+# Predictive AI
+
+Predictive AI uses historical data and models to forecast outcomes, trends, or anomalies.
+
+## How It Works
+- Trains on historical data
+- Learns patterns and relationships
+- Produces predictions or risk scores
+
+## Common Examples
+- Demand forecasting
+- Fraud detection
+- Predictive maintenance
+- Customer churn prediction
+
+## Use Cases
+- Finance and risk management
+- Operations and supply chain
+- Healthcare risk prediction
+- IT anomaly detection ([[AIOps]])
+
+## Limitations
+- Depends on data quality
+- Can inherit bias from data
+- Predictions are probabilistic, not certain
+
+## Related
+- [[Types of AI]]
+- [[Machine Learning]]
+- [[Deep Learning]]
+- [[DataOps]]

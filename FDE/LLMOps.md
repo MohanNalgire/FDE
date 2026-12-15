@@ -1,0 +1,15 @@
+# LLMOps
+
+LLMOps is the set of practices and tools for deploying, monitoring, and maintaining LLM-powered applications.
+
+## Key Concerns
+- Prompt management and evaluation
+- [[RAG]] pipeline quality
+- Latency, cost, and token usage
+- Hallucination, safety, and guardrails
+- Observability and feedback loops
+
+## Related
+- [[LLM]]
+- [[GenAIOps]]
+- [[MLOps]]
