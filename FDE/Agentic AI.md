@@ -12,4 +12,4 @@ Agentic AI refers to AI systems that can plan, take actions, use tools, and adap
 ## Related
 - [[AI Agents]]
 - [[Agency]]
-- [[AI Workflow]]
+- [[AI Workflow 1]]

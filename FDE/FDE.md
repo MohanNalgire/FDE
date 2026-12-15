@@ -15,7 +15,7 @@ The role is often associated with Palantir, where FDEs bridge the gap between pr
 - Solution design and communication ([[Solution Engineer]])
 - System and architecture thinking ([[Software Architecture]], [[Enterprise Software Architecture]])
 - Data and integration work ([[API]], [[DataOps]])
-- Understanding of AI/platform workflows ([[AI]], [[AI Workflow]], [[AI Agents]])
+- Understanding of AI/platform workflows ([[AI]], [[AI Workflow 1]], [[AI Agents]])
 
 ## FDE Roles / Career Progression
 

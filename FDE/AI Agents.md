@@ -11,5 +11,5 @@ An AI agent is a system that can perceive context, reason, and take actions to a
 
 ## Related
 - [[Agentic AI]]
-- [[AI Workflow]]
+- [[AI Workflow 1]]
 - [[Ways to interact with AI]]

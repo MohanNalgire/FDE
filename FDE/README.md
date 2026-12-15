@@ -75,7 +75,7 @@ This folder is the knowledge base for the **Forward Deployed Engineer (FDE)** le
 29. [[Solution Engineer]]
 30. [[SDLC|Software Development Life Cycle (SDLC)]]
 31. [[Enterprise Software Architecture]]
-32. [[AI Workflow|Artificial Intelligence Workflow (AI Workflow)]]
+32. [[AI Workflow 1|Artificial Intelligence Workflow (AI Workflow)]]
 33. [[Ways to interact with AI|Ways to Interact with Artificial Intelligence (AI)]]
 	1. [[Automation]]
 	2. [[Augmentation]]

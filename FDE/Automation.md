@@ -11,4 +11,4 @@ Automation uses technology to perform repeatable tasks with minimal human interv
 - [[Ways to interact with AI]]
 - [[Augmentation]]
 - [[Agency]]
-- [[AI Workflow]]
+- [[AI Workflow 1]]

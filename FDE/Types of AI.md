@@ -87,7 +87,7 @@ This classification is based on what AI systems do in practice and the technique
 - **What it does:** Plans and takes actions autonomously to achieve goals across multiple steps.
 - **How it works:** Combines reasoning, memory/state, and tool use with feedback loops.
 - **Examples:** AI agents that research, call APIs, write code, and complete workflows.
-- **Related:** [[AI Agents]], [[AI Workflow]], [[Agency]].
+- **Related:** [[AI Agents]], [[AI Workflow 1]], [[Agency]].
 
 ### [[Machine Learning]]
 - **What it is:** A core AI technique where systems learn patterns from data instead of being explicitly programmed for every rule.
@@ -135,7 +135,7 @@ This classification is based on what AI systems do in practice and the technique
 - [[Language Model]]
 - [[LLM]]
 - [[RAG]]
-- [[AI Workflow]]
+- [[AI Workflow 1]]
 - [[Ways to interact with AI]]
 
 ## Sources

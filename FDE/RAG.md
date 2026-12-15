@@ -15,4 +15,4 @@ Retrieval-Augmented Generation (RAG) is a pattern where a model retrieves releva
 
 ## Related
 - [[AI Agents]]
-- [[AI Workflow]]
+- [[AI Workflow 1]]

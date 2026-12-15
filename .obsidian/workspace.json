@@ -240,6 +240,8 @@
   "active": "939161e4f0fb0e29",
   "lastOpenFiles": [
     "README.md",
+    "FDE/AI Workflow 1.md",
+    "Untitled.base",
     "FDE/index.md",
     "FDE/FDE.md",
     "FDE/README.md",
@@ -264,7 +266,6 @@
     "FDE/Predictive AI.md",
     "FDE/Generative AI.md",
     "FDE/Self-Aware AI.md",
-    "FDE/Theory of Mind AI.md",
     "copilot/copilot-conversations",
     "copilot/skills/json-canvas/LICENSE",
     "copilot/skills/json-canvas/references",
@@ -274,7 +275,6 @@
     "copilot/skills/obsidian-bases",
     "copilot/skills/obsidian-markdown/LICENSE",
     "copilot/skills/obsidian-markdown/references",
-    "copilot/skills/obsidian-markdown",
     "Untitled.canvas"
   ]
 }
