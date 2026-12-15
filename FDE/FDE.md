@@ -1,5 +1,7 @@
 # FDE (Forward Deployed Engineer)
 
+> [? Main Index](..%2FREADME.md) | [? FDE Index](README.md) | [Foundation & learn languages ?](Foundation%20%26%20learn%20languages.md)
+
 A **Forward Deployed Engineer (FDE)** is a software engineer who works directly with customers to understand real problems and build, deploy, and adapt solutions in real-world environments.
 
 The role is often associated with Palantir, where FDEs bridge the gap between product/platform capabilities and customer needs.
@@ -95,3 +97,7 @@ FDE roles typically progress from junior/associate levels to leadership roles. T
 - [FDE Pulse: FDE Levels & Career Progression](https://fdepulse.com/career/forward-deployed-engineer-levels)
 - [Top FDE Jobs: Forward Deployed Engineer Career Path (2026)](https://topfdejobs.com/career-path)
 - [GSDC: From Engineer to Problem Solver - The Evolving FDE Career Path](https://www.gsdcouncil.org/blogs/from-engineer-to-problem-solver-evolving-fde-career-path)
+
+---
+
+> [? Main Index](..%2FREADME.md) | [? FDE Index](README.md) | [Foundation & learn languages ?](Foundation%20%26%20learn%20languages.md)

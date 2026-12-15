@@ -1,5 +1,7 @@
 # Limited Memory AI
 
+> [? Reactive Machines](Reactive%20Machines.md) | [? FDE Index](README.md) | [Theory of Mind AI ?](Theory%20of%20Mind%20AI.md)
+
 Limited Memory AI systems use recent or historical data to make better decisions.
 
 ## Key Characteristics
@@ -27,3 +29,7 @@ Limited Memory AI systems use recent or historical data to make better decisions
 - [Reactive Machines](Reactive%20Machines.md)
 - [Machine Learning](Machine%20Learning.md)
 - [Generative AI](Generative%20AI.md)
+
+---
+
+> [? Reactive Machines](Reactive%20Machines.md) | [? FDE Index](README.md) | [Theory of Mind AI ?](Theory%20of%20Mind%20AI.md)

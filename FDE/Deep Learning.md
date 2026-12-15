@@ -1,5 +1,7 @@
 # Deep Learning
 
+> [? Machine Learning](Machine%20Learning.md) | [? FDE Index](README.md) | [NLP ?](NLP.md)
+
 Deep Learning is a subset of [Machine Learning](Machine%20Learning.md) that uses neural networks with multiple layers to learn complex patterns.
 
 ## Key Characteristics
@@ -23,3 +25,7 @@ Deep Learning is a subset of [Machine Learning](Machine%20Learning.md) that uses
 - [NLP](NLP.md)
 - [Computer Vision](Computer%20Vision.md)
 - [LLM](LLM.md)
+
+---
+
+> [? Machine Learning](Machine%20Learning.md) | [? FDE Index](README.md) | [NLP ?](NLP.md)

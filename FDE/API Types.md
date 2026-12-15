@@ -1,5 +1,7 @@
 # API Types
 
+> [? API Architectures](API%20Architectures.md) | [? FDE Index](README.md) | [REST ?](REST.md)
+
 APIs can be categorized by audience, protocol/style, and access level.
 
 ## By Audience
@@ -12,3 +14,7 @@ APIs can be categorized by audience, protocol/style, and access level.
 - [GraphQL](GraphQL.md)
 - [gRPC](gRPC.md)
 - Webhooks / event-driven APIs
+
+---
+
+> [? API Architectures](API%20Architectures.md) | [? FDE Index](README.md) | [REST ?](REST.md)

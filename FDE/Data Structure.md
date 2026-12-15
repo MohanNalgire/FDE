@@ -1,6 +1,6 @@
 # Data Structure
 
-> Parent: [Foundation & learn languages](Foundation%20%26%20learn%20languages.md) | Index: [FDE Index](README%201.md) | Related: [Algorithmic complexity](Algorithmic%20complexity.md)
+> [? TypeScript](TypeScript.md) | [? FDE Index](README.md) | [System Design ?](System%20Design.md)
 
 A data structure is a way to organize, store, and access data so operations can be performed efficiently. Choosing the right data structure is a core engineering skill and the foundation for algorithms, system design, and performance.
 
@@ -313,3 +313,7 @@ A data structure is a way to organize, store, and access data so operations can 
 - [ ] Can represent graphs and run BFS/DFS.
 - [ ] Can choose a structure based on operation complexity.
 - [ ] Can state Big-O for common operations.
+
+---
+
+> [? TypeScript](TypeScript.md) | [? FDE Index](README.md) | [System Design ?](System%20Design.md)

@@ -1,5 +1,7 @@
 # Generative AI
 
+> [? Self-Aware AI](Self-Aware%20AI.md) | [? FDE Index](README.md) | [Predictive AI ?](Predictive%20AI.md)
+
 Generative AI is a type of AI that creates new content such as text, images, code, audio, or video.
 
 ## How It Works
@@ -30,3 +32,7 @@ Generative AI is a type of AI that creates new content such as text, images, cod
 - [Agentic AI](Agentic%20AI.md)
 - [NLP](NLP.md)
 - [Computer Vision](Computer%20Vision.md)
+
+---
+
+> [? Self-Aware AI](Self-Aware%20AI.md) | [? FDE Index](README.md) | [Predictive AI ?](Predictive%20AI.md)

@@ -1,5 +1,7 @@
 # Self-Aware AI
 
+> [? Theory of Mind AI](Theory%20of%20Mind%20AI.md) | [? FDE Index](README.md) | [Generative AI ?](Generative%20AI.md)
+
 Self-Aware AI is a hypothetical AI stage where a system would have consciousness, self-awareness, and an understanding of its own internal states.
 
 ## Key Characteristics
@@ -20,3 +22,7 @@ Self-Aware AI is a hypothetical AI stage where a system would have consciousness
 - [Types of AI](Types%20of%20AI.md)
 - [Theory of Mind AI](Theory%20of%20Mind%20AI.md)
 - [ASI](ASI.md)
+
+---
+
+> [? Theory of Mind AI](Theory%20of%20Mind%20AI.md) | [? FDE Index](README.md) | [Generative AI ?](Generative%20AI.md)

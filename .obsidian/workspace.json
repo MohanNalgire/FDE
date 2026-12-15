@@ -283,7 +283,6 @@
   },
   "active": "80939648cbf940c8",
   "lastOpenFiles": [
-    "README.md",
     "quartz/public/tags/index-og-image.webp",
     "quartz/public/index-og-image.webp",
     "quartz/public/typescript/basictype/index-og-image.webp",
@@ -294,6 +293,7 @@
     "quartz/public/types-of-ai-og-image.webp",
     "quartz/public/typescript-og-image.webp",
     "quartz/public/theory-of-mind-ai-og-image.webp",
+    "quartz/public/system-architecture-og-image.webp",
     "quartz/public/static/giscus/light.css",
     "quartz/public/docker/index.html",
     "quartz/public/docker/container.html",
@@ -304,6 +304,7 @@
     "quartz/public/index.xml",
     "quartz/public/favicon.ico",
     "quartz/public/sitemap.xml",
+    "README.md",
     "FDE/Typescript/BasicType/Basic types.md",
     "FDE/Typescript/Typescript.md",
     "FDE/Docker/Docker.md",
@@ -328,7 +329,6 @@
     "FDE/Platform Engineer.md",
     "FDE/Python.md",
     "FDE/Predictive AI.md",
-    "FDE/Pipeline.md",
     "quartz/docs/Canvas.canvas",
     "Untitled.canvas"
   ]

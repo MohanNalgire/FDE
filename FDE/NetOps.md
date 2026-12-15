@@ -1,5 +1,7 @@
 # NetOps
 
+> [? LLMOps](LLMOps.md) | [? FDE Index](README.md) | [BizOps ?](BizOps.md)
+
 NetOps (Network Operations) focuses on managing, monitoring, and optimizing network infrastructure.
 
 ## Responsibilities
@@ -11,3 +13,7 @@ NetOps (Network Operations) focuses on managing, monitoring, and optimizing netw
 ## Related
 - [DevOps](DevOps.md)
 - [AIOps](AIOps.md)
+
+---
+
+> [? LLMOps](LLMOps.md) | [? FDE Index](README.md) | [BizOps ?](BizOps.md)

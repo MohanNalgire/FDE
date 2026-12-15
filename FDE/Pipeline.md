@@ -1,5 +1,7 @@
 # Pipeline
 
+> [? FinOps](FinOps.md) | [? FDE Index](README.md) | [Data, AI and Specialized Domain Ops ?](Data%2C%20AI%20and%20Specialized%20Domain%20Ops.md)
+
 A pipeline is an automated sequence of steps that builds, tests, and delivers software or data.
 
 ## Common Types
@@ -11,3 +13,7 @@ A pipeline is an automated sequence of steps that builds, tests, and delivers so
 - [DevOps](DevOps.md)
 - [GitOps](GitOps.md)
 - [MLOps](MLOps.md)
+
+---
+
+> [? FinOps](FinOps.md) | [? FDE Index](README.md) | [Data, AI and Specialized Domain Ops ?](Data%2C%20AI%20and%20Specialized%20Domain%20Ops.md)

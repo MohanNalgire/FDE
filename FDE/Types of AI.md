@@ -1,5 +1,7 @@
 # Types of AI
 
+> [? AI](AI.md) | [? FDE Index](README.md) | [Narrow AI ?](Narrow%20AI.md)
+
 AI can be classified in multiple ways depending on **capability**, **functionality**, and **practical use/technology**.
 
 ## Overview
@@ -143,3 +145,7 @@ This classification is based on what AI systems do in practice and the technique
 - [GeeksforGeeks: Types of Artificial Intelligence](https://www.geeksforgeeks.org/artificial-intelligence/types-of-artificial-intelligence/)
 - [Syracuse iSchool: Types of AI](https://ischool.syracuse.edu/types-of-ai/)
 - [Microsoft: Generative AI vs other types of AI](https://www.microsoft.com/en-us/ai/ai-101/generative-ai-vs-other-types-of-ai)
+
+---
+
+> [? AI](AI.md) | [? FDE Index](README.md) | [Narrow AI ?](Narrow%20AI.md)

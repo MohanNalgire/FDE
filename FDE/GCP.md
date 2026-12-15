@@ -1,5 +1,7 @@
 # GCP
 
+> [? Azure](Azure.md) | [? FDE Index](README.md) | [DevOps ?](DevOps.md)
+
 Google Cloud Platform (GCP) is Google's cloud computing platform for building, deploying, and scaling applications and data workloads.
 
 ## Common Services
@@ -12,3 +14,7 @@ Google Cloud Platform (GCP) is Google's cloud computing platform for building, d
 - [Cloud](Cloud.md)
 - [Multi-Cloud](Multi-Cloud.md)
 - [DevOps](DevOps.md)
+
+---
+
+> [? Azure](Azure.md) | [? FDE Index](README.md) | [DevOps ?](DevOps.md)

@@ -1,6 +1,6 @@
 # Python
 
-> Parent: [Foundation & learn languages](Foundation%20%26%20learn%20languages.md) | Index: [FDE Index](README%201.md)
+> [? Foundation & learn languages](Foundation%20%26%20learn%20languages.md) | [? FDE Index](README.md) | [JavaScript ?](JavaScript.md)
 
 Python is a high-level, general-purpose language valued for readability, rapid development, and a rich ecosystem. For an FDE, Python is essential for scripting, automation, APIs, data handling, and AI/ML-adjacent workflows.
 
@@ -263,3 +263,7 @@ Python is a high-level, general-purpose language valued for readability, rapid d
 - [ ] Can create a virtual environment and install packages.
 - [ ] Can write pytest tests.
 - [ ] Can use async/await for basic I/O tasks.
+
+---
+
+> [? Foundation & learn languages](Foundation%20%26%20learn%20languages.md) | [? FDE Index](README.md) | [JavaScript ?](JavaScript.md)

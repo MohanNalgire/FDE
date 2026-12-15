@@ -1,5 +1,7 @@
 # Platform Engineer
 
+> [? Software Product Engineer](Software%20Product%20Engineer.md) | [? FDE Index](README.md) | [Solution Engineer ?](Solution%20Engineer.md)
+
 A platform engineer builds and maintains internal platforms that help developers ship software efficiently and safely.
 
 ## Responsibilities
@@ -12,3 +14,7 @@ A platform engineer builds and maintains internal platforms that help developers
 - [DevOps](DevOps.md)
 - [CloudOps](CloudOps.md)
 - [NoOps](NoOps.md)
+
+---
+
+> [? Software Product Engineer](Software%20Product%20Engineer.md) | [? FDE Index](README.md) | [Solution Engineer ?](Solution%20Engineer.md)

@@ -1,5 +1,7 @@
 # Automation
 
+> [? Ways to interact with AI](Ways%20to%20interact%20with%20AI.md) | [? FDE Index](README.md) | [Augmentation ?](Augmentation.md)
+
 Automation uses technology to perform repeatable tasks with minimal human intervention.
 
 ## In AI Context
@@ -12,3 +14,7 @@ Automation uses technology to perform repeatable tasks with minimal human interv
 - [Augmentation](Augmentation.md)
 - [Agency](Agency.md)
 - [AI Workflow 1](AI%20Workflow%201.md)
+
+---
+
+> [? Ways to interact with AI](Ways%20to%20interact%20with%20AI.md) | [? FDE Index](README.md) | [Augmentation ?](Augmentation.md)

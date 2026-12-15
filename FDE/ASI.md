@@ -1,5 +1,7 @@
 # ASI (Artificial Superintelligence)
 
+> [? AGI](AGI.md) | [? FDE Index](README.md) | [Reactive Machines ?](Reactive%20Machines.md)
+
 ## Definition
 
 **Artificial Superintelligence (ASI)** is a hypothetical form of [AI](AI.md) that would surpass human intelligence across virtually all fields, including creativity, decision-making, and social intelligence.
@@ -26,3 +28,7 @@
 - [Types of AI](Types%20of%20AI.md)
 - [AGI](AGI.md)
 - [Narrow AI](Narrow%20AI.md)
+
+---
+
+> [? AGI](AGI.md) | [? FDE Index](README.md) | [Reactive Machines ?](Reactive%20Machines.md)

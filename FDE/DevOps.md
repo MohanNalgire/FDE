@@ -1,5 +1,7 @@
 # DevOps
 
+> [? GCP](GCP.md) | [? FDE Index](README.md) | [DevSecOps ?](DevSecOps.md)
+
 DevOps is a set of practices that combines software development and IT operations to deliver software faster and more reliably.
 
 ## Core Practices
@@ -15,3 +17,7 @@ DevOps is a set of practices that combines software development and IT operation
 - [NoOps](NoOps.md)
 - [CloudOps](CloudOps.md)
 - [FinOps](FinOps.md)
+
+---
+
+> [? GCP](GCP.md) | [? FDE Index](README.md) | [DevSecOps ?](DevSecOps.md)

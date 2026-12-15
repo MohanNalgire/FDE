@@ -1,5 +1,7 @@
 # DevSecOps
 
+> [? DevOps](DevOps.md) | [? FDE Index](README.md) | [GitOps ?](GitOps.md)
+
 DevSecOps integrates security practices into every stage of the DevOps lifecycle.
 
 ## Key Practices
@@ -12,3 +14,7 @@ DevSecOps integrates security practices into every stage of the DevOps lifecycle
 ## Related
 - [DevOps](DevOps.md)
 - [Pipeline](Pipeline.md)
+
+---
+
+> [? DevOps](DevOps.md) | [? FDE Index](README.md) | [GitOps ?](GitOps.md)

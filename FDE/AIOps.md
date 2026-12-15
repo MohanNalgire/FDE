@@ -1,5 +1,7 @@
 # AIOps
 
+> [? MLOps](MLOps.md) | [? FDE Index](README.md) | [GenAIOps ?](GenAIOps.md)
+
 AIOps uses AI and machine learning to automate and improve IT operations.
 
 ## Use Cases
@@ -12,3 +14,7 @@ AIOps uses AI and machine learning to automate and improve IT operations.
 - [DevOps](DevOps.md)
 - [CloudOps](CloudOps.md)
 - [AI](AI.md)
+
+---
+
+> [? MLOps](MLOps.md) | [? FDE Index](README.md) | [GenAIOps ?](GenAIOps.md)

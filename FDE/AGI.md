@@ -1,5 +1,7 @@
 # AGI (Artificial General Intelligence)
 
+> [? Narrow AI](Narrow%20AI.md) | [? FDE Index](README.md) | [ASI ?](ASI.md)
+
 Artificial General Intelligence (AGI), sometimes called Strong AI, is a theoretical form of AI that can understand, learn, and apply knowledge across any intellectual task that a human can perform.
 
 ## Key Characteristics
@@ -27,3 +29,7 @@ Artificial General Intelligence (AGI), sometimes called Strong AI, is a theoreti
 - [Narrow AI](Narrow%20AI.md)
 - [ASI](ASI.md)
 - [AI](AI.md)
+
+---
+
+> [? Narrow AI](Narrow%20AI.md) | [? FDE Index](README.md) | [ASI ?](ASI.md)

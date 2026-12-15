@@ -1,5 +1,7 @@
 # REST
 
+> [? API Types](API%20Types.md) | [? FDE Index](README.md) | [GraphQL ?](GraphQL.md)
+
 REST (Representational State Transfer) is an API architectural style that uses standard HTTP methods and resource-based URLs.
 
 ## Principles
@@ -12,3 +14,7 @@ REST (Representational State Transfer) is an API architectural style that uses s
 - [API](API.md)
 - [API Architectures](API%20Architectures.md)
 - [API Types](API%20Types.md)
+
+---
+
+> [? API Types](API%20Types.md) | [? FDE Index](README.md) | [GraphQL ?](GraphQL.md)

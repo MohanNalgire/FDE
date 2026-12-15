@@ -1,6 +1,6 @@
 # Foundation & learn languages
 
-> Parent: [FDE Index](README%201.md)
+> [? FDE](FDE.md) | [? FDE Index](README.md) | [Python ?](Python.md)
 
 This page defines the foundational programming knowledge an FDE needs before moving into data structures, system design, and architecture. The goal is not just to "know syntax" but to think clearly, model problems, write reliable code, and learn new languages quickly.
 
@@ -213,3 +213,7 @@ When learning a new language, map these concepts:
 - MDN JavaScript guide: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide
 - TypeScript handbook: https://www.typescriptlang.org/docs/handbook/intro.html
 - Git docs: https://git-scm.com/doc
+
+---
+
+> [? FDE Index](README.md) | [? FDE Index](README.md) | [Python ?](Python.md)

@@ -1,5 +1,7 @@
 # GitOps
 
+> [? DevSecOps](DevSecOps.md) | [? FDE Index](README.md) | [SysOps ?](SysOps.md)
+
 GitOps is an operational model where Git is the source of truth for infrastructure and application configuration.
 
 ## Key Principles
@@ -12,3 +14,7 @@ GitOps is an operational model where Git is the source of truth for infrastructu
 - [DevOps](DevOps.md)
 - [Pipeline](Pipeline.md)
 - [Cloud](Cloud.md)
+
+---
+
+> [? DevSecOps](DevSecOps.md) | [? FDE Index](README.md) | [SysOps ?](SysOps.md)

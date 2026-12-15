@@ -1,5 +1,7 @@
 # NoOps
 
+> [? SysOps](SysOps.md) | [? FDE Index](README.md) | [CloudOps ?](CloudOps.md)
+
 NoOps is an approach where infrastructure operations are highly automated, reducing the need for manual operations work.
 
 ## Idea
@@ -11,3 +13,7 @@ NoOps is an approach where infrastructure operations are highly automated, reduc
 - [DevOps](DevOps.md)
 - [Cloud](Cloud.md)
 - [Platform Engineer](Platform%20Engineer.md)
+
+---
+
+> [? SysOps](SysOps.md) | [? FDE Index](README.md) | [CloudOps ?](CloudOps.md)

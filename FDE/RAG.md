@@ -1,5 +1,7 @@
 # RAG
 
+> [? LLM](LLM.md) | [? FDE Index](README.md) | [AI Chatbots ?](AI%20Chatbots.md)
+
 Retrieval-Augmented Generation (RAG) is a pattern where a model retrieves relevant information from external sources and uses it to generate a grounded response.
 
 ## How It Works
@@ -16,3 +18,7 @@ Retrieval-Augmented Generation (RAG) is a pattern where a model retrieves releva
 ## Related
 - [AI Agents](AI%20Agents.md)
 - [AI Workflow 1](AI%20Workflow%201.md)
+
+---
+
+> [? LLM](LLM.md) | [? FDE Index](README.md) | [AI Chatbots ?](AI%20Chatbots.md)

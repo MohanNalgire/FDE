@@ -1,5 +1,7 @@
 # Microservice Architectures
 
+> [? Microservices Patterns](Microservices%20Patterns.md) | [? FDE Index](README.md) | [API ?](API.md)
+
 Microservice architectures describe how microservices are structured, deployed, and integrated within a system.
 
 ## Key Elements
@@ -14,3 +16,7 @@ Microservice architectures describe how microservices are structured, deployed, 
 - [Microservices Patterns](Microservices%20Patterns.md)
 - [Cloud](Cloud.md)
 - [DevOps](DevOps.md)
+
+---
+
+> [? Microservices Patterns](Microservices%20Patterns.md) | [? FDE Index](README.md) | [API ?](API.md)

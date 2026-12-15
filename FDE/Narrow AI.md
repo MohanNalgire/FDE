@@ -1,5 +1,7 @@
 # Narrow AI
 
+> [? Types of AI](Types%20of%20AI.md) | [? FDE Index](README.md) | [AGI ?](AGI.md)
+
 Narrow AI (also called Weak AI) is AI designed to perform a specific task or a limited set of tasks.
 
 ## Key Characteristics
@@ -30,3 +32,7 @@ Narrow AI (also called Weak AI) is AI designed to perform a specific task or a l
 - [AGI](AGI.md)
 - [Machine Learning](Machine%20Learning.md)
 - [LLM](LLM.md)
+
+---
+
+> [? Types of AI](Types%20of%20AI.md) | [? FDE Index](README.md) | [AGI ?](AGI.md)

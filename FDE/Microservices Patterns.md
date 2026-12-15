@@ -1,5 +1,7 @@
 # Microservices Patterns
 
+> [? Microservices](Microservices.md) | [? FDE Index](README.md) | [Microservice Architectures ?](Microservice%20Architectures.md)
+
 Microservices patterns are common solutions to recurring problems in microservice-based systems.
 
 ## Common Patterns
@@ -14,3 +16,7 @@ Microservices patterns are common solutions to recurring problems in microservic
 - [Microservices](Microservices.md)
 - [Microservice Architectures](Microservice%20Architectures.md)
 - [Design Patterns](Design%20Patterns.md)
+
+---
+
+> [? Microservices](Microservices.md) | [? FDE Index](README.md) | [Microservice Architectures ?](Microservice%20Architectures.md)

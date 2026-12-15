@@ -1,5 +1,7 @@
 # Agency
 
+> [? Augmentation](Augmentation.md) | [? FDE Index](README.md) | [Main Index ?](..%2FREADME.md)
+
 Agency is the ability of an AI system to take goal-directed actions across multiple steps with limited supervision.
 
 ## In AI Context
@@ -13,3 +15,7 @@ Agency is the ability of an AI system to take goal-directed actions across multi
 - [Augmentation](Augmentation.md)
 - [Agentic AI](Agentic%20AI.md)
 - [AI Agents](AI%20Agents.md)
+
+---
+
+> [? Augmentation](Augmentation.md) | [? FDE Index](README.md) | [Main Index ?](..%2FREADME.md)

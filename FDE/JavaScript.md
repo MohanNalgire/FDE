@@ -1,6 +1,6 @@
 # JavaScript
 
-> Parent: [Foundation & learn languages](Foundation%20%26%20learn%20languages.md) | Index: [FDE Index](README%201.md)
+> [? Python](Python.md) | [? FDE Index](README.md) | [TypeScript ?](TypeScript.md)
 
 JavaScript is the core language of the web and a major server-side language through Node.js. For an FDE, JavaScript is essential for building integrations, web UIs, APIs, and event-driven systems.
 
@@ -232,3 +232,7 @@ JavaScript is the core language of the web and a major server-side language thro
 - [ ] Can build a small Node.js script.
 - [ ] Can handle errors in sync and async code.
 - [ ] Can use npm to manage dependencies.
+
+---
+
+> [? Python](Python.md) | [? FDE Index](README.md) | [TypeScript ?](TypeScript.md)

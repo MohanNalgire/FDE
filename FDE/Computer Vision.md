@@ -1,5 +1,7 @@
 # Computer Vision
 
+> [? NLP](NLP.md) | [? FDE Index](README.md) | [AI Agents ?](AI%20Agents.md)
+
 Computer Vision is a field of [AI](AI.md) that enables machines to interpret and understand visual information from images and videos.
 
 ## Core Tasks
@@ -26,3 +28,7 @@ Computer Vision is a field of [AI](AI.md) that enables machines to interpret and
 - [Types of AI](Types%20of%20AI.md)
 - [Generative AI](Generative%20AI.md)
 - [NLP](NLP.md)
+
+---
+
+> [? NLP](NLP.md) | [? FDE Index](README.md) | [AI Agents ?](AI%20Agents.md)

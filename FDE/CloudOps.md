@@ -1,5 +1,7 @@
 # CloudOps
 
+> [? NoOps](NoOps.md) | [? FDE Index](README.md) | [FinOps ?](FinOps.md)
+
 CloudOps is the practice of managing and optimizing cloud infrastructure and services.
 
 ## Focus Areas
@@ -12,3 +14,7 @@ CloudOps is the practice of managing and optimizing cloud infrastructure and ser
 - [DevOps](DevOps.md)
 - [Cloud](Cloud.md)
 - [FinOps](FinOps.md)
+
+---
+
+> [? NoOps](NoOps.md) | [? FDE Index](README.md) | [FinOps ?](FinOps.md)

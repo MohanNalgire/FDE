@@ -1,5 +1,7 @@
 # Predictive AI
 
+> [? Generative AI](Generative%20AI.md) | [? FDE Index](README.md) | [Machine Learning ?](Machine%20Learning.md)
+
 Predictive AI uses historical data and models to forecast outcomes, trends, or anomalies.
 
 ## How It Works
@@ -29,3 +31,7 @@ Predictive AI uses historical data and models to forecast outcomes, trends, or a
 - [Machine Learning](Machine%20Learning.md)
 - [Deep Learning](Deep%20Learning.md)
 - [DataOps](DataOps.md)
+
+---
+
+> [? Generative AI](Generative%20AI.md) | [? FDE Index](README.md) | [Machine Learning ?](Machine%20Learning.md)

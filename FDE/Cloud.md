@@ -1,5 +1,7 @@
 # Cloud Computing
 
+> [? gRPC](gRPC.md) | [? FDE Index](README.md) | [Multi-Cloud ?](Multi-Cloud.md)
+
 Cloud computing is the on-demand delivery of computing resources over the internet ("the cloud") so users can access servers, storage, databases, networking, software, analytics, and AI without owning and managing all physical infrastructure themselves.
 
 Instead of buying and maintaining hardware in a local data center, organizations rent resources from a cloud provider and pay based on usage (or subscription/reserved pricing).
@@ -366,3 +368,7 @@ Cloud services are the actual capabilities offered by providers.
 - [Spyrosoft: Cloud computing guide](https://spyro-soft.com/blog/cloud/cloud-computing-guide)
 - [ESDS: Cloud Computing Services](https://www.esds.co.in/blog/cloud-computing-types-cloud)
 - [Tutorsbot: Cloud Computing in 2026](https://tutorsbot.com/blog/what-is-cloud-computing)
+
+---
+
+> [? gRPC](gRPC.md) | [? FDE Index](README.md) | [Multi-Cloud ?](Multi-Cloud.md)

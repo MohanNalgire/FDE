@@ -1,6 +1,6 @@
 # TypeScript
 
-> Parent: [Foundation & learn languages](Foundation%20%26%20learn%20languages.md) | Index: [FDE Index](README%201.md)
+> [? JavaScript](JavaScript.md) | [? FDE Index](README.md) | [Data Structure ?](Data%20Structure.md)
 
 TypeScript is a typed superset of JavaScript that compiles to JavaScript. It adds static type checking, better tooling, and safer refactoring. For an FDE, TypeScript is essential for building maintainable applications and understanding modern JS codebases.
 
@@ -222,3 +222,7 @@ TypeScript is a typed superset of JavaScript that compiles to JavaScript. It add
 - [ ] Can model states with discriminated unions.
 - [ ] Can use common utility types.
 - [ ] Can work with typed npm packages.
+
+---
+
+> [? JavaScript](JavaScript.md) | [? FDE Index](README.md) | [Data Structure ?](Data%20Structure.md)

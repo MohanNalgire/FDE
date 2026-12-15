@@ -1,5 +1,7 @@
 # Software Engineer
 
+> [? BizOps](BizOps.md) | [? FDE Index](README.md) | [Software Architecture ?](Software%20Architecture.md)
+
 A software engineer designs, builds, tests, and maintains software systems.
 
 ## Core Skills
@@ -12,3 +14,7 @@ A software engineer designs, builds, tests, and maintains software systems.
 - [Software Architecture](Software%20Architecture.md)
 - [SDLC](SDLC.md)
 - [Software Product Engineer](Software%20Product%20Engineer.md)
+
+---
+
+> [? BizOps](BizOps.md) | [? FDE Index](README.md) | [Software Architecture ?](Software%20Architecture.md)

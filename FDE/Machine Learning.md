@@ -1,5 +1,7 @@
 # Machine Learning
 
+> [? Predictive AI](Predictive%20AI.md) | [? FDE Index](README.md) | [Deep Learning ?](Deep%20Learning.md)
+
 Machine Learning (ML) is a subset of [AI](AI.md) where systems learn patterns from data to make predictions or decisions without being explicitly programmed for every rule.
 
 ## Core Types
@@ -24,3 +26,7 @@ Machine Learning (ML) is a subset of [AI](AI.md) where systems learn patterns fr
 - [Types of AI](Types%20of%20AI.md)
 - [MLOps](MLOps.md)
 - [DataOps](DataOps.md)
+
+---
+
+> [? Predictive AI](Predictive%20AI.md) | [? FDE Index](README.md) | [Deep Learning ?](Deep%20Learning.md)

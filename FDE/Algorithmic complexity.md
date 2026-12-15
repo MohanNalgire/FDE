@@ -1,6 +1,6 @@
 # Algorithmic complexity
 
-> Parent: [Foundation & learn languages](Foundation%20%26%20learn%20languages.md) | Index: [FDE Index](README%201.md) | Related: [Data Structure](Data%20Structure.md)
+> [? System architecture](System%20architecture.md) | [? FDE Index](README.md) | [AI ?](AI.md)
 
 Algorithmic complexity describes how an algorithm's resource usage (time or space) grows as the input size grows. It helps compare algorithms, predict performance, and choose the right approach for a problem.
 
@@ -256,3 +256,7 @@ For recurrences of the form $T(n) = aT(n/b) + f(n)$, Master theorem gives asympt
 - [ ] Can compare algorithms using complexity.
 - [ ] Can explain amortized complexity with dynamic arrays.
 - [ ] Can reason about practical trade-offs.
+
+---
+
+> [? System architecture](System%20architecture.md) | [? FDE Index](README.md) | [FDE Index ?](README.md)

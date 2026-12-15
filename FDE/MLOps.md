@@ -1,5 +1,7 @@
 # MLOps
 
+> [? DataOps](DataOps.md) | [? FDE Index](README.md) | [AIOps ?](AIOps.md)
+
 MLOps is the practice of deploying, monitoring, and maintaining machine learning models in production reliably.
 
 ## Lifecycle
@@ -13,3 +15,7 @@ MLOps is the practice of deploying, monitoring, and maintaining machine learning
 - [LLMOps](LLMOps.md)
 - [DevOps](DevOps.md)
 - [Pipeline](Pipeline.md)
+
+---
+
+> [? DataOps](DataOps.md) | [? FDE Index](README.md) | [AIOps ?](AIOps.md)

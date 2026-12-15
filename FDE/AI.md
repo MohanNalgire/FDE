@@ -1,5 +1,7 @@
 # AI
 
+> [? Algorithmic complexity](Algorithmic%20complexity.md) | [? FDE Index](README.md) | [Types of AI ?](Types%20of%20AI.md)
+
 Artificial Intelligence (AI) is the field of building systems that can perform tasks that normally require human intelligence, such as reasoning, learning, perception, and language understanding.
 
 ## Key Ideas
@@ -12,3 +14,7 @@ Artificial Intelligence (AI) is the field of building systems that can perform t
 - Recommendation systems
 - Computer vision and speech recognition
 - Automation and decision support
+
+---
+
+> [? Algorithmic complexity](Algorithmic%20complexity.md) | [? FDE Index](README.md) | [Types of AI ?](Types%20of%20AI.md)
