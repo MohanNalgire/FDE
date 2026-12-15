@@ -13,8 +13,8 @@ The role is often associated with Palantir, where FDEs bridge the gap between pr
 - **Handle end-to-end delivery:** From discovery and data integration to deployment and iteration.
 
 ## Core Skills
-- Software engineering ([Software Engineer](Software%20Engineer.md))
-- Solution design and communication ([Solution Engineer](Solution%20Engineer.md))
+- Software engineering ([Software Engineer](Software%20Engineer.html))
+- Solution design and communication ([Solution Engineer](Solution%20Engineer.html))
 - System and architecture thinking ([Software Architecture](Software%20Architecture.md), [Enterprise Software Architecture](Enterprise%20Software%20Architecture.md))
 - Data and integration work ([API](API.md), [DataOps](DataOps.md))
 - Understanding of AI/platform workflows ([AI](AI.md), [AI Workflow 1](AI%20Workflow%201.md), [AI Agents](AI%20Agents.md))
@@ -89,10 +89,10 @@ FDE roles typically progress from junior/associate levels to leadership roles. T
 | Measure of success | Customer adoption and outcome in the field | Product adoption, usability, and business impact |
 
 ## Related
-- [Software Engineer](Software%20Engineer.md)
-- [Software Product Engineer](Software%20Product%20Engineer.md)
-- [Solution Engineer](Solution%20Engineer.md)
-- [Platform Engineer](Platform%20Engineer.md)
+- [Software Engineer](Software%20Engineer.html)
+- [Software Product Engineer](Software%20Product%20Engineer.html)
+- [Solution Engineer](Solution%20Engineer.html)
+- [Platform Engineer](Platform%20Engineer.html)
 - [SDLC](SDLC.md)
 - [Cloud](Cloud.md)
 

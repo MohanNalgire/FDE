@@ -1,6 +1,6 @@
 # BizOps
 
-> [← NetOps](NetOps.md) | [↑ FDE Index](README.md) | [Software Engineer →](Software%20Engineer.md)
+> [← NetOps](NetOps.md) | [↑ FDE Index](README.md) | [Software Engineer →](Software%20Engineer.html)
 
 BizOps (Business Operations) connects business goals with data, operations, and execution to improve decision-making and outcomes.
 
@@ -16,4 +16,4 @@ BizOps (Business Operations) connects business goals with data, operations, and 
 
 ---
 
-> [← NetOps](NetOps.md) | [↑ FDE Index](README.md) | [Software Engineer →](Software%20Engineer.md)
+> [← NetOps](NetOps.md) | [↑ FDE Index](README.md) | [Software Engineer →](Software%20Engineer.html)
