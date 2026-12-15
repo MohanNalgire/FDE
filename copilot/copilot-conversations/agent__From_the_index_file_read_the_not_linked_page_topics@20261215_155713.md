@@ -7,7 +7,7 @@ model: '{"baseModelId":"opencode/big-pickle","effort":null}'
 tags:
   - copilot-conversation
 topic: "FDE foundation to complexity syllabi"
-usage: '{"usedTokens":90936,"contextWindow":200000,"updatedAt":1797339085693}'
+usage: '{"usedTokens":51871,"contextWindow":200000,"updatedAt":1797339889006}'
 ---
 
 **user**: From the index file read the not linked page topics and create a separate page for each topic and on the page create a detailed syllabus for each topic for the title 
@@ -463,3 +463,91 @@ npx quartz build
 ```
 <!-- copilot-message {"tools":["grep (search): FDE/FDE.md","read (read): FDE/FDE.md","webfetch (fetch)","$lines = Get-Content \"FDE/FDE.md\"; foreach ($n in 27,53,62,71,80) { $l = $lines[$n-1]; $codes = ($l.ToCharArray() | Select-Object -First 12 | ForEach-Object { [int]$_ }) -join ','; \"line $n : $l\"; \" codes: $codes\" } (execute)","@' import os,re root=\"FDE\" issues=[] for fn in sorted(os.listdir(root)): if not fn.endswith('.md'): continue path=os.path.join(root,fn) lines=open(path,encoding='utf-8').read().split('\\n') for i,l in enumerate(lines): if l.startswith('|') and i\u003e0: prev=lines[i-1].strip() if prev!='' and not prev.startswith('|') and l.startswith('| '): # this is a table header directly after non-table text issues.append((fn,i+1,prev)) print(\"COUNT\",len(issues)) for x in issues[:60]: print(x) '@ | python - (execute)","edit (edit): FDE/FDE.md","edit (edit): FDE/Algorithmic complexity.md","edit (edit): FDE/Data Structure.md","edit (edit): FDE/System Design.md","@' import os root=\"FDE\" issues=[] for fn in sorted(os.listdir(root)): if not fn.endswith('.md'): continue lines=open(os.path.join(root,fn),encoding='utf-8').read().split('\\n') for i,l in enumerate(lines): if l.startswith('|') and i\u003e0: prev=lines[i-1].strip() if prev!='' and not prev.startswith('|') and l.startswith('| '): issues.append((fn,i+1,prev)) print(\"REMAINING\",len(issues)) for x in issues: print(x) '@ | python - (execute)","grep (search): FDE","write (edit): fix_nav.py","python fix_nav.py; Remove-Item \"fix_nav.py\" -Force (execute)","fsutil hardlink list \"quartz\\content\\FDE.md\"; \"--- compare ---\"; $a=(Get-FileHash \"FDE/FDE.md\").Hash; $b=(Get-FileHash \"quartz/content/FDE.md\").Hash; \"FDE=$a\"; \"quartz=$b\"; \"MATCH=$($a -eq $b)\" (execute)"]} -->
 [Timestamp: 2026/12/15 18:18:07]
+
+**user**: such links on pages are not working 
+Software Engineer
+Software Product Engineer
+Solution Engineer
+Platform Engineer
+
+when you are fixing them show the chagnes to me also
+[Timestamp: 2026/12/15 18:25:29]
+
+**ai**: I can see the exact problem now. Let me check the raw source and how GitHub Pages (Jekyll) renders the links.The cause is clear now. The published site is actually **GitHub Pages + Jekyll** (not Quartz rendering): Jekyll auto-converts `[text](SomeFile.md)` → `[text](/FDE/FDE/SomeFile.html)` **only when the filename exists literally**. My earlier links used URL-encoded spaces (`Software%20Engineer.md`), so Jekyll couldn't find the file and left the link broken.
+
+Let me check what tooling is available to verify the fix locally before I show you the changes.Let me verify which link formats actually work on the live site before changing files.I found the root cause. Let me verify the correct fix by checking how GitHub Pages handles these links.I need to check a few published targets before applying the fix.I found the root cause. Let me verify the correct link format for GitHub Pages (Jekyll) before editing.I've found the exact cause. Let me check the Jekyll plugin behavior to pick a fix that works on both the site and in Obsidian.I found the exact cause. Let me verify the fix format works on the live site before editing.I'll look at the current source links, then fix them and show you the exact before → after changes.Let me confirm exactly what the live page renders for these links and the index links before editing.I've confirmed the issue: the links render with `%20....md` and never get converted to working Pages URLs, while the four target `.html` pages all exist and return 200. Applying the fix now.All 27 occurrences are fixed. Here's the diff to show you the changes.Fixed. The root cause: GitHub Pages is served by **Jekyll**, and its relative-link converter only rewrites plain `.md` links (e.g. `[API](API.md)` → `/FDE/FDE/API.html`). Links containing `%20` were left untouched, so the browser requested a nonexistent `.md` file. Linking straight to the generated `.html` URL works — I verified all four targets return **200**.
+
+### On the page you linked — `FDE/FDE.md` (before → after)
+
+```diff
+ ## Core Skills
+-- Software engineering ([Software Engineer](Software%20Engineer.md))
++- Software engineering ([Software Engineer](Software%20Engineer.html))
+-- Solution design and communication ([Solution Engineer](Solution%20Engineer.md))
++- Solution design and communication ([Solution Engineer](Solution%20Engineer.html))
+
+ ## Related
+-- [Software Engineer](Software%20Engineer.md)
+-- [Software Product Engineer](Software%20Product%20Engineer.md)
+-- [Solution Engineer](Solution%20Engineer.md)
+-- [Platform Engineer](Platform%20Engineer.md)
++- [Software Engineer](Software%20Engineer.html)
++- [Software Product Engineer](Software%20Product%20Engineer.html)
++- [Solution Engineer](Solution%20Engineer.html)
++- [Platform Engineer](Platform%20Engineer.html)
+```
+
+### Same fix applied across the other pages (27 links total)
+
+| File | Lines changed | What changed |
+|---|---|---|
+| `FDE/FDE.md` | 16, 17, 92–95 | Core Skills + Related links |
+| `FDE/index.md` | 77, 79–81 | Index entries 25, 27, 28, 29 |
+| `FDE/BizOps.md` | 3, 19 | prev/next nav |
+| `FDE/NoOps.md` | 15 | Related link |
+| `FDE/SDLC.md` | 3, 23, 28 | nav + related |
+| `FDE/Software Engineer.md` | 16 | Related link |
+| `FDE/Software Architecture.md` | 3, 21 | nav |
+| `FDE/Software Product Engineer.md` | 3, 14, 19 | nav + related |
+| `FDE/Solution Engineer.md` | 3, 14, 20 | nav + related |
+| `FDE/Platform Engineer.md` | 3, 20 | nav |
+
+Pattern applied everywhere:
+
+```text
+Software%20Engineer.md            → Software%20Engineer.html
+Software%20Product%20Engineer.md  → Software%20Product%20Engineer.html
+Solution%20Engineer.md            → Solution%20Engineer.html
+Platform%20Engineer.md            → Platform%20Engineer.html
+```
+
+**Verified:** 0 remaining `.md` occurrences of those four links, and all four `.html` URLs load successfully.
+
+Two things to note:
+- These changes are **not committed yet** — tell me if you want me to commit and push.
+- The same page still has other `%20`-encoded links with the identical bug (`Software Architecture`, `Enterprise Software Architecture`, `AI Workflow 1`, `AI Agents`, `Foundation & learn languages`). Want me to convert those to `.html` too? Also, `.html` links work on the published site but Obsidian will no longer treat them as note links — I can keep a separate Obsidian-friendly copy if you need both.
+<!-- copilot-message {"tools":["webfetch (fetch)","Get-Command ruby,jekyll,bundle -ErrorAction SilentlyContinue | Select-Object Name, Source; \"---\"; Get-Command python -ErrorAction SilentlyContinue | Select-Object Name, Source (execute)","websearch (other)","read (read): FDE/FDE.md","grep (search): FDE","execute (other)","edit (edit): FDE/FDE.md","edit (edit): FDE/BizOps.md","edit (edit): FDE/index.md","edit (edit): FDE/NoOps.md","edit (edit): FDE/Platform Engineer.md","edit (edit): FDE/SDLC.md","edit (edit): FDE/Software Architecture.md","edit (edit): FDE/Software Product Engineer.md","edit (edit): FDE/Software Engineer.md","edit (edit): FDE/Solution Engineer.md","git diff --stat -- FDE/FDE.md FDE/index.md FDE/BizOps.md FDE/NoOps.md FDE/SDLC.md FDE/Software Engineer.md FDE/Software Architecture.md FDE/Software Product Engineer.md FDE/Solution Engineer.md FDE/Platform Engineer.md; \"`n--- DIFF ---`n\"; git diff -U0 -- FDE/FDE.md FDE/index.md (execute)","git status --short -- FDE; \"`n--- DIFF (all changed FDE md) ---`n\"; git diff -U0 -- 'FDE/*.md' (execute)"]} -->
+[Timestamp: 2026/12/15 18:25:29]
+
+**user**: push to git
+<!-- copilot-message {"notes":["README.md"]} -->
+[Timestamp: 2026/12/15 18:34:12]
+
+**ai**: I'll stage only the FDE link fixes (leaving the Obsidian workspace and conversation files untouched), commit, and push.Committed and pushed successfully:
+
+- **Commit:** `f90775e` — "Fix GitHub Pages links for role pages"
+- **Pushed:** `main` → `origin/main` (`ea7e09d..f90775e`)
+- **Changes:** 10 files, 27 link fixes
+
+The four role links now point to working `.html` URLs. Give GitHub Pages a minute or two to rebuild, then check https://mohannalgire.github.io/FDE/FDE/FDE.html.
+
+Left untouched (not part of this fix): `.obsidian/workspace.json` and the `copilot/copilot-conversations/...` file, both still modified locally.
+<!-- copilot-message {"tools":["git status --short (execute)","git add -- FDE/; git status --short -- FDE/ (execute)","git commit -m \"Fix GitHub Pages links for role pages\"; if ($LASTEXITCODE -eq 0) { git push } (execute)"]} -->
+[Timestamp: 2026/12/15 18:34:12]
+
+**user**: push all the changes
+[Timestamp: 2026/12/15 18:35:27]
+
+**ai**: 
+<!-- copilot-message {"tools":["git status --short (execute)","git add --all; git status --short; git commit -m \"Update Obsidian workspace and conversation history\"; if ($LASTEXITCODE -eq 0) { git push } (execute)"]} -->
+[Timestamp: 2026/12/15 18:35:27]
