@@ -89,6 +89,7 @@ FDE roles typically progress from junior/associate levels to leadership roles. T
 | Measure of success | Customer adoption and outcome in the field | Product adoption, usability, and business impact |
 
 ## Related
+- [FDE Syllabus](FDESyllabusGlance.md)
 - [Software Engineer](Software%20Engineer.html)
 - [Software Product Engineer](Software%20Product%20Engineer.html)
 - [Solution Engineer](Solution%20Engineer.html)

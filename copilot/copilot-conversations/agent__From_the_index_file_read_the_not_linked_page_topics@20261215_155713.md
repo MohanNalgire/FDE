@@ -3,11 +3,11 @@ epoch: 1797330433769
 mode: agent
 backendId: opencode
 sessionId: "ses_d86e3622cffeNrIFjgJR5PLUmn"
-model: '{"baseModelId":"opencode/big-pickle","effort":null}'
+model: '{"baseModelId":"opencode/nemotron-3.5-super-vl-free","effort":"none"}'
 tags:
   - copilot-conversation
 topic: "FDE foundation to complexity syllabi"
-usage: '{"usedTokens":51871,"contextWindow":200000,"updatedAt":1797339889006}'
+usage: '{"usedTokens":111766,"updatedAt":1797351829181}'
 ---
 
 **user**: From the index file read the not linked page topics and create a separate page for each topic and on the page create a detailed syllabus for each topic for the title 
@@ -548,6 +548,990 @@ Left untouched (not part of this fix): `.obsidian/workspace.json` and the `copil
 **user**: push all the changes
 [Timestamp: 2026/12/15 18:35:27]
 
-**ai**: 
+**ai**: All changes pushed.
+
+- **Commit:** `be0b141` — "Update Obsidian workspace and conversation history"
+- **Pushed:** `main` → `origin/main` (`f90775e..be0b141`)
+- **Files:** `.obsidian/workspace.json` and the copilot conversation file
+
+Working tree is now clean — nothing left to push.
 <!-- copilot-message {"tools":["git status --short (execute)","git add --all; git status --short; git commit -m \"Update Obsidian workspace and conversation history\"; if ($LASTEXITCODE -eq 0) { git push } (execute)"]} -->
 [Timestamp: 2026/12/15 18:35:27]
+
+**user**: confirm changes are working or not
+[Timestamp: 2026/12/15 18:35:54]
+
+**ai**: I'll check the live published site to confirm the links now render correctly and resolve.The live page now renders `.html` URLs. Let me verify each target actually loads as a rendered page and spot-check the other changed pages.The four links you reported are confirmed working. The spot-check also surfaced other links with the same bug that I left out of scope earlier — let me verify those before I report.Confirmed — the four links you reported are **working on the live site**:
+
+| Link | Live rendered href | Target status | Page title |
+|---|---|---|---|
+| Software Engineer | `Software%20Engineer.html` | 200 | Software Engineer \| FDE |
+| Software Product Engineer | `Software%20Product%20Engineer.html` | 200 | Software Product Engineer \| FDE |
+| Solution Engineer | `Solution%20Engineer.html` | 200 | Solution Engineer \| FDE |
+| Platform Engineer | `Platform%20Engineer.html` | 200 | Platform Engineer \| FDE |
+
+The published `FDE.html` now contains the corrected `.html` hrefs, and the prev/next navigation on the role pages also resolves correctly.
+
+**However**, the check surfaced other links with the exact same bug that are still broken (they return 200 but serve raw Markdown text instead of a rendered page):
+
+| Current link | Problem | Correct target (verified) |
+|---|---|---|
+| `README.md` ("↑ FDE Index" nav on every page) | Raw markdown; `README.html` is 404 | `index.html` → "FDE Index \| FDE" |
+| `Software%20Architecture.md` | Raw markdown | `Software%20Architecture.html` ✓ |
+| `Enterprise%20Software%20Architecture.md` | Raw markdown | `Enterprise%20Software%20Architecture.html` ✓ |
+| `Foundation%20%26%20learn%20languages.md` | Raw markdown | `Foundation%20%26%20learn%20languages.html` ✓ |
+| `AI%20Agents.md` | Raw markdown | `AI%20Agents.html` ✓ |
+| `AI%20Workflow%201.md` | Raw markdown; duplicate note | `AI%20Workflow.html` ✓ (the real page) |
+
+So your reported fix is good, but navigation across the site is still partially broken. Want me to apply the same `.html` conversion to these remaining links and push it? That would make all internal links work on GitHub Pages. One tradeoff to keep in mind: `.html` links don't resolve as clickable note links inside Obsidian.
+<!-- copilot-message {"tools":["execute (other)"]} -->
+[Timestamp: 2026/12/15 18:35:54]
+
+**user**: what was the fix
+[Timestamp: 2026/12/15 18:37:28]
+
+**ai**: **The fix:** I changed the four broken links from `.md` to `.html` targets.
+
+**Why they were broken:** Your site is published by **GitHub Pages + Jekyll**, not Quartz. Jekyll automatically rewrites plain Markdown links like `[API](API.md)` into working Page URLs (`/FDE/FDE/API.html`). But it **does not** rewrite links whose filename contains URL-encoded spaces (`%20`), so `[Software Engineer](Software%20Engineer.md)` was published verbatim — and browsers requested a `.md` file that isn't served as a page.
+
+**What changed** (27 links across 10 files):
+
+```text
+Software%20Engineer.md            → Software%20Engineer.html
+Software%20Product%20Engineer.md  → Software%20Product%20Engineer.html
+Solution%20Engineer.md            → Solution%20Engineer.html
+Platform%20Engineer.md            → Platform%20Engineer.html
+```
+
+Example from `FDE/FDE.md`:
+
+```diff
+-- Software engineering ([Software Engineer](Software%20Engineer.md))
++- Software engineering ([Software Engineer](Software%20Engineer.html))
+```
+
+I verified each `.html` target exists and loads (HTTP 200, correct page title), then committed (`f90775e`) and pushed it. The live page now renders the corrected `.html` hrefs and all four links work.
+
+Note: this fixes the published site only — Obsidian won't treat `.html` links as clickable note links. The remaining `%20...md` links I flagged earlier still have the same bug and haven't been changed.
+[Timestamp: 2026/12/15 18:37:28]
+
+**user**: from the README.md file which topic are same
+<!-- copilot-message {"notes":["README.md"]} -->
+[Timestamp: 2026/12/15 18:38:59]
+
+**ai**: I'll check for duplicate and overlapping topics in the index, and compare it with the other index files.No exact duplicates: [[README]] has 73 labelled topics, 75 links, with **no repeated topic names and no repeated link targets**. But there are several topics that are effectively "the same" or heavily overlapping:
+
+### Likely duplicates / same topic
+| Entries | Why they overlap |
+|---|---|
+| **5. System architecture**, **14. Design Architecture**, **26. Software Architecture**, **31. Enterprise Software Architecture** | Four separate architecture pages covering the same subject at different scopes |
+| **9. AI Agents**, **10. Agentic AI** | Nearly the same concept; also **33. Ways to Interact with AI → Agency** |
+| **16. Microservices**, **17. Microservices Patterns**, **18. Microservice Architectures** | Three pages that largely cover the same ground |
+| **11. Language Model → LLM**, **24 → LLMOps**, **32. AI Workflow** | All describe the LLM lifecycle/workflow from different angles |
+| **8 → Machine Learning / Deep Learning**, **24 → MLOps / AIOps / GenAIOps** | ML concepts split across two parent topics |
+
+### Related but distinct (probably keep separate)
+- **19. API**, **20. API Architectures**, **21. API Types** → REST, GraphQL, gRPC
+- **22. Cloud** → Multi-Cloud, Cloud Providers → AWS, Azure, GCP
+- **23. DevOps** → DevSecOps, GitOps, SysOps, NoOps, CloudOps, FinOps
+
+### Index housekeeping
+- Two empty placeholder entries: **7.** and **1.** under **4. System Design**.
+- There's also a duplicate *file* not listed in the index: `AI Workflow 1.md` alongside `AI Workflow.md` (entry 32 links to the correct one).
+
+### Compared with the other indexes
+- [[FDE/index]] has the **same 71 topic targets** as [[README]] — they're the same list; the only differences are the four role links (root has `.md`, the FDE copy has the fixed `.html`) plus nav links.
+- [[FDE/README]] has the **same topic list too**, but written with Obsidian `[[wikilinks]]` instead of Markdown links.
+
+Do you want me to merge/remove the overlapping topics, or keep them as-is?
+<!-- copilot-message {"tools":["read (read): README.md","execute (other)","@' import re, urllib.parse text=open(\"README.md\",encoding=\"utf-8\").read() items=[(m.group(1), m.group(2).strip()) for m in re.finditer(r'^\\s*(\\d+)\\.\\s*(.*)$', text, re.M)] parsed=[] for n,raw in items: m=re.match(r'^\\[([^\\]]+)\\]\\(([^)]+)\\)', raw) parsed.append((n, m.group(1) if m else None, urllib.parse.unquote(m.group(2)) if m else None, raw==\"\")) print(\"numbered lines:\",len(parsed),\"| labelled:\",sum(1 for p in parsed if p[1]),\"| empty:\",sum(1 for p in parsed if p[3])) seen={}; dups=[] for n,label,url,_ in parsed: if label: k=label.lower() if k in seen: dups.append((seen[k],n,label)) else: seen[k]=n print(\"EXACT DUPLICATE LABELS:\",dups) urls={}; dupurls=[] for n,label,url,_ in parsed: if url: if url in urls: dupurls.append((urls[url],n,url)) else: urls[url]=n print(\"DUPLICATE URLS:\",dupurls) print(\"EMPTY:\",[n for n,_,_,e in parsed if e]) '@ | python - (execute)","@' import re, urllib.parse def parse(path): text=open(path,encoding=\"utf-8\").read() out={} for m in re.finditer(r'^\\s*[-*]?\\s*\\d*\\.*\\s*\\[([^\\]]+)\\]\\(([^)]+)\\)', text, re.M): out[urllib.parse.unquote(m.group(2)).lower()]=m.group(1) return out root=parse(\"README.md\") for p in [\"FDE/README.md\",\"FDE/index.md\"]: other=parse(p) common=set(root)&set(other) print(f\"\\n{p}: {len(other)} links, common with README.md = {len(common)}\") for k in sorted(common): print(\" \",root[k],\"-\u003e\",k) '@ | python - (execute)","@' import re, urllib.parse, os def links(path): text=open(path,encoding=\"utf-8\").read() return [(m.group(1), os.path.basename(urllib.parse.unquote(m.group(2))).lower()) for m in re.finditer(r'\\[([^\\]]+)\\]\\(([^)]+)\\)', text)] root=links(\"README.md\") for p in [\"FDE/index.md\",\"FDE/README.md\"]: other=links(p) rn={u for _,u in root}; on={u for _,u in other} print(f\"{p}: {len(other)} links; shared targets={len(rn&on)}\") print(\" only in root:\",sorted(rn-on)[:8]) print(\" only in other:\",sorted(on-rn)[:8]) '@ | python - (execute)","read (read): FDE/README.md"]} -->
+[Timestamp: 2026/12/15 18:38:59]
+
+**user**: delete the FDE index file
+<!-- copilot-message {"notes":["README.md"]} -->
+[Timestamp: 2026/12/15 18:40:18]
+
+**ai**: I'll check what points to the index file before deleting it, so I can flag any impact.All note nav links point to `README.md`, not `index.md`, so deleting the literal index file won't break those. Deleting `FDE/index.md` now.Deleted `FDE/index.md`. Git now shows `D FDE/index.md` (not committed yet).
+
+Two things to flag before you push:
+
+1. **All note navigation is unaffected** — every `↑ FDE Index` link points to `README.md`, which is still in place, so those links stay intact.
+2. **The published landing page will break.** `/FDE/FDE/` (and `index.html`) was generated from this file. After pushing, that URL will likely 404 unless GitHub Pages falls back to `README.md`. [[README]] at the repo root remains the main index, but it lives one level up.
+
+Also, in my previous answer I listed two "index" files — [[FDE/index]] and [[FDE/README]]. I deleted the one literally named `index.md`. If you actually meant `FDE/README.md`, tell me and I'll restore this one and delete that instead.
+
+Want me to commit and push the deletion?
+<!-- copilot-message {"tools":["grep (search): FDE","Remove-Item -LiteralPath \"FDE/index.md\" -Force; if (Test-Path \"FDE/index.md\") { \"STILL EXISTS\" } else { \"DELETED\" }; git status --short -- FDE/ (execute)"]} -->
+[Timestamp: 2026/12/15 18:40:18]
+
+**user**: 
+
+# FDE Index
+
+This folder is the knowledge base for the **Forward Deployed Engineer (FDE)** learning path. Use this README as the main index for all topics.
+
+## Topics
+
+1. [Forward Deployed Engineer (FDE)](FDE/FDE.md)
+2. [Foundation & learn languages](FDE/Foundation%20&%20learn%20languages.md)
+	1. [Python](FDE/Python.md) - Must
+	2. [JavaScript](FDE/JavaScript.md) - Must
+	3. [TypeScript](FDE/TypeScript.md) - Must
+3. [Data Structure](FDE/Data%20Structure.md)
+4. [System Design](FDE/System%20Design.md)
+	1. 
+5. [System architecture](FDE/System%20architecture.md)
+6. [Algorithmic complexity](FDE/Algorithmic%20complexity.md)
+7. 
+8. [Artificial Intelligence (AI)](FDE/AI.md)
+	1. [Types of AI](FDE/Types%20of%20AI.md)
+		1. [Narrow AI](FDE/Narrow%20AI.md)
+		2. [Artificial General Intelligence (AGI)](FDE/AGI.md)
+		3. [Artificial Superintelligence (ASI)](FDE/ASI.md)
+		4. [Reactive Machines](FDE/Reactive%20Machines.md)
+		5. [Limited Memory AI](FDE/Limited%20Memory%20AI.md)
+		6. [Theory of Mind AI](FDE/Theory%20of%20Mind%20AI.md)
+		7. [Self-Aware AI](FDE/Self-Aware%20AI.md)
+		8. [Generative AI](FDE/Generative%20AI.md)
+		9. [Predictive AI](FDE/Predictive%20AI.md)
+		10. [Machine Learning (ML)](FDE/Machine%20Learning.md)
+		11. [Deep Learning (DL)](FDE/Deep%20Learning.md)
+		12. [Natural Language Processing (NLP)](FDE/NLP.md)
+		13. [Computer Vision (CV)](FDE/Computer%20Vision.md)
+9. [Artificial Intelligence Agents (AI Agents)](FDE/AI%20Agents.md)
+10. [Agentic AI](FDE/Agentic%20AI.md)
+11. [Language Model (LM)](FDE/Language%20Model.md)
+	1. [Large Language Model (LLM)](FDE/LLM.md)
+12. [Retrieval-Augmented Generation (RAG)](FDE/RAG.md)
+13. [Artificial Intelligence Chatbots (AI Chatbots)](FDE/AI%20Chatbots.md)
+14. [Design Architecture](FDE/Design%20Architecture.md)
+15. [Design Patterns](FDE/Design%20Patterns.md)
+16. [Microservices](FDE/Microservices.md)
+17. [Microservices Patterns](FDE/Microservices%20Patterns.md)
+18. [Microservice Architectures](FDE/Microservice%20Architectures.md)
+19. [Application Programming Interface (API)](FDE/API.md)
+20. [Application Programming Interface Architectures (API Architectures)](FDE/API%20Architectures.md)
+21. [Application Programming Interface Types (API Types)](FDE/API%20Types.md)
+	1. [Representational State Transfer (REST)](FDE/REST.md)
+	2. [Graph Query Language (GraphQL)](FDE/GraphQL.md)
+	3. [Google Remote Procedure Call (gRPC)](FDE/gRPC.md)
+22. [Cloud](FDE/Cloud.md)
+	1. [Multi-Cloud](FDE/Multi-Cloud.md)
+	2. [Cloud Providers](FDE/Cloud%20Providers.md)
+		1. [Amazon Web Services (AWS)](FDE/AWS.md)
+		2. [Microsoft Azure (Azure)](FDE/Azure.md)
+		3. [Google Cloud Platform (GCP)](FDE/GCP.md)
+23. [Development and Operations (DevOps)](FDE/DevOps.md)
+	1. [Development, Security, and Operations (DevSecOps)](FDE/DevSecOps.md)
+	2. [Git-based Operations (GitOps)](FDE/GitOps.md)
+	3. [Systems Operations (SysOps)](FDE/SysOps.md)
+	4. [No Operations (NoOps)](FDE/NoOps.md)
+	5. [Cloud Operations (CloudOps)](FDE/CloudOps.md)
+	6. [Financial Operations (FinOps)](FDE/FinOps.md)
+		1. [Pipeline](FDE/Pipeline.md)
+24. [Data, Artificial Intelligence, and Specialized Domain Operations (Data, AI and Specialized Domain Ops)](FDE/Data,%20AI%20and%20Specialized%20Domain%20Ops.md)
+	1. [Data Operations (DataOps)](FDE/DataOps.md)
+	2. [Machine Learning Operations (MLOps)](FDE/MLOps.md)
+	3. [Artificial Intelligence for IT Operations (AIOps)](FDE/AIOps.md)
+	4. [Generative Artificial Intelligence Operations (GenAIOps)](FDE/GenAIOps.md)
+	5. [Large Language Model Operations (LLMOps)](FDE/LLMOps.md)
+	6. [Network Operations (NetOps)](FDE/NetOps.md)
+	7. [Business Operations (BizOps)](FDE/BizOps.md)
+25. [Software Engineer](FDE/Software%20Engineer.md)
+26. [Software Architecture](FDE/Software%20Architecture.md)
+27. [Software Product Engineer](FDE/Software%20Product%20Engineer.md)
+28. [Platform Engineer](FDE/Platform%20Engineer.md)
+29. [Solution Engineer](FDE/Solution%20Engineer.md)
+30. [Software Development Life Cycle (SDLC)](FDE/SDLC.md)
+31. [Enterprise Software Architecture](FDE/Enterprise%20Software%20Architecture.md)
+32. [Artificial Intelligence Workflow (AI Workflow)](FDE/AI%20Workflow.md)
+33. [Ways to Interact with Artificial Intelligence (AI)](FDE/Ways%20to%20interact%20with%20AI.md)
+	1. [Automation](FDE/Automation.md)
+	2. [Augmentation](FDE/Augmentation.md)
+	3. [Agency](FDE/Agency.md)
+
+
+check these points and update me which are same in table
+<!-- copilot-message {"notes":["README.md"]} -->
+[Timestamp: 2026/12/15 18:41:38]
+
+**ai**: I checked every numbered entry in [[README]]. There are **no exact duplicates** — all 73 labelled topics have unique names and unique link targets. But these groups are effectively "the same" topic split across entries:
+
+### Same / overlapping — candidates to merge
+
+| Group | README entries | Why they're the same | Suggested action |
+|---|---|---|---|
+| 1 | **5.** System architecture · **26.** Software Architecture | Same subject, different wording | Merge into one page |
+| 2 | **14.** Design Architecture · **31.** Enterprise Software Architecture · **5/26** above | All describe architecture at different scopes (design → system → enterprise) | Keep one parent, make the others subtopics |
+| 3 | **9.** AI Agents · **10.** Agentic AI · **33.3** Agency | Same concept (autonomous AI agents) | Merge 9 + 10; keep Agency under 33 |
+| 4 | **16.** Microservices · **17.** Microservices Patterns · **18.** Microservice Architectures | All cover microservices design/patterns/architecture | Merge 17 + 18 into 16 |
+| 5 | **8.10** Machine Learning · **8.11** Deep Learning · **24.2** MLOps · **24.3** AIOps · **24.4** GenAIOps · **24.5** LLMOps | Same ML/AI lifecycle, split between topic 8 and topic 24 | Move the Ops topics under one AI/ML parent |
+| 6 | **11.1** LLM · **24.5** LLMOps · **32.** AI Workflow · **12.** RAG · **13.** AI Chatbots | All describe the LLM lifecycle/workflow | Keep LLM as parent; nest LLMOps + AI Workflow |
+| 7 | **19.** API · **20.** API Architectures · **21.** API Types → REST, GraphQL, gRPC | Overlapping API hierarchy | Merge 20 + 21 under 19 |
+| 8 | **8.** AI (13 subtopics) vs top-level **9, 10, 11, 12, 13, 24, 32, 33** | AI topics repeated as separate top-level entries | Move all AI entries under topic 8 |
+
+### Related but distinct — keep separate
+
+| Entries | Reason |
+|---|---|
+| **25–29** Software Engineer / Software Product Engineer / Platform Engineer / Solution Engineer | Different job roles (these were the links we fixed) |
+| **14.** Design Architecture vs **15.** Design Patterns | Architecture vs reusable design solutions |
+| **22.** Cloud → AWS / Azure / GCP | Provider-specific, not duplicates |
+| **23.** DevOps → DevSecOps / GitOps / SysOps / NoOps / CloudOps / FinOps | Distinct operational practices |
+
+### Index cleanup
+- Empty placeholders: **7.** (top level) and **1.** under **4.** System Design.
+- Duplicate note file outside the index: `AI Workflow 1.md` alongside `AI Workflow.md` (entry 32 correctly links to `AI Workflow.md`).
+
+Want me to apply any of these merges — e.g. combine 5 + 26, or 9 + 10 — and update the index plus navigation links?
+[Timestamp: 2026/12/15 18:41:38]
+
+**user**: first show the relevant topics as siblinks to each other and keep the sub topics as same
+<!-- copilot-message {"notes":["README.md"]} -->
+[Timestamp: 2026/12/15 18:44:13]
+
+**ai**: I'll verify the exact note filenames, then show you the sibling-link map before changing anything.Here's the sibling-link map. **No merging and no changes to subtopics or the numbered hierarchy** — I would only add cross-links between existing sibling pages.
+
+| Group | Sibling pages (each one links to all the others in its row) |
+|---|---|
+| Architecture | [[System architecture]] · [[Software Architecture]] · [[Design Architecture]] · [[Enterprise Software Architecture]] |
+| AI agents | [[AI Agents]] · [[Agentic AI]] · [[Agency]] |
+| Microservices | [[Microservices]] · [[Microservices Patterns]] · [[Microservice Architectures]] |
+| ML / AI Ops | [[Machine Learning]] · [[Deep Learning]] · [[MLOps]] · [[AIOps]] · [[GenAIOps]] · [[LLMOps]] |
+| LLM lifecycle | [[LLM]] · [[LLMOps]] · [[AI Workflow]] · [[RAG]] · [[AI Chatbots]] |
+| API | [[API]] · [[API Architectures]] · [[API Types]] |
+| AI parent | [[AI]] · [[Types of AI]] — its 13 children stay exactly as they are |
+| Design | [[Design Architecture]] · [[Design Patterns]] |
+
+Example of what would be added to `FDE/Software Architecture.md`:
+
+```md
+## Sibling topics
+- Software architecture
+- Design architecture
+- Enterprise software architecture
+```
+
+Placement: pages that already have `## Related` (e.g. `Design Architecture.md`, `API.md`, `LLM.md`) get the sibling links added there; pages without one (`System architecture.md`, `AI.md`) get a new `## Sibling topics` section just above the final navigation line.
+
+One decision before I apply it: **which link format?** The rest of the vault now uses Markdown `.html` links so GitHub Pages works, but those aren't clickable note links in Obsidian. Wikilinks (`[[...]]`) work in Obsidian but render as plain text on the published site. I recommend Markdown links to stay consistent with the links we just fixed — confirm and I'll apply all 8 groups.
+<!-- copilot-message {"tools":["glob (search)","grep (search): FDE","read (read): FDE/System architecture.md","read (read): FDE/Design Architecture.md","read (read): FDE/AI.md"]} -->
+[Timestamp: 2026/12/15 18:44:13]
+
+**user**: follow the following data and add notes to microservices section 
+If you're looking for the top books on microservices, start with Building Microservices, 2nd Edition by Sam Newman for big-picture architecture and Microservices Patterns by Chris Richardson for hands-on design patterns. On Reddit's r/microservices, multiple users recommend Sam Newman's Building Microservices as a strong starting point for learning microservices.
+<!-- copilot-message {"notes":["README.md"]} -->
+[Timestamp: 2026/12/15 18:55:34]
+
+**ai**: I'll add a book-recommendations section to the Microservices note.Added a **Recommended Books** section to `FDE/Microservices.md`, between Trade-offs and Related:
+
+```diff
++## Recommended Books
++Start with **Building Microservices** for the big-picture architecture, then use **Microservices Patterns** for hands-on design patterns.
++
++- **Building Microservices, 2nd Edition — Sam Newman:** Covers the big-picture architecture of microservices. Multiple users on Reddit's r/microservices recommend it as a strong starting point for learning microservices.
++- **Microservices Patterns — Chris Richardson:** Focuses on hands-on design patterns for building microservices.
+```
+
+The existing content, subtopics, and navigation links were left unchanged. This edit is **not committed yet** — tell me if you want it pushed, or if you also want the same book note added to [[FDE/Microservices Patterns]] or [[FDE/Microservice Architectures]].
+<!-- copilot-message {"tools":["read (read): FDE/Microservices.md","edit (edit): FDE/Microservices.md","git diff -- FDE/Microservices.md (execute)"]} -->
+[Timestamp: 2026/12/15 18:55:34]
+
+**user**: refer the fllowing book and create a index table at start on microservices page  and create notes also for relevant topic from this book https://book.northwind.ir/bookfiles/building-microservices/Building.Microservices.pdf consider the topics which are required for FDE preparation
+<!-- copilot-message {"notes":["README.md"]} -->
+[Timestamp: 2026/12/15 19:01:14]
+
+**ai**: I'll read the book's table of contents from that PDF, then build an FDE-focused index table and topic notes.I extracted the book's table of contents. Note: the PDF you linked is the **1st edition (2015)**, not the 2nd edition — I'll record that in the source line and keep the 2nd-edition recommendation. Now creating the FDE-focused index table and nine topic notes.Done. I read the PDF's table of contents and built an FDE-focused study index from it.
+
+**Note on the source:** the PDF at your link is *Building Microservices*, **1st edition (2015)** — not the 2nd edition mentioned in the books section. I recorded that accurately in the source line and kept the 2nd-edition recommendation.
+
+### Added to `FDE/Microservices.md` (at the top, before Characteristics)
+
+A 12-row index table mapping each book chapter to a vault note and an FDE priority:
+
+| Book ch. | Note | FDE priority |
+|---|---|---|
+| 1 | Microservices (this page) | Must |
+| 2, 10, 12 | [Microservices Principles](FDE/MicroservicesPrinciples.md) | Useful / Must |
+| 3 | [Microservices Service Modeling](FDE/MicroservicesServiceModeling.md) | Must |
+| 4 | [Microservices Integration](FDE/MicroservicesIntegration.md) | Must |
+| 5 | [Microservices Decomposition](FDE/MicroservicesDecomposition.md) | High |
+| 6 | [Microservices Deployment](FDE/MicroservicesDeployment.md) | High |
+| 7 | [Microservices Testing](FDE/MicroservicesTesting.md) | High |
+| 8 | [Microservices Monitoring](FDE/MicroservicesMonitoring.md) | Must |
+| 9 | [Microservices Security](FDE/MicroservicesSecurity.md) | High |
+| 11 | [Microservices Resilience & Scaling](FDE/MicroservicesResilience.md) | Must |
+
+### Created 9 notes
+Each has a chapter reference, key concepts from that chapter, an **FDE Application** section, checklists where useful, Related links, and prev/next navigation forming a chain back to the Microservices page.
+
+Examples of the FDE angle:
+- **Integration:** API contracts, versioning, BFF, Strangler — because most FDE work is customer integration.
+- **Decomposition:** database seams and transactional boundaries before splitting a customer monolith.
+- **Monitoring:** correlation IDs and semantic monitoring for customer production support.
+- **Principles:** when *not* to use microservices, based on customer team maturity.
+
+I used **space-free filenames** for the new notes deliberately: those links work both in Obsidian (Markdown `.md` links) and on GitHub Pages (Jekyll converts them to `.html`, unlike `%20` links). Validation found **0 broken links** across the 12 affected files.
+
+Nothing is committed or pushed yet — including the earlier `FDE/index.md` deletion. Tell me if you want both pushed together, or if you want these new notes added as subtopics under item 16 in [[README]].
+<!-- copilot-message {"tools":["webfetch (fetch)","$url=\"https://book.northwind.ir/bookfiles/building-microservices/Building.Microservices.pdf\"; $out=Join-Path $env:TEMP \"Building.Microservices.pdf\"; try { Invoke-WebRequest -Uri $url -OutFile $out -TimeoutSec 120; $f=Get-Item $out; \"DOWNLOADED $($f.Length) bytes -\u003e $out\" } catch { \"ERROR: $($_.Exception.Message)\" } (execute)","read (read)","@' mods=[\"pypdf\",\"PyPDF2\",\"fitz\",\"pdfminer\"] for m in mods: try: __import__(m); print(m,\"OK\") except Exception as e: print(m,\"NO\") '@ | python - (execute)","python -m pip install --quiet pypdf 2\u003e&1 | Select-Object -Last 5; \"---\"; python -c \"import pypdf; print('pypdf', pypdf.__version__)\" (execute)","@' from pypdf import PdfReader import os p=os.path.join(os.environ[\"TEMP\"],\"Building.Microservices.pdf\") r=PdfReader(p) print(\"PAGES\",len(r.pages)) for i in range(min(14,len(r.pages))): t=r.pages[i].extract_text() or \"\" print(\"=\"*20,\"PAGE\",i+1,\"=\"*20) print(t[:2500]) '@ | python - (execute)","@' import logging,os logging.getLogger(\"pypdf\").setLevel(logging.ERROR) from pypdf import PdfReader p=os.path.join(os.environ[\"TEMP\"],\"Building.Microservices.pdf\") r=PdfReader(p) with open(os.path.join(os.environ[\"TEMP\"],\"bm_toc.txt\"),\"w\",encoding=\"utf-8\") as f: for i in range(4,13): f.write(\"\\n===== PDF PAGE %d =====\\n\"%(i+1)) f.write(r.pages[i].extract_text() or \"\") print(\"written\") '@ | python -; Get-Content (Join-Path $env:TEMP \"bm_toc.txt\") -TotalCount 260 (execute)","write (edit): FDE/MicroservicesPrinciples.md","write (edit): FDE/MicroservicesServiceModeling.md","write (edit): FDE/MicroservicesIntegration.md","write (edit): FDE/MicroservicesDecomposition.md","write (edit): FDE/MicroservicesDeployment.md","write (edit): FDE/MicroservicesTesting.md","write (edit): FDE/MicroservicesMonitoring.md","write (edit): FDE/MicroservicesSecurity.md","write (edit): FDE/MicroservicesResilience.md","edit (edit): FDE/Microservices.md","@' import os,re,urllib.parse files=[\"FDE/Microservices.md\"]+[os.path.join(\"FDE\",f) for f in os.listdir(\"FDE\") if f.startswith(\"Microservices\") and f.endswith(\".md\")] bad=[] for path in files: text=open(path,encoding=\"utf-8\").read() for m in re.finditer(r'\\[([^\\]]+)\\]\\(([^)]+)\\)', text): url=urllib.parse.unquote(m.group(2)) if url.startswith((\"http\",\"#\")) or url==\"\": continue target=os.path.normpath(os.path.join(os.path.dirname(path),url)) if not os.path.exists(target): bad.append((path,m.group(1),url)) print(\"checked\",len(files),\"files; broken links:\",len(bad)) for b in bad: print(\" \",b) '@ | python - (execute)","read (read): FDE/Microservices.md"]} -->
+[Timestamp: 2026/12/15 19:01:14]
+
+**user**: use the following for notes on API architectures
+<!-- copilot-message {"notes":["README.md"]} -->
+[Timestamp: 2026/12/15 19:13:53]
+
+**ai**: I don't see any content after "use the following" — no text, URL, or file came through with your message (the only attached vault item was [[README]]).
+
+Please send the source you want me to use — paste the text, drop a file in the vault, or give me a URL — and I'll update `FDE/API Architectures.md` the same way I did for Microservices (index table + FDE-focused subnotes).
+
+For reference, the current note is short: it lists REST / GraphQL / gRPC / SOAP / event-driven styles and basic design considerations. If you just want me to expand it without a source, tell me which angles to cover (e.g. request–response vs event-driven, API gateways, versioning, auth patterns, contract testing) and I'll do that.
+<!-- copilot-message {"tools":["read (read): FDE/API Architectures.md","glob (search)"]} -->
+[Timestamp: 2026/12/15 19:13:53]
+
+**user**: The six primary API architectural styles are REST, GraphQL, gRPC, WebSocket, Webhook, and SOAP, each optimized for different communication patterns, payload constraints, and latency requirements. [1] (https://blog.postman.com/different-types-of-apis/), [2] (https://dev.to/kanani_nirav/top-6-most-popular-api-architecture-styles-you-need-to-know-with-pros-cons-and-use-cases-564j)
+
+Core API Architectural Styles
+
+
+Architecture [1] (https://blog.postman.com/different-types-of-apis/), [2] (https://dev.to/kanani_nirav/top-6-most-popular-api-architecture-styles-you-need-to-know-with-pros-cons-and-use-cases-564j), [3] (https://www.youtube.com/watch?v=4vLxWqE94l4), [4] (https://www.youtube.com/watch?v=5Gaz2Q-CKqE&t=102), [5] (https://boomi.com/blog/types-of-apis/), [6] (https://blog.axway.com/learning-center/apis/basics/different-types-apis), [7] (https://www.youtube.com/watch?v=7iHl71nt49o)	Communication Model	Data Format	Transport	Primary Use Case
+REST
+	Synchronous request-response	JSON, XML	HTTP/1.1, HTTP/2	Public web APIs and standard CRUD services
+GraphQL
+	Client-driven query & subscription	JSON	HTTP, WebSocket	Mobile apps and complex, nested UI data
+gRPC
+	Synchronous RPC & streaming	Protocol Buffers (binary)	HTTP/2	Low-latency internal microservices
+WebSocket
+	Persistent bidirectional full-duplex	JSON, binary	TCP (ws/wss)	Live chat, gaming, and collaborative apps
+Webhook
+	Asynchronous event-driven callback	JSON, XML	HTTP POST	Third-party event notifications and CI/CD triggers
+SOAP
+	Synchronous or asynchronous messaging	XML (strict WSDL)	HTTP, SMTP, TCP	Legacy enterprise, banking, and regulated systems
+
+
+Architectural Mechanics and Trade-offs
+
+• REST (Representational State Transfer)
+	• Mechanics: Exposes data as stateless resources identified by URIs and manipulated via standard HTTP verbs (GET, POST, PUT, PATCH, DELETE).
+	• Trade-offs: Offers native HTTP caching and broad ecosystem compatibility, but suffers from over-fetching or under-fetching across deeply relational data. [1] (https://blog.postman.com/different-types-of-apis/), [2] (https://www.logicmonitor.com/deep-dive/api-monitoring-tools/api-architecture), [3] (https://www.youtube.com/watch?v=4vLxWqE94l4)
+• GraphQL
+	• Mechanics: Uses a strongly typed schema over a single endpoint where clients specify exact fields via query, mutation, and subscription operations.
+	• Trade-offs: Eliminates multiple round trips for complex UIs, but complicates server-side rate limiting, query depth protection, and standard HTTP caching. [1] (https://dev.to/kanani_nirav/top-6-most-popular-api-architecture-styles-you-need-to-know-with-pros-cons-and-use-cases-564j), [2] (https://www.logicmonitor.com/deep-dive/api-monitoring-tools/api-architecture), [3] (https://www.youtube.com/watch?v=4vLxWqE94l4), [4] (https://www.youtube.com/watch?v=7iHl71nt49o)
+• gRPC (Google Remote Procedure Call)
+	• Mechanics: Defines service contracts in .proto files and serializes payloads into compact binary messages over multiplexed HTTP/2 streams.
+	• Trade-offs: Delivers high throughput and native bidirectional streaming for polyglot microservices, though browsers require a proxy like gRPC-Web. [1] (https://dev.to/kanani_nirav/top-6-most-popular-api-architecture-styles-you-need-to-know-with-pros-cons-and-use-cases-564j), [2] (https://www.youtube.com/watch?v=4vLxWqE94l4), [3] (https://www.geeksforgeeks.org/software-testing/what-is-an-api/), [4] (https://blog.axway.com/learning-center/apis/basics/different-types-apis), [5] (https://www.youtube.com/watch?v=7iHl71nt49o)
+• WebSocket
+	• Mechanics: Upgrades an initial HTTP handshake into a long-lived, stateful TCP connection allowing both client and server to push frames independently.
+	• Trade-offs: Provides sub-millisecond bidirectional messaging, but requires stateful connection routing and sticky sessions when scaling horizontally. [1] (https://dev.to/kanani_nirav/top-6-most-popular-api-architecture-styles-you-need-to-know-with-pros-cons-and-use-cases-564j), [2] (https://www.youtube.com/watch?v=4vLxWqE94l4)
+• Webhook
+	• Mechanics: Acts as a reverse API where the provider sends an asynchronous HTTP POST payload to a consumer-registered callback URL upon an event.
+	• Trade-offs: Removes wasteful client polling, but requires consumers to implement signature verification, idempotency keys, and retry queues. [1] (https://dev.to/kanani_nirav/top-6-most-popular-api-architecture-styles-you-need-to-know-with-pros-cons-and-use-cases-564j), [2] (https://blog.algomaster.io/p/top-6-api-architecture-styles)
+• SOAP (Simple Object Access Protocol)
+	• Mechanics: Enforces rigid XML envelopes, WSDL contracts, and built-in WS-Security and ACID transaction standards.
+	• Trade-offs: Provides strict compliance and enterprise-grade reliability at the cost of heavy XML parsing overhead and high verbosity. [1] (https://dev.to/kanani_nirav/top-6-most-popular-api-architecture-styles-you-need-to-know-with-pros-cons-and-use-cases-564j), [2] (https://www.youtube.com/watch?v=4vLxWqE94l4), [3] (https://www.geeksforgeeks.org/software-testing/what-is-an-api/), [4] (https://boomi.com/blog/types-of-apis/)
+• Server-Sent Events (SSE)
+	• Mechanics: Streams continuous, unidirectional text events from server to client over a standard long-lived HTTP connection.
+	• Trade-offs: Simplifies live feeds and LLM token streaming with automatic browser reconnection, though it only supports server-to-client traffic.
+
+Scope and Composition Patterns
+
+• Public (Open) APIs: Exposed to external developers with strict versioning, rate limiting, and OAuth/API key governance.
+• Partner APIs: Shared selectively with authorized B2B integrators under tighter SLA and security boundaries.
+• Internal (Private) APIs: Restricted to internal service-to-service communication within a private network or service mesh.
+• Composite and BFF APIs: Aggregate multiple downstream microservice calls into a single tailored payload (such as a Backend-for-Frontend) to reduce client chattiness. [1] (https://blog.postman.com/different-types-of-apis/), [2] (https://www.geeksforgeeks.org/software-testing/what-is-an-api/), [3] (https://boomi.com/blog/types-of-apis/), [4] (https://www.lobstersoftware.com/en/blog/api-architecture-explained-for-non-developers/)
+If you'd like to dive deeper, let me know:
+• Your target use case (public gateway, internal microservices, real-time streaming, or mobile BFF)
+• Your preferred tech stack or language
+I can recommend the best architectural combination and share implementation patterns.
+<!-- copilot-message {"notes":["README.md"]} -->
+[Timestamp: 2026/12/15 19:14:09]
+
+**ai**: I'll rewrite `FDE/API Architectures.md` with your source material, keeping the existing navigation and adding FDE-focused guidance.Updated `FDE/API Architectures.md` with your source material (87 insertions). Validation: **0 broken internal links**, **0 tables missing a blank line** (so they'll render on GitHub Pages).
+
+What's in the note now:
+
+| Section | Content |
+|---|---|
+| **Core API Architectural Styles** | Table comparing REST, GraphQL, gRPC, WebSocket, Webhook, SOAP by communication model, data format, transport, and use case (+ SSE as a related style) |
+| **Architectural Mechanics and Trade-offs** | A subsection per style with its mechanics and trade-offs, drawn from your text |
+| **Scope and Composition Patterns** | Public, Partner, Internal, and Composite/BFF APIs |
+| **Design Considerations** | Kept from the original note (versioning, security, performance, DX) |
+| **Choosing a Style — FDE Decision Guide** | New table mapping FDE situations to the right style |
+| **FDE Application** | Mixed-style customer systems, webhook consumer obligations, BFF usage, governance checks |
+| **Sources** | All 11 URLs you supplied, as a numbered link list |
+
+The original navigation line and Related links were preserved, with links added to the new Microservices notes.
+
+Two things to note:
+- I did **not** create separate notes for WebSocket, Webhook, SOAP, or SSE. REST, GraphQL, and gRPC already have their own notes; say the word if you want four new subnotes for the others, with prev/next navigation.
+- Nothing is committed or pushed yet (this plus the earlier Microservices notes and the `FDE/index.md` deletion are all still pending). Want me to commit and push everything together?
+<!-- copilot-message {"tools":["skill (other)","write (edit): FDE/API Architectures.md","@' import os,re,urllib.parse p=\"FDE/API Architectures.md\" text=open(p,encoding=\"utf-8\").read() bad=[] for m in re.finditer(r'\\[([^\\]]+)\\]\\(([^)]+)\\)', text): u=urllib.parse.unquote(m.group(2)) if u.startswith((\"http\",\"#\")) or not u: continue t=os.path.normpath(os.path.join(os.path.dirname(p),u)) if not os.path.exists(t): bad.append((m.group(1),u)) print(\"broken internal links:\",len(bad),bad) lines=text.split(\"\\n\") issues=[] for i,l in enumerate(lines): if l.startswith(\"|\") and i\u003e0 and lines[i-1].strip()!=\"\" and not lines[i-1].startswith(\"|\"): issues.append((i+1,lines[i-1][:60])) print(\"tables without preceding blank line:\",len(issues),issues) '@ | python -; git diff --stat -- \"FDE/API Architectures.md\" (execute)"]} -->
+[Timestamp: 2026/12/15 19:14:09]
+
+**user**: also complete the all points notes with create pages for them
+<!-- copilot-message {"notes":["README.md"]} -->
+[Timestamp: 2026/12/15 19:15:49]
+
+**ai**: I'll check the existing style notes first, then create pages for every point in the API architectures note.The three existing style notes are only skeletons. I'll complete them, create pages for the four missing styles plus the four scope/composition patterns, and wire them into navigation.Done. I completed every point in the API architectures note with its own page.
+
+### Completed (expanded from skeletons)
+| Note | Added |
+|---|---|
+| [REST](FDE/REST.md) | Mechanics, trade-offs, when to use, FDE application |
+| [GraphQL](FDE/GraphQL.md) | Schema/query model, trade-offs, query depth limits, FDE application |
+| [gRPC](FDE/gRPC.md) | `.proto` contracts, Protobuf, gRPC-Web caveat, FDE application |
+
+### Created — 7 architecture styles
+- [WebSocket](FDE/WebSocket.md) — upgrade handshake, sticky sessions, FDE guidance
+- [Webhook](FDE/Webhook.md) — signature verification, idempotency keys, retry queues
+- [SOAP](FDE/SOAP.md) — XML envelopes, WSDL, WS-Security, legacy integration
+- [Server-Sent Events](FDE/SSE.md) — one-way streaming, LLM token streaming, proxy buffering
+- Plus the existing REST, GraphQL, gRPC above
+
+### Created — 4 scope/composition patterns
+- [Public APIs](FDE/PublicAPIs.md) — versioning, rate limits, OAuth/API keys
+- [Partner APIs](FDE/PartnerAPIs.md) — B2B SLAs and security boundaries
+- [Internal APIs](FDE/InternalAPIs.md) — service mesh, mTLS, private boundaries
+- [Composite/BFF APIs](FDE/CompositeAPIs.md) — aggregation, thin BFF, partial-failure handling
+
+### Wiring
+- [API Architectures](FDE/API%20Architectures.md) now links all 11 pages from its table, scope section, and Related list.
+- One continuous nav chain: **API Types → REST → GraphQL → gRPC → WebSocket → Webhook → SOAP → SSE → Public → Partner → Internal → Composite → Cloud**. I updated [Cloud](FDE/Cloud.md)'s "previous" link accordingly (2 lines).
+- Validation across 13 affected files: **0 broken internal links**, **0 tables missing a blank line**.
+
+Everything is still uncommitted — including the earlier Microservices notes and the `FDE/index.md` deletion. Want me to commit and push all of it together?
+<!-- copilot-message {"tools":["glob (search)","read (read): FDE/REST.md","read (read): FDE/GraphQL.md","read (read): FDE/gRPC.md","write (edit): FDE/REST.md","write (edit): FDE/GraphQL.md","write (edit): FDE/gRPC.md","write (edit): FDE/WebSocket.md","write (edit): FDE/Webhook.md","write (edit): FDE/SOAP.md","write (edit): FDE/SSE.md","write (edit): FDE/PublicAPIs.md","write (edit): FDE/PartnerAPIs.md","write (edit): FDE/InternalAPIs.md","write (edit): FDE/CompositeAPIs.md","grep (search): FDE/API Architectures.md","grep (search): FDE/Cloud.md","edit (edit): FDE/API Architectures.md","edit (edit): FDE/Cloud.md","@' import os,re,urllib.parse names=[\"API Architectures.md\",\"REST.md\",\"GraphQL.md\",\"gRPC.md\",\"WebSocket.md\",\"Webhook.md\",\"SOAP.md\",\"SSE.md\",\"PublicAPIs.md\",\"PartnerAPIs.md\",\"InternalAPIs.md\",\"CompositeAPIs.md\",\"Cloud.md\"] bad=[]; tbl=[] for n in names: p=os.path.join(\"FDE\",n) text=open(p,encoding=\"utf-8\").read() for m in re.finditer(r'\\[([^\\]]+)\\]\\(([^)]+)\\)',text): u=urllib.parse.unquote(m.group(2)) if u.startswith((\"http\",\"#\")) or not u: continue t=os.path.normpath(os.path.join(os.path.dirname(p),u)) if not os.path.exists(t): bad.append((n,m.group(1),u)) lines=text.split(\"\\n\") for i,l in enumerate(lines): if l.startswith(\"|\") and i\u003e0 and lines[i-1].strip() and not lines[i-1].startswith(\"|\"): tbl.append((n,i+1)) print(\"files checked:\",len(names)) print(\"broken internal links:\",len(bad)); [print(\" \",b) for b in bad] print(\"tables missing blank line:\",len(tbl)); [print(\" \",t) for t in tbl] '@ | python -; git status --short -- FDE/ (execute)"]} -->
+[Timestamp: 2026/12/15 19:15:49]
+
+**user**: FDE index make it as a table with sr, topic, and 4 empty columns for each topic in front of them
+<!-- copilot-message {"notes":["README.md"]} -->
+[Timestamp: 2026/12/15 19:19:05]
+
+**ai**: I'll convert the topic list in [[README]] into a table, preserving the hierarchy numbers in the Sr column.I'll verify the README table conversion that was just applied, then check its links before reporting back.The table is in place. Let me validate its structure and link targets before reporting.Done — [[README]] is now a table, and I verified the conversion.
+
+### Result
+- **73 topic rows**, each with the structure you asked for: `Sr` | `Topic` | 4 empty columns.
+- Header: `| Sr | Topic |  |  |  |  |`
+- Hierarchical numbering is preserved in `Sr` (e.g. `7.5.3`, `13.2.1`, `16.6`).
+- Validation: **all 73 rows have exactly 6 columns**, and **0 broken link targets** — every topic still points to a real note.
+
+A sample of the result:
+
+| Sr | Topic |  |  |  |  |
+|---|---|---|---|---|---|
+| 1 | Forward Deployed Engineer (FDE) |  |  |  |  |
+| 7 | Microservices |  |  |  |  |
+| 7.5.1 | Representational State Transfer (REST) |  |  |  |  |
+| 16.6 | Enterprise Software Architecture |  |  |  |  |
+
+The four empty columns are ready for you to fill in however you like (e.g. priority, status, owner, notes).
+
+Nothing has been committed or pushed. Still pending in the working tree: this README change, the Microservices book notes, the API architecture notes, and the `FDE/index.md` deletion. Tell me when you want all of it committed and pushed.
+<!-- copilot-message {"tools":["@' import re p=\"README.md\" lines=open(p,encoding=\"utf-8\").read().split(\"\\n\") start=next(i for i,l in enumerate(lines) if l.strip()==\"## Topics\") preamble=lines[:start+1] stack={}; rows=[] for l in lines[start+1:]: m=re.match(r'^(\\t*)(\\d+)\\.\\s*(.*)$',l) if not m: continue level=len(m.group(1))+1 content=m.group(3).strip() if not content: continue stack[level]=m.group(2) for k in list(stack): if k\u003elevel: del stack[k] sr=\".\".join(stack[k] for k in sorted(stack)) rows.append((sr,content)) out=preamble+[\"\",\"| Sr | Topic | | | | |\",\"|---|---|---|---|---|---|\"] out += [\"| %s | %s | | | | |\"%(sr,t) for sr,t in rows] open(p,\"w\",encoding=\"utf-8\",newline=\"\\n\").write(\"\\n\".join(out).rstrip(\"\\n\")+\"\\n\") print(\"rows:\",len(rows)) '@ | python -; Get-Content \"README.md\" -TotalCount 20 (execute)","read (read): README.md","@' import re, urllib.parse, os p=\"README.md\" lines=open(p,encoding=\"utf-8\").read().split(\"\\n\") rows=[l for l in lines if l.startswith(\"|\") and not re.match(r'^\\|[\\s\\-:|]+\\|$', l)] data=[l for l in rows if not l.startswith(\"| Sr\")] bad_cols=[] for i,l in enumerate(rows): cols=l.count(\"|\")-1 if cols!=6: bad_cols.append((i+1,cols)) print(\"total table rows (incl header):\",len(rows)) print(\"data rows:\",len(data)) print(\"rows not having 6 columns:\",bad_cols) bad=[] for l in data: for m in re.finditer(r'\\[([^\\]]+)\\]\\(([^)]+)\\)',l): u=urllib.parse.unquote(m.group(2)) if u.startswith((\"http\",\"#\")) or not u: continue t=os.path.normpath(os.path.join(os.path.dirname(p),u)) if not os.path.exists(t): bad.append((m.group(1),u)) print(\"broken link targets:\",len(bad)) for b in bad: print(\" \",b) '@ | python - (execute)"]} -->
+[Timestamp: 2026/12/15 19:19:05]
+
+**user**: review my index page and suggest me content at glance point for FDE preparation topic in table format
+<!-- copilot-message {"notes":["README.md"]} -->
+[Timestamp: 2026/12/15 19:33:16]
+
+**ai**: I'll review the index and a few key notes so the at-a-glance suggestions are grounded in what your vault actually covers.I reviewed [[README]] (73 topics) alongside [[FDE]]'s core-skills list, which anchors what actually matters on the job: software engineering, solution design, system/architecture thinking, data & integration (API/DataOps), and AI/platform workflows.
+
+Below is a proposed **at-a-glance** fill for the 4 empty columns. I've defined them as: **Priority** (Must / High / Useful / Optional) · **At a Glance** (why an FDE cares) · **Phase** (Foundation → Core → Advanced) · **Status** (tick as you go).
+
+| Sr | Topic | Priority | At a Glance (FDE) | Phase | Status |
+|---|---|---|---|---|---|
+| 1 | Forward Deployed Engineer (FDE) | Must | The role itself — skills, levels, day-to-day | Core | ☐ |
+| 2 | Foundation & learn languages | Must | Pick one language and go deep | Foundation | ☐ |
+| 2.1 | Python | Must | Data, scripting, AI integrations | Foundation | ☐ |
+| 2.2 | JavaScript | Must | Customer-facing web work | Foundation | ☐ |
+| 2.3 | TypeScript | Must | Safer large codebases and APIs | Foundation | ☐ |
+| 3 | Data Structure | Must | Core of coding interviews and problem solving | Foundation | ☐ |
+| 4 | System Design | Must | Central to customer architecture discussions | Core | ☐ |
+| 5 | System architecture | Must | Components, boundaries, trade-offs | Core | ☐ |
+| 6 | Algorithmic complexity | High | Big-O; reason about performance at scale | Foundation | ☐ |
+| 7 | Microservices | High | Common shape of customer platforms | Core | ☐ |
+| 7.1 | Microservices Patterns | High | Proven fixes for distributed problems | Core | ☐ |
+| 7.2 | Microservice Architectures | High | How services are structured and talk | Core | ☐ |
+| 7.3 | API | Must | The contract between systems; daily tool | Core | ☐ |
+| 7.4 | API Architectures | High | REST / GraphQL / gRPC / WS / Webhook / SOAP | Core | ☐ |
+| 7.5 | API Types | High | Public / partner / internal / composite | Core | ☐ |
+| 7.5.1 | REST | Must | Default public CRUD style | Core | ☐ |
+| 7.5.2 | GraphQL | High | Flexible queries for complex UIs | Core | ☐ |
+| 7.5.3 | gRPC | High | Low-latency internal calls | Core | ☐ |
+| 8 | Artificial Intelligence (AI) | High | Baseline every FDE now needs | Advanced | ☐ |
+| 8.1 | Types of AI | Useful | The AI landscape at a glance | Advanced | ☐ |
+| 8.1.1 | Narrow AI | Useful | What most real systems are | Advanced | ☐ |
+| 8.1.2 | AGI | Optional | Conceptual | Advanced | ☐ |
+| 8.1.3 | ASI | Optional | Conceptual | Advanced | ☐ |
+| 8.1.4 | Reactive Machines | Optional | No memory; simplest form | Advanced | ☐ |
+| 8.1.5 | Limited Memory AI | Useful | Most modern ML | Advanced | ☐ |
+| 8.1.6 | Theory of Mind AI | Optional | Emerging | Advanced | ☐ |
+| 8.1.7 | Self-Aware AI | Optional | Future / theoretical | Advanced | ☐ |
+| 8.1.8 | Generative AI | High | LLMs and generative products | Advanced | ☐ |
+| 8.1.9 | Predictive AI | Useful | Forecasting and classification | Advanced | ☐ |
+| 8.1.10 | Machine Learning (ML) | High | Models that learn from data | Advanced | ☐ |
+| 8.1.11 | Deep Learning (DL) | Useful | Neural networks behind modern AI | Advanced | ☐ |
+| 8.1.12 | NLP | High | Text work; core to LLM/chatbot projects | Advanced | ☐ |
+| 8.1.13 | Computer Vision (CV) | Useful | Image/video use cases | Advanced | ☐ |
+| 9 | Agentic AI | High | Fast-growing area of FDE work | Advanced | ☐ |
+| 9.1 | AI Agents | High | Tool-using, autonomous agents | Advanced | ☐ |
+| 9.2 | AI Workflow | High | Multi-step AI orchestration | Advanced | ☐ |
+| 9.3 | Ways to interact with AI | Useful | Automation / augmentation / agency | Advanced | ☐ |
+| 9.3.1 | Automation | Useful | Replace manual steps | Advanced | ☐ |
+| 9.3.2 | Augmentation | Useful | AI assisting humans | Advanced | ☐ |
+| 9.3.3 | Agency | Useful | Delegating decisions to AI | Advanced | ☐ |
+| 10 | Language Model (LM) | High | Models behind generative AI | Advanced | ☐ |
+| 10.1 | LLM | Must | Central to modern AI deployments | Advanced | ☐ |
+| 11 | RAG | Must | Ground LLMs in customer data; very common ask | Advanced | ☐ |
+| 12 | AI Chatbots | High | Conversational interfaces customers request | Advanced | ☐ |
+| 13 | Cloud | Must | Where deployments actually run | Core | ☐ |
+| 13.1 | Multi-Cloud | Useful | Working across providers | Core | ☐ |
+| 13.2 | Cloud Providers | High | Compare service offerings | Core | ☐ |
+| 13.2.1 | AWS | High | Most common enterprise cloud | Core | ☐ |
+| 13.2.2 | Azure | Useful | Common in Microsoft shops | Core | ☐ |
+| 13.2.3 | GCP | Useful | Data/ML-heavy customers | Core | ☐ |
+| 14 | DevOps | Must | How FDEs ship and operate | Core | ☐ |
+| 14.1 | DevSecOps | High | Security inside delivery | Core | ☐ |
+| 14.2 | GitOps | Useful | Git-driven operations | Core | ☐ |
+| 14.3 | SysOps | Useful | System operations basics | Core | ☐ |
+| 14.4 | NoOps | Optional | Concept only | Core | ☐ |
+| 14.5 | CloudOps | High | Operating cloud infrastructure | Core | ☐ |
+| 14.6 | FinOps | Useful | Cloud cost management | Core | ☐ |
+| 14.6.1 | Pipeline | High | CI/CD pipelines; day-to-day work | Core | ☐ |
+| 15 | Data, AI & Specialized Domain Ops | High | Ops for data/AI systems | Advanced | ☐ |
+| 15.1 | DataOps | Must | Data pipelines and integration | Core | ☐ |
+| 15.2 | MLOps | High | Operationalizing ML models | Advanced | ☐ |
+| 15.3 | AIOps | Useful | AI for IT operations | Advanced | ☐ |
+| 15.4 | GenAIOps | High | Running generative AI apps | Advanced | ☐ |
+| 15.5 | LLMOps | High | LLM deploy, eval, monitoring | Advanced | ☐ |
+| 15.6 | NetOps | Useful | Network operations basics | Core | ☐ |
+| 15.7 | BizOps | Optional | Business ops alignment | Optional | ☐ |
+| 16 | Software Engineer | Must | Engineering craft behind the role | Core | ☐ |
+| 16.1 | SDLC | Must | Full delivery lifecycle FDEs own | Core | ☐ |
+| 16.2 | Software Architecture | Must | Design decisions in customer systems | Core | ☐ |
+| 16.3 | Software Product Engineer | Useful | How product teams work | Core | ☐ |
+| 16.4 | Platform Engineer | High | Platforms FDEs build on top of | Core | ☐ |
+| 16.5 | Solution Engineer | High | Solution design and communication | Core | ☐ |
+| 16.6 | Enterprise Software Architecture | High | Large, complex customer estates | Core | ☐ |
+
+**Suggested study order from this:** start with the **Must + Foundation** rows (1 → 2.x → 3 → 6), then **Must + Core** (4, 5, 7.3, 7.5.1, 13, 14, 14.6.1, 15.1, 16, 16.1, 16.2), then **High/Advanced** AI and Ops topics. The **Optional** rows are awareness-only and can be skipped.
+
+Want me to write these four columns into the actual table in [[README]] (replacing the empty ones)? I can also swap "Status" for a different column if you'd prefer something like *Interview relevance*, *Study order #*, or *Resource/link*.
+<!-- copilot-message {"tools":["read (read): FDE/FDE.md"]} -->
+[Timestamp: 2026/12/15 19:33:16]
+
+**user**: graph TD
+    CS["<b>Computer Science</b>"]
+
+    CS --> Core["<b>1. Core Foundations & Systems</b>"]
+    CS --> Soft["<b>2. Software & Infrastructure</b>"]
+    CS --> DataAI["<b>3. Data, AI & Security</b>"]
+    CS --> Emerg["<b>4. Emerging & Interdisciplinary</b>"]
+
+    %% Core Foundations
+    Core --> Algo["Theoretical CS<br/>(Algorithms, Data Structures, Automata)"]
+    Core --> Arch["Computer Architecture & Hardware<br/>(Digital Logic, Microprocessors, Embedded)"]
+    Core --> OS["Operating Systems & Compilers<br/>(Memory, Processes, Language Design)"]
+    Core --> Net["Networking & Distributed Systems<br/>(Protocols, Parallel Computing)"]
+
+    %% Software & Infrastructure
+    Soft --> SE["Software Engineering<br/>(SDLC, System Design, Testing)"]
+    Soft --> Web["Web & Mobile Development<br/>(Frontend, Backend, APIs)"]
+    Soft --> Cloud["Cloud Computing & DevOps<br/>(Containers, CI/CD, Infrastructure)"]
+    Soft --> HCI["HCI & Computer Graphics<br/>(UI/UX, 3D Rendering, Game Dev)"]
+
+    %% Data, AI & Security
+    DataAI --> AI["Artificial Intelligence & ML<br/>(Deep Learning, NLP, Computer Vision)"]
+    DataAI --> DS["Data Science & Databases<br/>(SQL/NoSQL, Big Data, Analytics)"]
+    DataAI --> Sec["Cybersecurity & Cryptography<br/>(Network Security, Encryption, Forensics)"]
+
+    %% Emerging
+    Emerg --> IoT["IoT & Edge Computing"]
+    Emerg --> Block["Blockchain & Web3"]
+    Emerg --> Quant["Quantum Computing"]
+    Emerg --> Bio["Bioinformatics & Computational Science"]
+    Emerg --> XR["AR/VR & Spatial Computing"]
+
+    %% Styling
+    classDef root fill:#1e293b,stroke:#38bdf8,stroke-width:2px,color:#ffffff;
+    classDef cat fill:#0f172a,stroke:#818cf8,stroke-width:1.5px,color:#e2e8f0;
+    classDef leaf fill:#1e293b,stroke:#475569,stroke-width:1px,color:#cbd5e1;
+
+    class CS root;
+    class Core,Soft,DataAI,Emerg cat;
+    class Algo,Arch,OS,Net,SE,Web,Cloud,HCI,AI,DS,Sec,IoT,Block,Quant,Bio,XR leaf;
+
+
+create a page as Computer science branches
+<!-- copilot-message {"notes":["README.md"]} -->
+[Timestamp: 2026/12/15 19:41:07]
+
+**ai**: I'll check for any existing computer-science note and match your vault's page/navigation conventions before creating the page.I'll create the page with your Mermaid diagram (kept as Mermaid, since you supplied it in that format) and add FDE-focused context around it.Created [[ComputerScienceBranches]] with your diagram and FDE context.
+
+### What the page contains
+- **Your Mermaid `graph TD` diagram** exactly as supplied, with the root/category/leaf styling — kept as Mermaid since you provided it in that format.
+- **Four-group summary table** mapping each branch group to its FDE relevance (Must / High / Awareness only).
+- **Branch detail** expanding each leaf, with links to the matching notes in your vault (e.g. Data Structure, System Design, API, Cloud, DevOps, AI, DataOps).
+- **FDE preparation focus** — a recommended study order: group 2 → group 3 → group 1 → group 4.
+- **Prev/up/next navigation** consistent with your other pages: `Foundation & learn languages ← | ↑ FDE Index | → Data Structure`.
+
+Validation: **0 broken internal links**, **0 tables missing a blank line**, Mermaid fence correctly opened and closed.
+
+One thing to note: the new page is **not yet linked from [[README]]**, so it won't appear in your main index. Want me to add it as a row (e.g. under topic 2 "Foundation & learn languages") and wire the neighbouring pages' next/previous links to it? Nothing is committed or pushed yet.
+<!-- copilot-message {"tools":["glob (search)","read (read): FDE/Foundation & learn languages.md","write (edit): FDE/ComputerScienceBranches.md","@' import re, urllib.parse, os p=\"FDE/ComputerScienceBranches.md\" text=open(p,encoding=\"utf-8\").read() bad=[] for m in re.finditer(r'\\[([^\\]]+)\\]\\(([^)]+)\\)',text): u=urllib.parse.unquote(m.group(2)) if u.startswith((\"http\",\"#\")) or not u: continue t=os.path.normpath(os.path.join(os.path.dirname(p),u)) if not os.path.exists(t): bad.append((m.group(1),u)) print(\"broken internal links:\",len(bad),bad) lines=text.split(\"\\n\") tbl=[] for i,l in enumerate(lines): if l.startswith(\"|\") and i\u003e0 and lines[i-1].strip() and not lines[i-1].startswith(\"|\"): tbl.append((i+1,lines[i-1][:60])) print(\"tables missing blank line before:\",len(tbl),tbl) print(\"mermaid fences:\",text.count(\"```mermaid\"),\"closed:\",text.count(\"```\")) '@ | python - (execute)"]} -->
+[Timestamp: 2026/12/15 19:41:07]
+
+**user**: use this image also on the same page for more detaisl https://www.google.com/search?q=data+science+all+topics&rlz=1C1CHBF_en-GBIN1194IN1194&oq=data+science+all+&gs_lcrp=EgZjaHJvbWUqBwgBEAAYgAQyBggAEEUYOTIHCAEQABiABDIHCAIQABiABDIHCAMQABiABDIHCAQQABiABDIHCAUQABiABDIICAYQABgWGB4yCAgHEAAYFhgeMggICBAAGBYYHjIICAkQABgWGB7SAQkxMDA1MmowajeoAgCwAgA&sourceid=chrome&source=chrome.ob&ie=UTF-8&mstk=AUtExfCVQVtBWp1uW2C5osJFX70UvuWdRZv_fplNdRj4kAy5_EFTUoelUcp5vvfXm4fTcyBOJ4j4r9jsezt7MpkJt4x_vC0y0uZwvTCXKiJw5SG8s__iueu0l9FI8I5trFvUOt76oblAU0-3kY11fLCJYez-lWsKFN0MJ77SjwabV8FSmRjzsgg0-3ASbPz41_Ohi1GNUTZZpLhVyQdMHxesiWshFChgDeYscdIn2xTnobPrThirKLPZHHeIZa_JCoMccbNfofW3W-QxlZun4Kx0c1TSs4x_gMYMTU3N-IYzxsDlwTZWl--HXr0X3c7q5k-PHftLEg&csuir=1&aioh=3&aep=154&mtid=A0kha8XuCvKaseMPwdvA6Qc&udm=50#aof=1&sv=CB8SNwoYYWltLWltZy03ZDgxNWI0MC13cmFwcGVyEAAaBllBWnpJYiIRI2FpbS1pbWctN2Q4MTViNDAYQyDJ463nClICCAQ
+<!-- copilot-message {"notes":["README.md"]} -->
+[Timestamp: 2026/12/15 19:43:43]
+
+**ai**: I'll try to retrieve the actual image behind that Google Images link so I can embed a stable copy in the page.The Google Images page is JavaScript-rendered, so it doesn't expose the image directly. Let me try to decode the selected-image token in your URL and locate the source image.That token is a Google-internal AI-overview image ID (`aim-img-7d815b40`), not a downloadable source URL — Google Images renders via JavaScript, so the exact image you saw can't be pulled from that search link. Let me check the vault's image conventions and look for a stable equivalent.I can't extract the exact image — that Google link is a JavaScript-rendered image-results page and its token (`aim-img-7d815b40`) is an internal Google AI-overview ID, not a downloadable URL. But your search was for "data science all topics," so I found a close, stable equivalent: the *Data Science Topics Overview* mind map. Let me try to fetch it and place it in the vault.The image is downloadable. Let me check the vault folder structure to place it sensibly, then save and embed it.I'll save the image into the `FDE/` folder so it renders both in Obsidian and on GitHub Pages (via a standard relative Markdown image link).Let me view the downloaded image to confirm it's the right content before embedding.I can't visually preview images (model limitation), but the file is a valid 1349×2635 JPEG matching the "Data Science Topics Overview" mind map from the source page. I'll embed it with a relative Markdown link (works in Obsidian and GitHub Pages) and add a detail section so the image is explained.I couldn’t extract the exact image from that Google link — it’s a JavaScript-rendered Google Images/AI Overview page, and the `sv=` token resolves to an internal ID (`aim-img-7d815b40`), not a direct image URL.
+
+So I used a stable, directly downloadable “data science all topics” mind map that matches the intent, saved it into the vault, and embedded it on the same page.
+
+### Changes
+
+- **Saved image:** `FDE/DataScienceTopicsMindMap.jpg` (1349×2635, 495 KB)  
+  Source: [Data Science Topics Overview mindmap — Prathap Reddy](https://prathapmindmaps.com/datasciencetopicsoverview/)
+- **Updated:** [ComputerScienceBranches](FDE/ComputerScienceBranches.md) (section 3, “Data, AI & Security”)
+
+Added:
+
+```md
+#### Data Science topics — detailed map
+
+![Data Science Topics Overview mind map](DataScienceTopicsMindMap.jpg)
+
+*Source: [Data Science Topics Overview mindmap — Prathap Reddy](https://prathapmindmaps.com/datasciencetopicsoverview/). Used here as a study reference.*
+```
+
+Plus a small detail table mapping the mind-map areas (foundations, Python/R, ML, deep learning/text/time series, SQL/NoSQL) to FDE relevance and existing notes ([[Python]], [[Machine Learning]], [[Deep Learning]], [[NLP]], [[DataOps]]).
+
+Validation: **0 broken internal links**, image reference resolves, tables have a blank line before them.
+
+If you want that *exact* Google-selected image instead, drop the image file into `FDE/` (or tell me its path) and I’ll swap the embed to it. Nothing is committed or pushed.
+<!-- copilot-message {"tools":["webfetch (fetch)","@' import base64 s=\"CB8SNwoYYWltLWltZy03ZDgxNWI0MC13cmFwcGVyEAAaBllBWnpJYiIRI2FpbS1pbWctN2Q4MTViNDAYQyDJ463nClICCAQ\" pad=s+\"=\"*(-len(s)%4) try: d=base64.urlsafe_b64decode(pad) print(\"decoded bytes:\",d) print(\"printable:\",\"\".join(chr(b) if 32<=b<127 else \".\" for b in d)) except Exception as e: print(\"ERR\",e) '@ | python - (execute)","glob (search)","websearch (other)","$urls=@(\"https://prathapmindmaps.com/wp-content/uploads/DataSciencemindmap.jpg\",\"http://prathapmindmaps.com/wp-content/uploads/DataSciencemindmap.jpg\"); foreach($u in $urls){ try { $r=Invoke-WebRequest -Uri $u -TimeoutSec 30 -UseBasicParsing; \"OK $u -\u003e status $($r.StatusCode), $($r.RawContentLength) bytes, type $($r.Headers['Content-Type'])\"; break } catch { \"FAIL $u -\u003e $($_.Exception.Message)\" } } (execute)","read (read): .","read (read): .gitignore","$out=\"FDE\\DataScienceTopicsMindMap.jpg\"; Invoke-WebRequest -Uri \"https://prathapmindmaps.com/wp-content/uploads/DataSciencemindmap.jpg\" -OutFile $out -TimeoutSec 60 -UseBasicParsing; $f=Get-Item $out; \"SAVED $($f.FullName) $($f.Length) bytes\"; Add-Type -AssemblyName System.Drawing; try { $img=[System.Drawing.Image]::FromFile($f.FullName); \"DIMENSIONS $($img.Width)x$($img.Height)\"; $img.Dispose() } catch { \"image read skipped: $($_.Exception.Message)\" } (execute)","read (read): FDE/DataScienceTopicsMindMap.jpg","edit (edit): FDE/ComputerScienceBranches.md","@' import re, urllib.parse, os p=\"FDE/ComputerScienceBranches.md\" text=open(p,encoding=\"utf-8\").read() bad=[] for m in re.finditer(r'\\[([^\\]]+)\\]\\(([^)]+)\\)',text): u=urllib.parse.unquote(m.group(2)) if u.startswith((\"http\",\"#\")) or not u: continue t=os.path.normpath(os.path.join(os.path.dirname(p),u)) if not os.path.exists(t): bad.append((m.group(1),u)) print(\"broken internal links:\",len(bad)); [print(\" \",b) for b in bad] lines=text.split(\"\\n\") tbl=[] for i,l in enumerate(lines): if l.startswith(\"|\") and i\u003e0 and lines[i-1].strip() and not lines[i-1].startswith(\"|\"): tbl.append((i+1,lines[i-1][:60])) print(\"tables missing blank line before:\",len(tbl),tbl) print(\"image referenced exists:\",os.path.exists(\"FDE/DataScienceTopicsMindMap.jpg\")) '@ | python -; git status --short (execute)"]} -->
+[Timestamp: 2026/12/15 19:43:43]
+
+**user**: 
+
+for the FDE create a new page as syllabus and use this 
+
+Here is the definitive 8-Phase, 46-Stage Forward Deployed Engineer (FDE) Master Syllabus, incorporating all four field-execution, annotation, adversarial security, and stakeholder communication additions in strict prerequisite order.
+
+8-Phase Macro Overview (46 Granular Stages)
+
+
+Learning Phase	Included Stages	Core Objective	Phase Graduation Milestone
+Phase 1: Core Software Foundations
+(Weeks 1–5)
+	Stages 1–5
+(Terminal/Git, Python, DSA & Debugging, Principles, Design Patterns)	Build clean, algorithmic, asynchronous Python code and debug unfamiliar codebases under time pressure.	A refactored, multi-branch CLI data parser using Protocol interfaces, Factory, and Strategy patterns.
+Phase 2: Data Engineering & Polyglot Persistence
+(Weeks 6–8)
+	Stages 6–8
+(SQL, PostgreSQL Design, Database Types & Selection)	Master relational modeling, query optimization, and matching enterprise workloads to the right database engine.	A normalized multi-tenant PostgreSQL schema with migrations plus a polyglot database decision doc.
+Phase 3: Backend Engineering & Legacy Integration
+(Weeks 9–12)
+	Stages 9–12
+(LLD, Backend Patterns, REST APIs, Legacy Integration)	Construct resilient APIs backed by Unit of Work transactions and Anti-Corruption Layers for messy client ERPs.	A production-grade FastAPI service with Swagger docs, Outbox pattern, and an XML/SFTP legacy adapter.
+Phase 4: Distributed Systems & Multi-Cloud Architecture
+(Weeks 13–20)
+	Stages 13–20
+(App HLD, System Design, Microservices, Messaging, Enterprise Arch, Multi-Tenancy, Primary Cloud, Multi-Cloud)	Scale applications across decoupled microservices, event brokers, multi-tenant boundaries, and AWS/Azure/GCP networks.	A Hexagonal, event-driven microservice architecture with PostgreSQL RLS and cloud-agnostic storage adapters.
+Phase 5: Applied AI, Multimodal & Rapid Prototyping
+(Weeks 21–31)
+	Stages 21–31
+(Ingestion, Data Labeling, LLM Outputs, Vector Search, MCP Servers, Stateful Agents, AI Architecture, Fine-Tuning, Zero-to-One Prototyping, Streaming UI, Voice/Multimodal)	Build compound AI systems combining curated datasets, RAG, MCP tools, stateful agents, fine-tuned models, rapid 48-hour MVPs, and low-latency voice/vision UIs.	A full-stack streaming RAG + LangGraph agent web/voice app backed by an MCP server, hybrid pgvector search, and an SME annotation workflow.
+Phase 6: Verification, Resilience & Adversarial Security
+(Weeks 32–36)
+	Stages 32–36
+(Testing/Evals, Caching/Fault Tolerance, Data Governance, Auth/RBAC, AI Red-Teaming)	Harden prototypes into compliant, fault-tolerant enterprise software with automated CI evals, KMS PII vaults, document ACLs, and adversarial red-team defenses.	A 50-question RAGAS eval suite, Redis semantic cache, KMS PII vault, role-filtered vector retrieval, and a passing LLM red-team audit.
+Phase 7: Cloud-Native Deployment, Rollouts & FinOps
+(Weeks 37–43)
+	Stages 37–43
+(Docker, Multi-Cloud K8s, Multi-Cloud IaC/CI/CD, Shadow Mode/UAT, AI Deployment Structures, AI FinOps, Observability)	Deploy, shadow-test, scale, govern token costs, and trace distributed AI workloads across Kubernetes and multi-cloud endpoints.	A Terraform + Helm deployed stack running a LiteLLM multi-cloud gateway, shadow mode flags, and OTel traces.
+Phase 8: FDE Client Execution, Communication & Productization
+(Weeks 44–46)
+	Stages 44–46
+(Customer Discovery & Scoping, Executive Storytelling & Change Management, Handover & Core Productization)	Lead client discovery, manage executive expectations and user adoption, hand over live systems, and generalize field patterns into core product features.	A complete FDE engagement package: discovery brief, multi-cloud diagram, executive pitch deck, ops runbook, and product RFC.
+
+
+Master 46-Stage FDE Syllabus (Strict Dependency Order)
+
+
+Phase & Stage	Singular Focus Area	Prerequisite Check	Detailed Topics & Structures to Master	Core Technologies	Hands-On Build Deliverable
+P1 · Stage 1
+(Days 1–4)
+	Terminal and Version Control	None (Start here)	Linux permissions, bash scripting, SSH, env variables, Git branching, PRs, merge conflicts	Linux CLI, Bash, Git, GitHub	Configure a clean dev environment and push a multi-branch repo with a .gitignore and README.
+P1 · Stage 2
+(Weeks 1–2)
+	Core Python Programming	Stage 1	Data structures, OOP, decorators, async/await, context managers, type hints, validation, virtual envs	Python 3.12+, pydantic, uv	Build an asynchronous CLI file-parser that validates messy JSON records using Pydantic models.
+P1 · Stage 3
+(Week 3)
+	DSA and Live Debugging	Stage 2	Hash maps, trees, graphs, concurrency locks, log-file forensics, memory/CPU profiling, debugging unfamiliar repos	Python (cProfile, pdb), LeetCode	Solve 30 core DSA problems and diagnose/patch injected memory leaks and race conditions in a sample repo.
+P1 · Stage 4
+(Week 4)
+	Coding Principles	Stage 2	SOLID principles, DRY, KISS, YAGNI, Separation of Concerns, Composition over Inheritance, Law of Demeter	Python (abc, Protocol, typing)	Refactor your Stage 2 parser into clean, single-responsibility classes using Python Protocol interfaces.
+P1 · Stage 5
+(Week 5)
+	Coding Design Patterns	Stage 4	Strategy, Factory, Adapter, Repository, Dependency Injection, Decorator, Observer, State patterns	Python (abc, dependency-injector)	Implement a pluggable storage and parser layer using Factory and Strategy patterns to switch formats.
+P2 · Stage 6
+(Week 6)
+	Relational SQL	Stage 2	SELECT filtering, inner/outer joins, aggregations, Common Table Expressions (CTEs), window functions, query plans	SQL	Write 15 analytical SQL queries solving multi-table business reporting problems.
+P2 · Stage 7
+(Week 7)
+	PostgreSQL Database Design	Stage 6	Third normal form (3NF), primary/foreign keys, B-tree/GIN indexes, transactions, ACID, schema migrations	PostgreSQL, Alembic	Design a multi-tenant database schema with users, roles, documents, and versioned migrations.
+P2 · Stage 8
+(Week 8)
+	Database Types and Selection	Stage 7	CAP theorem, ACID vs. BASE, Relational vs. Document, Key-Value, Wide-Column, Graph, Time-Series, Vector DBs	PostgreSQL, MongoDB, Redis, Neo4j, ClickHouse	Write a polyglot data architecture decision doc mapping 5 enterprise workloads to optimal database engines.
+P3 · Stage 9
+(Week 9)
+	Software Design (LLD)	Stages 4, 5, 7	Domain-Driven Design (DDD) entities/aggregates, DTO modeling, clean module boundaries, custom exception hierarchies	Python, UML / Mermaid	Write a Low-Level Design document and implement the Domain + Repository layer for your database.
+P3 · Stage 10
+(Week 10)
+	Backend Enterprise Patterns	Stages 5, 7, 9	Unit of Work, Specification pattern, Transactional Outbox, Idempotency keys, CQRS, Pagination (cursor vs. offset)	Python, SQLAlchemy, PostgreSQL	Implement atomic transactions using Unit of Work and an Outbox table to prevent dual-write failures.
+P3 · Stage 11
+(Week 11)
+	RESTful Backend APIs	Stages 2, 9, 10	HTTP methods, status codes, path/query params, dependency injection, middleware, rate-limit headers, OpenAPI docs	FastAPI, Uvicorn, Postman	Build a CRUD REST API wired cleanly to your Unit of Work layer with auto-generated Swagger docs.
+P3 · Stage 12
+(Week 12)
+	Legacy & Enterprise Integration	Stages 5, 11	GraphQL, gRPC, Webhooks, SOAP/XML, SFTP drops, ODBC/JDBC, Anti-Corruption Layer (ACL) design pattern	Strawberry (GraphQL), gRPC, Paramiko, XML	Build an Anti-Corruption Layer adapter that ingests legacy XML/SFTP data into clean internal domain models.
+P4 · Stage 13
+(Week 13)
+	Software Architecture (App HLD)	Stages 5, 9, 11	Hexagonal (Ports & Adapters), Clean Architecture, Layered Architecture, Modular Monolith, trade-off analysis	Mermaid, Eraser.io, FastAPI	Restructure your backend into Hexagonal Architecture so core domain logic has zero framework dependencies.
+P4 · Stage 14
+(Week 14)
+	Distributed System Design	Stages 8, 11, 13	Horizontal vs. vertical scaling, L4/L7 load balancing, DB replication, sharding, consistent hashing, backpressure, capacity math	Nginx, HAProxy, Postgres Read Replicas	Write a capacity estimation & scaling blueprint handling 10k concurrent requests with read replicas.
+P4 · Stage 15
+(Week 15)
+	Microservices Architecture	Stages 13, 14	Bounded contexts, Database-per-Service, Service Discovery, Saga pattern (orchestration vs. choreography), Strangler Fig	FastAPI, OpenAPI, Consul / Envoy	Split an ingestion service from your core query service with independent databases and a Saga workflow.
+P4 · Stage 16
+(Week 16)
+	Event-Driven Messaging	Stages 10, 15	Pub/Sub vs. queues, consumer groups, partitions, offsets, dead-letter queues (DLQ), at-least-once delivery, backpressure	Apache Kafka or RabbitMQ	Connect your Transactional Outbox to Kafka/RabbitMQ to trigger asynchronous document processing events.
+P4 · Stage 17
+(Week 17)
+	Enterprise System Architecture	Stages 14, 15, 16	API Gateways, reverse proxies, VPC isolation, private subnets, VPN/PrivateLink to client on-prem ERPs, multi-region failover	Kong / API Gateway, VPC, Cloudflare	Design an enterprise network topology connecting a cloud backend to a client's private on-prem network.
+P4 · Stage 18
+(Week 18)
+	Multi-Tenancy Design Structures	Stages 7, 17	Silo (DB-per-tenant), Bridge (schema-per-tenant), and Pool (shared tables + Row-Level Security) models; noisy-neighbor throttling	PostgreSQL RLS, Redis	Implement PostgreSQL Row-Level Security (Pool model) with per-tenant rate quotas in your API.
+P4 · Stage 19
+(Week 19)
+	Primary Cloud Architecture	Stages 14, 17, 18	Multi-account landing zones, IAM trust boundaries, compute trade-offs (Serverless vs. Containers vs. VMs), cloud storage tiers	AWS (Well-Architected) or Azure	Design a primary cloud reference architecture contrasting serverless workers vs. containers for cost/scale.
+P4 · Stage 20
+(Week 20)
+	Multi-Cloud & Portability Architecture	Stages 5, 13, 19	Cross-cloud service mapping (AWS vs. Azure vs. GCP vs. OpenShift), PrivateLink parity, isolating cloud SDKs behind Adapters, MinIO	AWS, Azure, GCP, MinIO	Build a cloud-agnostic Object Storage & Secrets Adapter that switches between AWS S3, Azure Blob, and GCS.
+P5 · Stage 21
+(Week 21)
+	Data Ingestion and Cleaning	Stages 5, 8, 16, 20	Parsing PDFs/CSVs/HTML, deduplication, regex/NER PII redaction, idempotent batch/stream ETL pipelines	pandas, Docling, Unstructured	Build pluggable document adapters triggered by queue events that extract text, mask PII, and store rows.
+P5 · Stage 22
+(Week 22)
+	Data Labeling, Annotation & Active Learning	Stage 21	SME annotation guidelines, inter-annotator agreement (Cohen's Kappa), programmatic labeling, active learning feedback loops	Label Studio, Argilla, Snorkel	Set up an SME annotation workflow that captures human corrections on edge-case documents into a versioned dataset.
+P5 · Stage 23
+(Week 23)
+	LLM APIs and Structured Outputs	Stages 5, 11	Tokenization, context windows, temperature, system prompts, Strategy pattern for multi-LLM routing, JSON outputs	OpenAI API, Anthropic API, Instructor	Build a provider-agnostic LLM adapter that classifies tickets and returns guaranteed Pydantic JSON objects.
+P5 · Stage 24
+(Week 24)
+	Vector Embeddings and Search	Stages 7, 8, 21, 23	Dense embeddings, semantic chunking, cosine similarity, HNSW indexing, BM25 keyword search, reranking	pgvector, Qdrant, Cohere Rerank	Add a vector repository adapter in pgvector to run hybrid dense + keyword search with citations.
+P5 · Stage 25
+(Week 25)
+	Tool Calling and MCP Servers	Stages 11, 23	JSON schema function calling, safe read/write tool execution, Model Context Protocol (MCP) server architecture	MCP Python SDK, JSON-RPC	Build a local MCP server exposing your domain services as callable tools for an LLM.
+P5 · Stage 26
+(Weeks 26–27)
+	Stateful Agent Workflows	Stages 24, 25	Directed cyclic graphs, state machines, conditional routing, reflection loops, human-in-the-loop interrupts	LangGraph	Build a multi-step agent using the State pattern that searches docs, calls SQL tools, and pauses for approval.
+P5 · Stage 27
+(Week 28)
+	AI Architecture (System-Level)	Stages 20, 24, 26	RAG vs. Fine-Tuning vs. Long-Context matrix, Multi-Agent Supervisor/Swarm topologies, GraphRAG, memory hierarchies	Mermaid, LangGraph, Neo4j (GraphRAG)	Draft an AI Architecture Decision Record (ADR) comparing single-agent RAG vs. multi-agent supervisor routing.
+P5 · Stage 28
+(Week 29)
+	Fine-Tuning & Model Customization	Stages 22, 23, 27	LoRA / QLoRA parameter-efficient fine-tuning, DPO alignment, synthetic dataset curation, knowing when RAG hits a ceiling	Hugging Face PEFT, Unsloth, OpenAI Fine-Tuning	Fine-tune a small open-weights model (e.g., Llama/Qwen) on your Stage 22 annotated dataset and benchmark vs. base.
+P5 · Stage 29
+(Week 30)
+	Zero-to-One Rapid Prototyping Sprints	Stages 23, 26	Time-boxed 48-hour MVP scoping, ruthless scope cutting (mocking vs. building), spec-driven coding (intent.md, CLAUDE.md)	Cursor, Claude Code, SQLite, FastAPI	Complete a timed 48-hour hackathon sprint delivering a working end-to-end POC from a raw client sample dataset.
+P5 · Stage 30
+(Week 31)
+	Interactive Frontend UI	Stages 11, 26, 29	Server-Sent Events (SSE) token streaming, chat state management, rendering markdown tables and source citations	Streamlit or React + TypeScript	Build a web interface that streams agent reasoning steps in real time and links to cited chunks.
+P5 · Stage 31
+(Week 32)
+	Real-Time Multimodal & Voice AI	Stages 23, 30	Low-latency WebSockets / WebRTC, streaming Speech-to-Text (STT), Text-to-Speech (TTS), barge-in interruption, vision parsing	LiveKit / Pipecat, Deepgram, WebSockets	Build a sub-500ms real-time voice/vision assistant that answers queries over your knowledge base with interruption handling.
+P6 · Stage 32
+(Week 33)
+	Automated Testing and Evals	Stages 9, 22, 24, 26	Unit/integration tests (Testcontainers), golden Q&A datasets, RAG faithfulness/recall metrics, LLM-as-a-Judge	Pytest, Testcontainers, RAGAS, LangSmith	Create a 50-question golden test suite that fails CI if retrieval recall or faithfulness drops.
+P6 · Stage 33
+(Week 34)
+	Caching and Fault Tolerance	Stages 10, 14, 27	Cache-aside, write-through, semantic caching, rate limiting, exponential backoff retries, circuit breakers	Redis, Tenacity	Wrap your LLM adapter with a Redis semantic cache Decorator and circuit-breaker fallback routing.
+P6 · Stage 34
+(Week 35)
+	Data Governance & Compliance	Stages 18, 20, 21	Envelope encryption across clouds (AWS KMS / Azure Key Vault / Cloud KMS), PII vaults, audit trails, Zero-Data-Retention (ZDR)	AWS KMS, Azure Key Vault, Presidio	Implement a cloud-portable PII scrubbing vault and immutable audit log before prompts leave private networks.
+P6 · Stage 35
+(Week 36)
+	Authentication and RBAC	Stages 7, 20, 24, 34	OAuth2/JWT tokens, cross-cloud identity federation (Entra ID / IAM Identity Center / Okta), document-level ACLs, guardrails	OAuth2, JWT, NeMo Guardrails	Enforce metadata filtering in pgvector so users only retrieve documents matching their department role.
+P6 · Stage 36
+(Week 37)
+	AI Red-Teaming & Adversarial Security	Stages 32, 35	Automated jailbreak probes, indirect prompt injection via poisoned RAG docs, tool-call privilege escalation, OWASP Top 10 for LLMs	Garak, PyRIT, Promptfoo	Run an automated red-team suite against your agent to block indirect prompt injections and cross-tenant leaks.
+P7 · Stage 37
+(Week 38)
+	Docker Containerization	Stages 1, 15, 33	Multi-stage Dockerfiles, container networking, volumes, healthchecks, multi-service orchestration	Docker, Docker Compose	Package microservices, Postgres (pgvector), Redis, Kafka, and UI into one docker-compose up stack.
+P7 · Stage 38
+(Week 39)
+	Multi-Cloud Kubernetes	Stages 20, 37	Pods, Deployments, Services, Ingress, ConfigMaps/Secrets, HPA autoscaling, Helm charts across EKS, AKS, GKE, OpenShift	Kubernetes, Helm	Write portable Helm charts and deploy your multi-service stack onto Kubernetes with HPA autoscaling.
+P7 · Stage 39
+(Week 40)
+	Multi-Cloud IaC and CI/CD	Stages 20, 32, 38	Multi-provider Infrastructure-as-Code modules, workload identity federation (OIDC), automated test/deploy pipelines	Terraform / OpenTofu, GitHub Actions	Write modular Terraform scripts (for AWS/Azure/GCP) and a GitHub Actions workflow running Pytest/RAGAS.
+P7 · Stage 40
+(Week 41)
+	Shadow Mode & Progressive Rollouts	Stages 32, 39	Shadow deployments (running AI silently beside human operators), feature flags, canary traffic splitting, UAT playbooks	LaunchDarkly / Unleash, Argo Rollouts	Configure a shadow-mode traffic splitter that logs AI vs. human responses silently before enabling user rollout.
+P7 · Stage 41
+(Week 42)
+	Multi-Cloud AI Deployment Structures	Stages 20, 27, 39	Private VPC Endpoints (Bedrock vs. Azure AI Foundry vs. Vertex AI), Self-Hosted GPU Inference (vLLM), AI Gateways, Hybrid/Air-Gapped	Bedrock, Azure OpenAI, Vertex AI, vLLM, LiteLLM	Deploy an AI Gateway (LiteLLM) routing seamlessly across Bedrock, Azure OpenAI, and Vertex AI with failover.
+P7 · Stage 42
+(Week 43)
+	AI FinOps & Unit Economics	Stages 33, 41	Model Cascading (small-to-frontier routing), prompt prefix caching, Batch APIs, cross-cloud cost-per-resolution tracking	LiteLLM, Redis, SQL	Configure model cascading so simple queries route to a lightweight model, cutting simulated token spend by 60%.
+P7 · Stage 43
+(Week 44)
+	Production Observability	Stages 15, 26, 41	Vendor-neutral distributed tracing across clouds and microservices, latency bottlenecks, token cost dashboards, alerts	OpenTelemetry, Grafana, Prometheus	Instrument end-to-end OTel traces across API Gateway, Kafka, vector DB, and multi-cloud LLMs.
+P8 · Stage 44
+(Week 45)
+	FDE Customer Discovery & Scoping	Stages 1–43	Translating vague client pain points into KPIs/SLAs, ROI modeling, multi-cloud & legacy ERP mapping, spec-driven intent.md	Miro, Notion, Claude Code, ADRs	Write a complete FDE discovery package: client problem brief, SLA targets, and multi-cloud architecture blueprint.
+P8 · Stage 45
+(Week 46)
+	Executive Storytelling & Change Management	Stage 44	Framing trade-offs for C-suite/VPs, overcoming end-user resistance to AI tools, pushing back on scope creep diplomatically	Slide Decks, Live Demo Scripts	Deliver a recorded 10-minute executive pitch translating technical architecture into business ROI and adoption steps.
+P8 · Stage 46
+(Week 47)
+	Handover & Core Productization	Stages 44, 45	Operational runbooks, client team training, generalizing one-off field hacks into reusable platform modules, writing core R&D RFCs	Confluence, Swagger, Engineering RFCs	Deliver an ops runbook plus a Productization RFC extracting your custom client connector into a reusable core feature.
+
+Your 8-Phase, 46-Stage Master FDE Syllabus is now completely locked and validated. If you tell me:
+• Which stages you have already completed in your engineering career
+• Your target timeline (for example, 8 weeks vs. 16 weeks)
+I can generate a personalized, compressed execution schedule that marks your existing strengths as complete and lays out a week-by-week action plan for your remaining stages.
+
+
+from this use the 8 phase and 46 stages properly
+
+<!-- copilot-image:df5a2c1fbeb7eaf747a91f8e4fc170cc6f074097111670737636ab6a52599961 -->
+![[copilot-image-df5a2c1fbeb7eaf747a91f8e4fc170cc6f074097111670737636ab6a52599961.png]]
+<!-- /copilot-image -->
+<!-- copilot-message {"notes":["README.md"]} -->
+[Timestamp: 2026/12/15 20:59:52]
+
+**ai**: Created **[FDE Syllabus](FDESyllabusGlance.md)** (`FDE/FDESyllabus.md`, space-free filename so links work in both Obsidian and GitHub Pages).
+
+### What's in the page
+- **8-Phase Macro Overview** table (all 8 phases) with included stages, core objective, and graduation milestone.
+- **Master 46-Stage Syllabus** table (all 46 stages, strict dependency order) with: Phase & Stage, singular focus area, prerequisite check, detailed topics/structures, core technologies, and hands-on build deliverable.
+- A short “How to use this syllabus” section and a personalization prompt (completed stages + target timeline → compressed schedule).
+- Standard vault nav (`← FDE | ↑ FDE Index | Foundation & learn languages →`) and Related links.
+
+Validation: **8 phase rows**, **46 stage rows**, **0 broken internal links**, tables have a blank line before them.
+
+I also added it to the Related section in [[FDE]] so it’s reachable. I did **not** add a row to [[README]] yet (that would change the index numbering/structure you just set) — if you want, I can add it as `1.1 | FDE Syllabus |  |  |  |  |`.
+
+Nothing is committed or pushed.
+<!-- copilot-message {"tools":["write (edit): FDE/FDE Syllabus.md","@' import re, urllib.parse, os p=\"FDE/FDE Syllabus.md\" text=open(p,encoding=\"utf-8\").read() bad=[] for m in re.finditer(r'\\[([^\\]]+)\\]\\(([^)]+)\\)',text): u=urllib.parse.unquote(m.group(2)) if u.startswith((\"http\",\"#\")) or not u: continue t=os.path.normpath(os.path.join(os.path.dirname(p),u)) if not os.path.exists(t): bad.append((m.group(1),u)) print(\"broken internal links:\",len(bad)); [print(\" \",b) for b in bad] lines=text.split(\"\\n\") tbl=[] for i,l in enumerate(lines): if l.startswith(\"|\") and i\u003e0 and lines[i-1].strip() and not lines[i-1].startswith(\"|\"): tbl.append((i+1,lines[i-1][:50])) print(\"tables missing blank line before:\",len(tbl),tbl) # count stage rows stage_rows=[l for l in lines if re.match(r'^\\| P\\d+ · Stage ',l)] phase_rows=[l for l in lines if re.match(r'^\\| \\*\\*Phase \\d+:',l)] print(\"phase rows:\",len(phase_rows),\"stage rows:\",len(stage_rows)) '@ | python - (execute)","@' import re text=open(\"FDE/FDE Syllabus.md\",encoding=\"utf-8\").read() lines=text.split(\"\\n\") # debug for l in lines: if \"Stage 1 (Days\" in l: print(repr(l[:30])) print(\"match\", bool(re.match(r'^\\| P\\d+ . Stage ',l))) break stage_rows=[l for l in lines if \"· Stage\" in l and l.startswith(\"| P\")] print(\"stage rows:\",len(stage_rows)) '@ | python - (execute)","@' import re text=open(\"FDE/FDE Syllabus.md\",encoding=\"utf-8\").read() lines=text.split(\"\\n\") stage_rows=[l for l in lines if re.match(r'^\\| P\\d+\\s',l) and 'Stage' in l] print(\"stage rows:\",len(stage_rows)) '@ | python - (execute)","edit (edit): FDE/FDE.md","Move-Item -LiteralPath \"FDE\\FDE Syllabus.md\" -Destination \"FDE\\FDESyllabus.md\" -Force; \"renamed\" (execute)","@' import re, urllib.parse, os p=\"FDE/FDESyllabus.md\" text=open(p,encoding=\"utf-8\").read() bad=[] for m in re.finditer(r'\\[([^\\]]+)\\]\\(([^)]+)\\)',text): u=urllib.parse.unquote(m.group(2)) if u.startswith((\"http\",\"#\")) or not u: continue t=os.path.normpath(os.path.join(os.path.dirname(p),u)) if not os.path.exists(t): bad.append((m.group(1),u)) print(\"broken:\",len(bad),bad) print(\"stage rows:\",len([l for l in text.split('\\n') if re.match(r'^\\| P\\d+\\s',l) and 'Stage' in l])) '@ | python - (execute)"]} -->
+[Timestamp: 2026/12/15 20:59:52]
+
+**user**: create sylllabus as 
+phases -> stages-> topics->sub-topics and like this in detail after the tables as index
+<!-- copilot-message {"notes":["FDE/FDESyllabus.md"]} -->
+[Timestamp: 2026/12/15 21:07:02]
+
+**ai**: Updated [[FDE Syllabus]] with a detailed index placed **after the two tables** (before the Personalization/Related sections).
+
+### Structure added
+`## Detailed Index (Phases → Stages → Topics → Sub-topics)` with this hierarchy:
+
+- **8 phases** (`### Phase ...`) — each includes objective + graduation milestone
+- **46 stages** (`#### Stage ...`) — each includes prerequisite, core technologies, deliverable
+- **Topics** (bulleted under each stage) — grouped by theme
+- **Sub-topics** (nested bullets) — concrete items under each topic
+
+This covers all 8 phases / 46 stages from the master table, expanded into the phase → stage → topic → sub-topic format you asked for.
+
+Quick check: **8 phase sections, 46 stage sections**, Personalization/Related/footer preserved, no broken internal links. (I also removed the temporary helper script I used to append the content.)
+
+Nothing is committed or pushed.
+<!-- copilot-message {"tools":["@' $content = @\" ## Detailed Index (Phases → Stages → Topics → Sub-topics) ### Phase 1: Core Software Foundations (Weeks 1–5) **Objective:** Build clean, algorithmic, asynchronous Python code and debug unfamiliar codebases under time pressure. **Graduation milestone:** A refactored, multi-branch CLI data parser using Protocol interfaces, Factory, and Strategy patterns. #### Stage 1 — Terminal and Version Control (Days 1–4) - **Prerequisite:** None (start here) - **Core technologies:** Linux CLI, Bash, Git, GitHub - **Deliverable:** Configure a clean dev environment and push a multi-branch repo with a `.gitignore` and README. - **Topics** - Linux permissions - File modes (read/write/execute), `chmod`, `chown` - Users/groups and least-privilege habits - Bash scripting - Commands, pipes, redirects, exit codes - Small automation scripts and shell variables - SSH - Key generation, agent, config, secure remote access - Environment variables - `.env` patterns, PATH, secrets vs config - Git branching - Branch/merge/rebase basics, commit hygiene - PRs and merge conflicts - Pull request workflow, code review, conflict resolution #### Stage 2 — Core Python Programming (Weeks 1–2) - **Prerequisite:** Stage 1 - **Core technologies:** Python 3.12+, pydantic, uv - **Deliverable:** Build an asynchronous CLI file-parser that validates messy JSON records using Pydantic models. - **Topics** - Data structures - Lists, dicts, sets, tuples, comprehensions - Choosing structures by time/space needs - OOP - Classes, instances, composition, inheritance boundaries - Decorators - Function wrappers, cross-cutting concerns, reusable behavior - Async/await - Coroutines, event loop basics, async file/IO patterns - Context managers - `with`, resource lifecycle, cleanup guarantees - Type hints and validation - `typing`, Pydantic models, runtime validation of messy data - Virtual environments - `uv`/venv, dependency isolation, reproducible setup #### Stage 3 — DSA and Live Debugging (Week 3) - **Prerequisite:** Stage 2 - **Core technologies:** Python (cProfile, pdb), LeetCode - **Deliverable:** Solve 30 core DSA problems and diagnose/patch injected memory leaks and race conditions in a sample repo. - **Topics** - Data structures & algorithms - Hash maps, trees, graphs - Traversal, lookup, complexity trade-offs - Concurrency - Locks, race conditions, thread/process safety basics - Log-file forensics - Reading logs, reproducing failures, narrowing root cause - Profiling - Memory/CPU profiling with `cProfile` and runtime inspection - Debugging unfamiliar repos - `pdb`, breakpoints, hypothesis-driven debugging #### Stage 4 — Coding Principles (Week 4) - **Prerequisite:** Stage 2 - **Core technologies:** Python (abc, Protocol, typing) - **Deliverable:** Refactor your Stage 2 parser into clean, single-responsibility classes using Python Protocol interfaces. - **Topics** - SOLID - Single Responsibility, Open/Closed, Liskov, Interface Segregation, Dependency Inversion - Core principles - DRY, KISS, YAGNI - Design boundaries - Separation of Concerns, Composition over Inheritance, Law of Demeter - Python interfaces - `Protocol`, `abc`, type-driven contracts #### Stage 5 — Coding Design Patterns (Week 5) - **Prerequisite:** Stage 4 - **Core technologies:** Python (abc, dependency-injector) - **Deliverable:** Implement a pluggable storage and parser layer using Factory and Strategy patterns to switch formats. - **Topics** - Creational/selection patterns - Factory for object creation - Behavioral patterns - Strategy, Observer, State - Structural patterns - Adapter, Decorator - Application patterns - Repository, Dependency Injection - Pattern choice - When a pattern helps vs over-engineering ### Phase 2: Data Engineering & Polyglot Persistence (Weeks 6–8) **Objective:** Master relational modeling, query optimization, and matching enterprise workloads to the right database engine. **Graduation milestone:** A normalized multi-tenant PostgreSQL schema with migrations plus a polyglot database decision doc. #### Stage 6 — Relational SQL (Week 6) - **Prerequisite:** Stage 2 - **Core technologies:** SQL - **Deliverable:** Write 15 analytical SQL queries solving multi-table business reporting problems. - **Topics** - Query fundamentals - SELECT, filtering, ordering, limits - Joins - Inner/outer joins, join keys, cardinality - Aggregations - GROUP BY, HAVING, metrics - Advanced SQL - CTEs, window functions - Performance - Query plans and basic optimization #### Stage 7 — PostgreSQL Database Design (Week 7) - **Prerequisite:** Stage 6 - **Core technologies:** PostgreSQL, Alembic - **Deliverable:** Design a multi-tenant database schema with users, roles, documents, and versioned migrations. - **Topics** - Modeling - 3NF, primary/foreign keys, relationships - Indexing - B-tree/GIN indexes, access patterns - Transactions - ACID properties, isolation basics - Schema evolution - Alembic migrations, versioned schema changes #### Stage 8 — Database Types and Selection (Week 8) - **Prerequisite:** Stage 7 - **Core technologies:** PostgreSQL, MongoDB, Redis, Neo4j, ClickHouse - **Deliverable:** Write a polyglot data architecture decision doc mapping 5 enterprise workloads to optimal database engines. - **Topics** - Distributed trade-offs - CAP theorem, ACID vs BASE - Database families - Relational, Document, Key-Value, Wide-Column, Graph, Time-Series, Vector DBs - Selection criteria - Workload shape, latency, consistency, query model, ops cost ### Phase 3: Backend Engineering & Legacy Integration (Weeks 9–12) **Objective:** Construct resilient APIs backed by Unit of Work transactions and Anti-Corruption Layers for messy client ERPs. **Graduation milestone:** A production-grade FastAPI service with Swagger docs, Outbox pattern, and an XML/SFTP legacy adapter. #### Stage 9 — Software Design (LLD) (Week 9) - **Prerequisite:** Stages 4, 5, 7 - **Core technologies:** Python, UML / Mermaid - **Deliverable:** Write a Low-Level Design document and implement the Domain + Repository layer for your database. - **Topics** - Domain-Driven Design - Entities, aggregates, value boundaries - Data contracts - DTO modeling, internal vs external models - Boundaries - Clean module boundaries, dependency direction - Error handling - Custom exception hierarchies #### Stage 10 — Backend Enterprise Patterns (Week 10) - **Prerequisite:** Stages 5, 7, 9 - **Core technologies:** Python, SQLAlchemy, PostgreSQL - **Deliverable:** Implement atomic transactions using Unit of Work and an Outbox table to prevent dual-write failures. - **Topics** - Transaction patterns - Unit of Work, atomic boundaries - Query patterns - Specification pattern - Reliability patterns - Transactional Outbox, idempotency keys - Architecture patterns - CQRS, cursor vs offset pagination #### Stage 11 — RESTful Backend APIs (Week 11) - **Prerequisite:** Stages 2, 9, 10 - **Core technologies:** FastAPI, Uvicorn, Postman - **Deliverable:** Build a CRUD REST API wired cleanly to your Unit of Work layer with auto-generated Swagger docs. - **Topics** - HTTP API design - Methods, status codes, path/query params - FastAPI wiring - Dependency injection, middleware - Operational controls - Rate-limit headers, validation, error responses - Documentation - OpenAPI/Swagger docs #### Stage 12 — Legacy & Enterprise Integration (Week 12) - **Prerequisite:** Stages 5, 11 - **Core technologies:** Strawberry (GraphQL), gRPC, Paramiko, XML - **Deliverable:** Build an Anti-Corruption Layer adapter that ingests legacy XML/SFTP data into clean internal domain models. - **Topics** - Integration styles - GraphQL, gRPC, webhooks - Legacy interfaces - SOAP/XML, SFTP drops, ODBC/JDBC - Protection pattern - Anti-Corruption Layer (ACL) design ### Phase 4: Distributed Systems & Multi-Cloud Architecture (Weeks 13–20) **Objective:** Scale applications across decoupled microservices, event brokers, multi-tenant boundaries, and AWS/Azure/GCP networks. **Graduation milestone:** A Hexagonal, event-driven microservice architecture with PostgreSQL RLS and cloud-agnostic storage adapters. #### Stage 13 — Software Architecture (App HLD) (Week 13) - **Prerequisite:** Stages 5, 9, 11 - **Core technologies:** Mermaid, Eraser.io, FastAPI - **Deliverable:** Restructure your backend into Hexagonal Architecture so core domain logic has zero framework dependencies. - **Topics** - Architecture styles - Hexagonal (Ports & Adapters), Clean, Layered, Modular Monolith - Decisions - Trade-off analysis and boundaries #### Stage 14 — Distributed System Design (Week 14) - **Prerequisite:** Stages 8, 11, 13 - **Core technologies:** Nginx, HAProxy, Postgres Read Replicas - **Deliverable:** Write a capacity estimation & scaling blueprint handling 10k concurrent requests with read replicas. - **Topics** - Scaling - Horizontal vs vertical scaling - Traffic - L4/L7 load balancing - Data scaling - DB replication, sharding, consistent hashing - Reliability/perf - Backpressure, capacity math #### Stage 15 — Microservices Architecture (Week 15) - **Prerequisite:** Stages 13, 14 - **Core technologies:** FastAPI, OpenAPI, Consul / Envoy - **Deliverable:** Split an ingestion service from your core query service with independent databases and a Saga workflow. - **Topics** - Service boundaries - Bounded contexts, Database-per-Service - Discovery/routing - Service discovery - Distributed workflows - Saga pattern (orchestration vs choreography) - Migration - Strangler Fig #### Stage 16 — Event-Driven Messaging (Week 16) - **Prerequisite:** Stages 10, 15 - **Core technologies:** Apache Kafka or RabbitMQ - **Deliverable:** Connect your Transactional Outbox to Kafka/RabbitMQ to trigger asynchronous document processing events. - **Topics** - Messaging models - Pub/Sub vs queues - Broker mechanics - Consumer groups, partitions, offsets - Failure handling - Dead-letter queues, at-least-once delivery, backpressure #### Stage 17 — Enterprise System Architecture (Week 17) - **Prerequisite:** Stages 14, 15, 16 - **Core technologies:** Kong / API Gateway, VPC, Cloudflare - **Deliverable:** Design an enterprise network topology connecting a cloud backend to a client's private on-prem network. - **Topics** - Edge/control plane - API gateways, reverse proxies - Network isolation - VPC isolation, private subnets - Hybrid connectivity - VPN/PrivateLink to client on-prem ERPs - Resilience - Multi-region failover #### Stage 18 — Multi-Tenancy Design Structures (Week 18) - **Prerequisite:** Stages 7, 17 - **Core technologies:** PostgreSQL RLS, Redis - **Deliverable:** Implement PostgreSQL Row-Level Security (Pool model) with per-tenant rate quotas in your API. - **Topics** - Tenancy models - Silo (DB-per-tenant), Bridge (schema-per-tenant), Pool (shared tables + RLS) - Isolation controls - Noisy-neighbor throttling, per-tenant quotas #### Stage 19 — Primary Cloud Architecture (Week 19) - **Prerequisite:** Stages 14, 17, 18 - **Core technologies:** AWS (Well-Architected) or Azure - **Deliverable:** Design a primary cloud reference architecture contrasting serverless workers vs. containers for cost/scale. - **Topics** - Cloud foundation - Multi-account landing zones, IAM trust boundaries - Compute choices - Serverless vs containers vs VMs - Storage - Cloud storage tiers #### Stage 20 — Multi-Cloud & Portability Architecture (Week 20) - **Prerequisite:** Stages 5, 13, 19 - **Core technologies:** AWS, Azure, GCP, MinIO - **Deliverable:** Build a cloud-agnostic Object Storage & Secrets Adapter that switches between AWS S3, Azure Blob, and GCS. - **Topics** - Cross-cloud mapping - AWS vs Azure vs GCP vs OpenShift, PrivateLink parity - Portability - Isolating cloud SDKs behind adapters, MinIO/local parity ### Phase 5: Applied AI, Multimodal & Rapid Prototyping (Weeks 21–31) **Objective:** Build compound AI systems combining curated datasets, RAG, MCP tools, stateful agents, fine-tuned models, rapid 48-hour MVPs, and low-latency voice/vision UIs. **Graduation milestone:** A full-stack streaming RAG + LangGraph agent web/voice app backed by an MCP server, hybrid pgvector search, and an SME annotation workflow. #### Stage 21 — Data Ingestion and Cleaning (Week 21) - **Prerequisite:** Stages 5, 8, 16, 20 - **Core technologies:** pandas, Docling, Unstructured - **Deliverable:** Build pluggable document adapters triggered by queue events that extract text, mask PII, and store rows. - **Topics** - Parsing - PDFs/CSVs/HTML extraction - Data quality - Deduplication, normalization - Privacy - Regex/NER PII redaction - Pipelines - Idempotent batch/stream ETL #### Stage 22 — Data Labeling, Annotation & Active Learning (Week 22) - **Prerequisite:** Stage 21 - **Core technologies:** Label Studio, Argilla, Snorkel - **Deliverable:** Set up an SME annotation workflow that captures human corrections on edge-case documents into a versioned dataset. - **Topics** - Human labeling - SME annotation guidelines, inter-annotator agreement (Cohen's Kappa) - Programmatic labeling - Snorkel-style rules/weak supervision - Feedback loops - Active learning, versioned datasets #### Stage 23 — LLM APIs and Structured Outputs (Week 23) - **Prerequisite:** Stages 5, 11 - **Core technologies:** OpenAI API, Anthropic API, Instructor - **Deliverable:** Build a provider-agnostic LLM adapter that classifies tickets and returns guaranteed Pydantic JSON objects. - **Topics** - LLM fundamentals - Tokenization, context windows, temperature, system prompts - Provider abstraction - Strategy pattern for multi-LLM routing - Structured output - JSON outputs, schema-validated responses #### Stage 24 — Vector Embeddings and Search (Week 24) - **Prerequisite:** Stages 7, 8, 21, 23 - **Core technologies:** pgvector, Qdrant, Cohere Rerank - **Deliverable:** Add a vector repository adapter in pgvector to run hybrid dense + keyword search with citations. - **Topics** - Embeddings - Dense embeddings, semantic chunking - Retrieval - Cosine similarity, HNSW indexing, BM25 keyword search - Quality - Reranking, citations #### Stage 25 — Tool Calling and MCP Servers (Week 25) - **Prerequisite:** Stages 11, 23 - **Core technologies:** MCP Python SDK, JSON-RPC - **Deliverable:** Build a local MCP server exposing your domain services as callable tools for an LLM. - **Topics** - Tool calling - JSON schema function calling, safe read/write tool execution - MCP - Model Context Protocol server architecture, resources/tools exposure #### Stage 26 — Stateful Agent Workflows (Weeks 26–27) - **Prerequisite:** Stages 24, 25 - **Core technologies:** LangGraph - **Deliverable:** Build a multi-step agent using the State pattern that searches docs, calls SQL tools, and pauses for approval. - **Topics** - Agent control flow - Directed cyclic graphs, state machines, conditional routing - Reliability - Reflection loops, human-in-the-loop interrupts - Tool use - Search, SQL/tool execution, approval pauses #### Stage 27 — AI Architecture (System-Level) (Week 28) - **Prerequisite:** Stages 20, 24, 26 - **Core technologies:** Mermaid, LangGraph, Neo4j (GraphRAG) - **Deliverable:** Draft an AI Architecture Decision Record (ADR) comparing single-agent RAG vs. multi-agent supervisor routing. - **Topics** - Architecture choices - RAG vs Fine-Tuning vs Long-Context matrix - Multi-agent patterns - Supervisor/swarm topologies - Knowledge structures - GraphRAG, memory hierarchies #### Stage 28 — Fine-Tuning & Model Customization (Week 29) - **Prerequisite:** Stages 22, 23, 27 - **Core technologies:** Hugging Face PEFT, Unsloth, OpenAI Fine-Tuning - **Deliverable:** Fine-tune a small open-weights model (e.g., Llama/Qwen) on your Stage 22 annotated dataset and benchmark vs. base. - **Topics** - Adaptation methods - LoRA / QLoRA parameter-efficient fine-tuning, DPO alignment - Data - Synthetic dataset curation, training data quality - Decision - When RAG hits a ceiling vs fine-tune #### Stage 29 — Zero-to-One Rapid Prototyping Sprints (Week 30) - **Prerequisite:** Stages 23, 26 - **Core technologies:** Cursor, Claude Code, SQLite, FastAPI - **Deliverable:** Complete a timed 48-hour hackathon sprint delivering a working end-to-end POC from a raw client sample dataset. - **Topics** - Scoping - Time-boxed 48-hour MVP scoping, ruthless scope cutting - Build strategy - Mocking vs building, thin end-to-end slice - Spec-driven coding - `intent.md`, `CLAUDE.md`, clear acceptance criteria #### Stage 30 — Interactive Frontend UI (Week 31) - **Prerequisite:** Stages 11, 26, 29 - **Core technologies:** Streamlit or React + TypeScript - **Deliverable:** Build a web interface that streams agent reasoning steps in real time and links to cited chunks. - **Topics** - Streaming UX - Server-Sent Events (SSE) token streaming - Chat product - Chat state management, citations, markdown/table rendering #### Stage 31 — Real-Time Multimodal & Voice AI (Week 32) - **Prerequisite:** Stages 23, 30 - **Core technologies:** LiveKit / Pipecat, Deepgram, WebSockets - **Deliverable:** Build a sub-500ms real-time voice/vision assistant that answers queries over your knowledge base with interruption handling. - **Topics** - Real-time transport - Low-latency WebSockets / WebRTC - Voice pipeline - Streaming STT, TTS, barge-in interruption - Multimodal - Vision parsing, grounded responses ### Phase 6: Verification, Resilience & Adversarial Security (Weeks 32–36) **Objective:** Harden prototypes into compliant, fault-tolerant enterprise software with automated CI evals, KMS PII vaults, document ACLs, and adversarial red-team defenses. **Graduation milestone:** A 50-question RAGAS eval suite, Redis semantic cache, KMS PII vault, role-filtered vector retrieval, and a passing LLM red-team audit. #### Stage 32 — Automated Testing and Evals (Week 33) - **Prerequisite:** Stages 9, 22, 24, 26 - **Core technologies:** Pytest, Testcontainers, RAGAS, LangSmith - **Deliverable:** Create a 50-question golden test suite that fails CI if retrieval recall or faithfulness drops. - **Topics** - Software tests - Unit/integration tests, Testcontainers - AI evals - Golden Q&A datasets, RAG faithfulness/recall metrics, LLM-as-a-Judge - CI gating - Eval thresholds and regression detection #### Stage 33 — Caching and Fault Tolerance (Week 34) - **Prerequisite:** Stages 10, 14, 27 - **Core technologies:** Redis, Tenacity - **Deliverable:** Wrap your LLM adapter with a Redis semantic cache Decorator and circuit-breaker fallback routing. - **Topics** - Caching - Cache-aside, write-through, semantic caching - Resilience - Rate limiting, exponential backoff retries, circuit breakers #### Stage 34 — Data Governance & Compliance (Week 35) - **Prerequisite:** Stages 18, 20, 21 - **Core technologies:** AWS KMS, Azure Key Vault, Presidio - **Deliverable:** Implement a cloud-portable PII scrubbing vault and immutable audit log before prompts leave private networks. - **Topics** - Encryption - Envelope encryption across clouds (KMS/Key Vault/Cloud KMS) - Privacy - PII vaults, scrubbing, Zero-Data-Retention (ZDR) - Auditability - Immutable audit trails #### Stage 35 — Authentication and RBAC (Week 36) - **Prerequisite:** Stages 7, 20, 24, 34 - **Core technologies:** OAuth2, JWT, NeMo Guardrails - **Deliverable:** Enforce metadata filtering in pgvector so users only retrieve documents matching their department role. - **Topics** - Identity - OAuth2/JWT tokens, cross-cloud identity federation (Entra ID / IAM Identity Center / Okta) - Authorization - Document-level ACLs, role-filtered retrieval - Guardrails - Policy enforcement, safe access boundaries #### Stage 36 — AI Red-Teaming & Adversarial Security (Week 37) - **Prerequisite:** Stages 32, 35 - **Core technologies:** Garak, PyRIT, Promptfoo - **Deliverable:** Run an automated red-team suite against your agent to block indirect prompt injections and cross-tenant leaks. - **Topics** - Attack simulation - Automated jailbreak probes, indirect prompt injection via poisoned RAG docs - Agent risks - Tool-call privilege escalation, cross-tenant leaks - Standards - OWASP Top 10 for LLMs ### Phase 7: Cloud-Native Deployment, Rollouts & FinOps (Weeks 37–43) **Objective:** Deploy, shadow-test, scale, govern token costs, and trace distributed AI workloads across Kubernetes and multi-cloud endpoints. **Graduation milestone:** A Terraform + Helm deployed stack running a LiteLLM multi-cloud gateway, shadow mode flags, and OTel traces. #### Stage 37 — Docker Containerization (Week 38) - **Prerequisite:** Stages 1, 15, 33 - **Core technologies:** Docker, Docker Compose - **Deliverable:** Package microservices, Postgres (pgvector), Redis, Kafka, and UI into one `docker-compose up` stack. - **Topics** - Images - Multi-stage Dockerfiles - Runtime - Container networking, volumes, healthchecks - Local orchestration - Multi-service Docker Compose #### Stage 38 — Multi-Cloud Kubernetes (Week 39) - **Prerequisite:** Stages 20, 37 - **Core technologies:** Kubernetes, Helm - **Deliverable:** Write portable Helm charts and deploy your multi-service stack onto Kubernetes with HPA autoscaling. - **Topics** - Core objects - Pods, Deployments, Services, Ingress, ConfigMaps/Secrets - Scaling - HPA autoscaling - Packaging - Helm charts across EKS, AKS, GKE, OpenShift #### Stage 39 — Multi-Cloud IaC and CI/CD (Week 40) - **Prerequisite:** Stages 20, 32, 38 - **Core technologies:** Terraform / OpenTofu, GitHub Actions - **Deliverable:** Write modular Terraform scripts (for AWS/Azure/GCP) and a GitHub Actions workflow running Pytest/RAGAS. - **Topics** - IaC - Multi-provider Terraform/OpenTofu modules - Identity - Workload identity federation (OIDC) - Pipelines - Automated test/deploy workflows #### Stage 40 — Shadow Mode & Progressive Rollouts (Week 41) - **Prerequisite:** Stages 32, 39 - **Core technologies:** LaunchDarkly / Unleash, Argo Rollouts - **Deliverable:** Configure a shadow-mode traffic splitter that logs AI vs. human responses silently before enabling user rollout. - **Topics** - Safe rollout - Shadow deployments, feature flags, canary traffic splitting - Validation - UAT playbooks, silent comparison before enablement #### Stage 41 — Multi-Cloud AI Deployment Structures (Week 42) - **Prerequisite:** Stages 20, 27, 39 - **Core technologies:** Bedrock, Azure OpenAI, Vertex AI, vLLM, LiteLLM - **Deliverable:** Deploy an AI Gateway (LiteLLM) routing seamlessly across Bedrock, Azure OpenAI, and Vertex AI with failover. - **Topics** - Managed AI endpoints - Private VPC Endpoints (Bedrock vs Azure AI Foundry vs Vertex AI) - Self-hosted inference - vLLM, GPU serving, hybrid/air-gapped patterns - Gateway - LiteLLM routing and failover #### Stage 42 — AI FinOps & Unit Economics (Week 43) - **Prerequisite:** Stages 33, 41 - **Core technologies:** LiteLLM, Redis, SQL - **Deliverable:** Configure model cascading so simple queries route to a lightweight model, cutting simulated token spend by 60%. - **Topics** - Cost controls - Model cascading (small-to-frontier routing), prompt prefix caching, Batch APIs - Measurement - Cross-cloud cost-per-resolution tracking #### Stage 43 — Production Observability (Week 44) - **Prerequisite:** Stages 15, 26, 41 - **Core technologies:** OpenTelemetry, Grafana, Prometheus - **Deliverable:** Instrument end-to-end OTel traces across API Gateway, Kafka, vector DB, and multi-cloud LLMs. - **Topics** - Tracing - Vendor-neutral distributed tracing across clouds and microservices - Operations - Latency bottlenecks, token cost dashboards, alerts ### Phase 8: FDE Client Execution, Communication & Productization (Weeks 44–46) **Objective:** Lead client discovery, manage executive expectations and user adoption, hand over live systems, and generalize field patterns into core product features. **Graduation milestone:** A complete FDE engagement package: discovery brief, multi-cloud diagram, executive pitch deck, ops runbook, and product RFC. #### Stage 44 — FDE Customer Discovery & Scoping (Week 45) - **Prerequisite:** Stages 1–43 - **Core technologies:** Miro, Notion, Claude Code, ADRs - **Deliverable:** Write a complete FDE discovery package: client problem brief, SLA targets, and multi-cloud architecture blueprint. - **Topics** - Discovery - Translating vague client pain points into KPIs/SLAs, ROI modeling - Technical mapping - Multi-cloud & legacy ERP mapping - Spec-driven execution - `intent.md`, architecture blueprint, ADRs #### Stage 45 — Executive Storytelling & Change Management (Week 46) - **Prerequisite:** Stage 44 - **Core technologies:** Slide Decks, Live Demo Scripts - **Deliverable:** Deliver a recorded 10-minute executive pitch translating technical architecture into business ROI and adoption steps. - **Topics** - Executive communication - Framing trade-offs for C-suite/VPs - Adoption - Overcoming end-user resistance to AI tools - Scope control - Pushing back on scope creep diplomatically #### Stage 46 — Handover & Core Productization (Week 47) - **Prerequisite:** Stages 44, 45 - **Core technologies:** Confluence, Swagger, Engineering RFCs - **Deliverable:** Deliver an ops runbook plus a Productization RFC extracting your custom client connector into a reusable core feature. - **Topics** - Handover - Operational runbooks, client team training - Productization - Generalizing one-off field hacks into reusable platform modules - Core R&D - Writing productization RFCs \"@ Set-Content -Path (Join-Path $env:TEMP 'fde_syllabus_detail.md') -Value $content -Encoding UTF8 \"ok\" '@ | python -c \"pass\" 2\u003e$null; powershell -NoProfile -Command \"@' `$content = @' ## Detailed Index (Phases → Stages → Topics → Sub-topics) '@ '@\" 2\u003e$null | Out-Null; \"skip\" (execute)","edit (edit): FDE/FDESyllabus.md","@' import sys path='FDE/FDESyllabus.md' text=open(path,encoding='utf-8').read() marker='## Personalization prompt' assert marker in text before=text.split(marker)[0] detail = r\"\"\" ## Detailed Index (Phases → Stages → Topics → Sub-topics) ### Phase 1: Core Software Foundations (Weeks 1–5) **Objective:** Build clean, algorithmic, asynchronous Python code and debug unfamiliar codebases under time pressure. **Graduation milestone:** A refactored, multi-branch CLI data parser using Protocol interfaces, Factory, and Strategy patterns. #### Stage 1 — Terminal and Version Control (Days 1–4) - **Prerequisite:** None (start here) - **Core technologies:** Linux CLI, Bash, Git, GitHub - **Deliverable:** Configure a clean dev environment and push a multi-branch repo with a `.gitignore` and README. - **Topics** - Linux permissions - File modes (read/write/execute), `chmod`, `chown` - Users/groups and least-privilege habits - Bash scripting - Commands, pipes, redirects, exit codes - Small automation scripts and shell variables - SSH - Key generation, agent, config, secure remote access - Environment variables - `.env` patterns, PATH, secrets vs config - Git branching - Branch/merge/rebase basics, commit hygiene - PRs and merge conflicts - Pull request workflow, code review, conflict resolution #### Stage 2 — Core Python Programming (Weeks 1–2) - **Prerequisite:** Stage 1 - **Core technologies:** Python 3.12+, pydantic, uv - **Deliverable:** Build an asynchronous CLI file-parser that validates messy JSON records using Pydantic models. - **Topics** - Data structures - Lists, dicts, sets, tuples, comprehensions - Choosing structures by time/space needs - OOP - Classes, instances, composition, inheritance boundaries - Decorators - Function wrappers, cross-cutting concerns, reusable behavior - Async/await - Coroutines, event loop basics, async file/IO patterns - Context managers - `with`, resource lifecycle, cleanup guarantees - Type hints and validation - `typing`, Pydantic models, runtime validation of messy data - Virtual environments - `uv`/venv, dependency isolation, reproducible setup #### Stage 3 — DSA and Live Debugging (Week 3) - **Prerequisite:** Stage 2 - **Core technologies:** Python (cProfile, pdb), LeetCode - **Deliverable:** Solve 30 core DSA problems and diagnose/patch injected memory leaks and race conditions in a sample repo. - **Topics** - Data structures & algorithms - Hash maps, trees, graphs - Traversal, lookup, complexity trade-offs - Concurrency - Locks, race conditions, thread/process safety basics - Log-file forensics - Reading logs, reproducing failures, narrowing root cause - Profiling - Memory/CPU profiling with `cProfile` and runtime inspection - Debugging unfamiliar repos - `pdb`, breakpoints, hypothesis-driven debugging #### Stage 4 — Coding Principles (Week 4) - **Prerequisite:** Stage 2 - **Core technologies:** Python (abc, Protocol, typing) - **Deliverable:** Refactor your Stage 2 parser into clean, single-responsibility classes using Python Protocol interfaces. - **Topics** - SOLID - Single Responsibility, Open/Closed, Liskov, Interface Segregation, Dependency Inversion - Core principles - DRY, KISS, YAGNI - Design boundaries - Separation of Concerns, Composition over Inheritance, Law of Demeter - Python interfaces - `Protocol`, `abc`, type-driven contracts #### Stage 5 — Coding Design Patterns (Week 5) - **Prerequisite:** Stage 4 - **Core technologies:** Python (abc, dependency-injector) - **Deliverable:** Implement a pluggable storage and parser layer using Factory and Strategy patterns to switch formats. - **Topics** - Creational/selection patterns - Factory for object creation - Behavioral patterns - Strategy, Observer, State - Structural patterns - Adapter, Decorator - Application patterns - Repository, Dependency Injection - Pattern choice - When a pattern helps vs over-engineering ### Phase 2: Data Engineering & Polyglot Persistence (Weeks 6–8) **Objective:** Master relational modeling, query optimization, and matching enterprise workloads to the right database engine. **Graduation milestone:** A normalized multi-tenant PostgreSQL schema with migrations plus a polyglot database decision doc. #### Stage 6 — Relational SQL (Week 6) - **Prerequisite:** Stage 2 - **Core technologies:** SQL - **Deliverable:** Write 15 analytical SQL queries solving multi-table business reporting problems. - **Topics** - Query fundamentals - SELECT, filtering, ordering, limits - Joins - Inner/outer joins, join keys, cardinality - Aggregations - GROUP BY, HAVING, metrics - Advanced SQL - CTEs, window functions - Performance - Query plans and basic optimization #### Stage 7 — PostgreSQL Database Design (Week 7) - **Prerequisite:** Stage 6 - **Core technologies:** PostgreSQL, Alembic - **Deliverable:** Design a multi-tenant database schema with users, roles, documents, and versioned migrations. - **Topics** - Modeling - 3NF, primary/foreign keys, relationships - Indexing - B-tree/GIN indexes, access patterns - Transactions - ACID properties, isolation basics - Schema evolution - Alembic migrations, versioned schema changes #### Stage 8 — Database Types and Selection (Week 8) - **Prerequisite:** Stage 7 - **Core technologies:** PostgreSQL, MongoDB, Redis, Neo4j, ClickHouse - **Deliverable:** Write a polyglot data architecture decision doc mapping 5 enterprise workloads to optimal database engines. - **Topics** - Distributed trade-offs - CAP theorem, ACID vs BASE - Database families - Relational, Document, Key-Value, Wide-Column, Graph, Time-Series, Vector DBs - Selection criteria - Workload shape, latency, consistency, query model, ops cost ### Phase 3: Backend Engineering & Legacy Integration (Weeks 9–12) **Objective:** Construct resilient APIs backed by Unit of Work transactions and Anti-Corruption Layers for messy client ERPs. **Graduation milestone:** A production-grade FastAPI service with Swagger docs, Outbox pattern, and an XML/SFTP legacy adapter. #### Stage 9 — Software Design (LLD) (Week 9) - **Prerequisite:** Stages 4, 5, 7 - **Core technologies:** Python, UML / Mermaid - **Deliverable:** Write a Low-Level Design document and implement the Domain + Repository layer for your database. - **Topics** - Domain-Driven Design - Entities, aggregates, value boundaries - Data contracts - DTO modeling, internal vs external models - Boundaries - Clean module boundaries, dependency direction - Error handling - Custom exception hierarchies #### Stage 10 — Backend Enterprise Patterns (Week 10) - **Prerequisite:** Stages 5, 7, 9 - **Core technologies:** Python, SQLAlchemy, PostgreSQL - **Deliverable:** Implement atomic transactions using Unit of Work and an Outbox table to prevent dual-write failures. - **Topics** - Transaction patterns - Unit of Work, atomic boundaries - Query patterns - Specification pattern - Reliability patterns - Transactional Outbox, idempotency keys - Architecture patterns - CQRS, cursor vs offset pagination #### Stage 11 — RESTful Backend APIs (Week 11) - **Prerequisite:** Stages 2, 9, 10 - **Core technologies:** FastAPI, Uvicorn, Postman - **Deliverable:** Build a CRUD REST API wired cleanly to your Unit of Work layer with auto-generated Swagger docs. - **Topics** - HTTP API design - Methods, status codes, path/query params - FastAPI wiring - Dependency injection, middleware - Operational controls - Rate-limit headers, validation, error responses - Documentation - OpenAPI/Swagger docs #### Stage 12 — Legacy & Enterprise Integration (Week 12) - **Prerequisite:** Stages 5, 11 - **Core technologies:** Strawberry (GraphQL), gRPC, Paramiko, XML - **Deliverable:** Build an Anti-Corruption Layer adapter that ingests legacy XML/SFTP data into clean internal domain models. - **Topics** - Integration styles - GraphQL, gRPC, webhooks - Legacy interfaces - SOAP/XML, SFTP drops, ODBC/JDBC - Protection pattern - Anti-Corruption Layer (ACL) design ### Phase 4: Distributed Systems & Multi-Cloud Architecture (Weeks 13–20) **Objective:** Scale applications across decoupled microservices, event brokers, multi-tenant boundaries, and AWS/Azure/GCP networks. **Graduation milestone:** A Hexagonal, event-driven microservice architecture with PostgreSQL RLS and cloud-agnostic storage adapters. #### Stage 13 — Software Architecture (App HLD) (Week 13) - **Prerequisite:** Stages 5, 9, 11 - **Core technologies:** Mermaid, Eraser.io, FastAPI - **Deliverable:** Restructure your backend into Hexagonal Architecture so core domain logic has zero framework dependencies. - **Topics** - Architecture styles - Hexagonal (Ports & Adapters), Clean, Layered, Modular Monolith - Decisions - Trade-off analysis and boundaries #### Stage 14 — Distributed System Design (Week 14) - **Prerequisite:** Stages 8, 11, 13 - **Core technologies:** Nginx, HAProxy, Postgres Read Replicas - **Deliverable:** Write a capacity estimation & scaling blueprint handling 10k concurrent requests with read replicas. - **Topics** - Scaling - Horizontal vs vertical scaling - Traffic - L4/L7 load balancing - Data scaling - DB replication, sharding, consistent hashing - Reliability/perf - Backpressure, capacity math #### Stage 15 — Microservices Architecture (Week 15) - **Prerequisite:** Stages 13, 14 - **Core technologies:** FastAPI, OpenAPI, Consul / Envoy - **Deliverable:** Split an ingestion service from your core query service with independent databases and a Saga workflow. - **Topics** - Service boundaries - Bounded contexts, Database-per-Service - Discovery/routing - Service discovery - Distributed workflows - Saga pattern (orchestration vs choreography) - Migration - Strangler Fig #### Stage 16 — Event-Driven Messaging (Week 16) - **Prerequisite:** Stages 10, 15 - **Core technologies:** Apache Kafka or RabbitMQ - **Deliverable:** Connect your Transactional Outbox to Kafka/RabbitMQ to trigger asynchronous document processing events. - **Topics** - Messaging models - Pub/Sub vs queues - Broker mechanics - Consumer groups, partitions, offsets - Failure handling - Dead-letter queues, at-least-once delivery, backpressure #### Stage 17 — Enterprise System Architecture (Week 17) - **Prerequisite:** Stages 14, 15, 16 - **Core technologies:** Kong / API Gateway, VPC, Cloudflare - **Deliverable:** Design an enterprise network topology connecting a cloud backend to a client's private on-prem network. - **Topics** - Edge/control plane - API gateways, reverse proxies - Network isolation - VPC isolation, private subnets - Hybrid connectivity - VPN/PrivateLink to client on-prem ERPs - Resilience - Multi-region failover #### Stage 18 — Multi-Tenancy Design Structures (Week 18) - **Prerequisite:** Stages 7, 17 - **Core technologies:** PostgreSQL RLS, Redis - **Deliverable:** Implement PostgreSQL Row-Level Security (Pool model) with per-tenant rate quotas in your API. - **Topics** - Tenancy models - Silo (DB-per-tenant), Bridge (schema-per-tenant), Pool (shared tables + RLS) - Isolation controls - Noisy-neighbor throttling, per-tenant quotas #### Stage 19 — Primary Cloud Architecture (Week 19) - **Prerequisite:** Stages 14, 17, 18 - **Core technologies:** AWS (Well-Architected) or Azure - **Deliverable:** Design a primary cloud reference architecture contrasting serverless workers vs. containers for cost/scale. - **Topics** - Cloud foundation - Multi-account landing zones, IAM trust boundaries - Compute choices - Serverless vs containers vs VMs - Storage - Cloud storage tiers #### Stage 20 — Multi-Cloud & Portability Architecture (Week 20) - **Prerequisite:** Stages 5, 13, 19 - **Core technologies:** AWS, Azure, GCP, MinIO - **Deliverable:** Build a cloud-agnostic Object Storage & Secrets Adapter that switches between AWS S3, Azure Blob, and GCS. - **Topics** - Cross-cloud mapping - AWS vs Azure vs GCP vs OpenShift, PrivateLink parity - Portability - Isolating cloud SDKs behind adapters, MinIO/local parity ### Phase 5: Applied AI, Multimodal & Rapid Prototyping (Weeks 21–31) **Objective:** Build compound AI systems combining curated datasets, RAG, MCP tools, stateful agents, fine-tuned models, rapid 48-hour MVPs, and low-latency voice/vision UIs. **Graduation milestone:** A full-stack streaming RAG + LangGraph agent web/voice app backed by an MCP server, hybrid pgvector search, and an SME annotation workflow. #### Stage 21 — Data Ingestion and Cleaning (Week 21) - **Prerequisite:** Stages 5, 8, 16, 20 - **Core technologies:** pandas, Docling, Unstructured - **Deliverable:** Build pluggable document adapters triggered by queue events that extract text, mask PII, and store rows. - **Topics** - Parsing - PDFs/CSVs/HTML extraction - Data quality - Deduplication, normalization - Privacy - Regex/NER PII redaction - Pipelines - Idempotent batch/stream ETL #### Stage 22 — Data Labeling, Annotation & Active Learning (Week 22) - **Prerequisite:** Stage 21 - **Core technologies:** Label Studio, Argilla, Snorkel - **Deliverable:** Set up an SME annotation workflow that captures human corrections on edge-case documents into a versioned dataset. - **Topics** - Human labeling - SME annotation guidelines, inter-annotator agreement (Cohen's Kappa) - Programmatic labeling - Snorkel-style rules/weak supervision - Feedback loops - Active learning, versioned datasets #### Stage 23 — LLM APIs and Structured Outputs (Week 23) - **Prerequisite:** Stages 5, 11 - **Core technologies:** OpenAI API, Anthropic API, Instructor - **Deliverable:** Build a provider-agnostic LLM adapter that classifies tickets and returns guaranteed Pydantic JSON objects. - **Topics** - LLM fundamentals - Tokenization, context windows, temperature, system prompts - Provider abstraction - Strategy pattern for multi-LLM routing - Structured output - JSON outputs, schema-validated responses #### Stage 24 — Vector Embeddings and Search (Week 24) - **Prerequisite:** Stages 7, 8, 21, 23 - **Core technologies:** pgvector, Qdrant, Cohere Rerank - **Deliverable:** Add a vector repository adapter in pgvector to run hybrid dense + keyword search with citations. - **Topics** - Embeddings - Dense embeddings, semantic chunking - Retrieval - Cosine similarity, HNSW indexing, BM25 keyword search - Quality - Reranking, citations #### Stage 25 — Tool Calling and MCP Servers (Week 25) - **Prerequisite:** Stages 11, 23 - **Core technologies:** MCP Python SDK, JSON-RPC - **Deliverable:** Build a local MCP server exposing your domain services as callable tools for an LLM. - **Topics** - Tool calling - JSON schema function calling, safe read/write tool execution - MCP - Model Context Protocol server architecture, resources/tools exposure #### Stage 26 — Stateful Agent Workflows (Weeks 26–27) - **Prerequisite:** Stages 24, 25 - **Core technologies:** LangGraph - **Deliverable:** Build a multi-step agent using the State pattern that searches docs, calls SQL tools, and pauses for approval. - **Topics** - Agent control flow - Directed cyclic graphs, state machines, conditional routing - Reliability - Reflection loops, human-in-the-loop interrupts - Tool use - Search, SQL/tool execution, approval pauses #### Stage 27 — AI Architecture (System-Level) (Week 28) - **Prerequisite:** Stages 20, 24, 26 - **Core technologies:** Mermaid, LangGraph, Neo4j (GraphRAG) - **Deliverable:** Draft an AI Architecture Decision Record (ADR) comparing single-agent RAG vs. multi-agent supervisor routing. - **Topics** - Architecture choices - RAG vs Fine-Tuning vs Long-Context matrix - Multi-agent patterns - Supervisor/swarm topologies - Knowledge structures - GraphRAG, memory hierarchies #### Stage 28 — Fine-Tuning & Model Customization (Week 29) - **Prerequisite:** Stages 22, 23, 27 - **Core technologies:** Hugging Face PEFT, Unsloth, OpenAI Fine-Tuning - **Deliverable:** Fine-tune a small open-weights model (e.g., Llama/Qwen) on your Stage 22 annotated dataset and benchmark vs. base. - **Topics** - Adaptation methods - LoRA / QLoRA parameter-efficient fine-tuning, DPO alignment - Data - Synthetic dataset curation, training data quality - Decision - When RAG hits a ceiling vs fine-tune #### Stage 29 — Zero-to-One Rapid Prototyping Sprints (Week 30) - **Prerequisite:** Stages 23, 26 - **Core technologies:** Cursor, Claude Code, SQLite, FastAPI - **Deliverable:** Complete a timed 48-hour hackathon sprint delivering a working end-to-end POC from a raw client sample dataset. - **Topics** - Scoping - Time-boxed 48-hour MVP scoping, ruthless scope cutting - Build strategy - Mocking vs building, thin end-to-end slice - Spec-driven coding - `intent.md`, `CLAUDE.md`, clear acceptance criteria #### Stage 30 — Interactive Frontend UI (Week 31) - **Prerequisite:** Stages 11, 26, 29 - **Core technologies:** Streamlit or React + TypeScript - **Deliverable:** Build a web interface that streams agent reasoning steps in real time and links to cited chunks. - **Topics** - Streaming UX - Server-Sent Events (SSE) token streaming - Chat product - Chat state management, citations, markdown/table rendering #### Stage 31 — Real-Time Multimodal & Voice AI (Week 32) - **Prerequisite:** Stages 23, 30 - **Core technologies:** LiveKit / Pipecat, Deepgram, WebSockets - **Deliverable:** Build a sub-500ms real-time voice/vision assistant that answers queries over your knowledge base with interruption handling. - **Topics** - Real-time transport - Low-latency WebSockets / WebRTC - Voice pipeline - Streaming STT, TTS, barge-in interruption - Multimodal - Vision parsing, grounded responses ### Phase 6: Verification, Resilience & Adversarial Security (Weeks 32–36) **Objective:** Harden prototypes into compliant, fault-tolerant enterprise software with automated CI evals, KMS PII vaults, document ACLs, and adversarial red-team defenses. **Graduation milestone:** A 50-question RAGAS eval suite, Redis semantic cache, KMS PII vault, role-filtered vector retrieval, and a passing LLM red-team audit. #### Stage 32 — Automated Testing and Evals (Week 33) - **Prerequisite:** Stages 9, 22, 24, 26 - **Core technologies:** Pytest, Testcontainers, RAGAS, LangSmith - **Deliverable:** Create a 50-question golden test suite that fails CI if retrieval recall or faithfulness drops. - **Topics** - Software tests - Unit/integration tests, Testcontainers - AI evals - Golden Q&A datasets, RAG faithfulness/recall metrics, LLM-as-a-Judge - CI gating - Eval thresholds and regression detection #### Stage 33 — Caching and Fault Tolerance (Week 34) - **Prerequisite:** Stages 10, 14, 27 - **Core technologies:** Redis, Tenacity - **Deliverable:** Wrap your LLM adapter with a Redis semantic cache Decorator and circuit-breaker fallback routing. - **Topics** - Caching - Cache-aside, write-through, semantic caching - Resilience - Rate limiting, exponential backoff retries, circuit breakers #### Stage 34 — Data Governance & Compliance (Week 35) - **Prerequisite:** Stages 18, 20, 21 - **Core technologies:** AWS KMS, Azure Key Vault, Presidio - **Deliverable:** Implement a cloud-portable PII scrubbing vault and immutable audit log before prompts leave private networks. - **Topics** - Encryption - Envelope encryption across clouds (KMS/Key Vault/Cloud KMS) - Privacy - PII vaults, scrubbing, Zero-Data-Retention (ZDR) - Auditability - Immutable audit trails #### Stage 35 — Authentication and RBAC (Week 36) - **Prerequisite:** Stages 7, 20, 24, 34 - **Core technologies:** OAuth2, JWT, NeMo Guardrails - **Deliverable:** Enforce metadata filtering in pgvector so users only retrieve documents matching their department role. - **Topics** - Identity - OAuth2/JWT tokens, cross-cloud identity federation (Entra ID / IAM Identity Center / Okta) - Authorization - Document-level ACLs, role-filtered retrieval - Guardrails - Policy enforcement, safe access boundaries #### Stage 36 — AI Red-Teaming & Adversarial Security (Week 37) - **Prerequisite:** Stages 32, 35 - **Core technologies:** Garak, PyRIT, Promptfoo - **Deliverable:** Run an automated red-team suite against your agent to block indirect prompt injections and cross-tenant leaks. - **Topics** - Attack simulation - Automated jailbreak probes, indirect prompt injection via poisoned RAG docs - Agent risks - Tool-call privilege escalation, cross-tenant leaks - Standards - OWASP Top 10 for LLMs ### Phase 7: Cloud-Native Deployment, Rollouts & FinOps (Weeks 37–43) **Objective:** Deploy, shadow-test, scale, govern token costs, and trace distributed AI workloads across Kubernetes and multi-cloud endpoints. **Graduation milestone:** A Terraform + Helm deployed stack running a LiteLLM multi-cloud gateway, shadow mode flags, and OTel traces. #### Stage 37 — Docker Containerization (Week 38) - **Prerequisite:** Stages 1, 15, 33 - **Core technologies:** Docker, Docker Compose - **Deliverable:** Package microservices, Postgres (pgvector), Redis, Kafka, and UI into one `docker-compose up` stack. - **Topics** - Images - Multi-stage Dockerfiles - Runtime - Container networking, volumes, healthchecks - Local orchestration - Multi-service Docker Compose #### Stage 38 — Multi-Cloud Kubernetes (Week 39) - **Prerequisite:** Stages 20, 37 - **Core technologies:** Kubernetes, Helm - **Deliverable:** Write portable Helm charts and deploy your multi-service stack onto Kubernetes with HPA autoscaling. - **Topics** - Core objects - Pods, Deployments, Services, Ingress, ConfigMaps/Secrets - Scaling - HPA autoscaling - Packaging - Helm charts across EKS, AKS, GKE, OpenShift #### Stage 39 — Multi-Cloud IaC and CI/CD (Week 40) - **Prerequisite:** Stages 20, 32, 38 - **Core technologies:** Terraform / OpenTofu, GitHub Actions - **Deliverable:** Write modular Terraform scripts (for AWS/Azure/GCP) and a GitHub Actions workflow running Pytest/RAGAS. - **Topics** - IaC - Multi-provider Terraform/OpenTofu modules - Identity - Workload identity federation (OIDC) - Pipelines - Automated test/deploy workflows #### Stage 40 — Shadow Mode & Progressive Rollouts (Week 41) - **Prerequisite:** Stages 32, 39 - **Core technologies:** LaunchDarkly / Unleash, Argo Rollouts - **Deliverable:** Configure a shadow-mode traffic splitter that logs AI vs. human responses silently before enabling user rollout. - **Topics** - Safe rollout - Shadow deployments, feature flags, canary traffic splitting - Validation - UAT playbooks, silent comparison before enablement #### Stage 41 — Multi-Cloud AI Deployment Structures (Week 42) - **Prerequisite:** Stages 20, 27, 39 - **Core technologies:** Bedrock, Azure OpenAI, Vertex AI, vLLM, LiteLLM - **Deliverable:** Deploy an AI Gateway (LiteLLM) routing seamlessly across Bedrock, Azure OpenAI, and Vertex AI with failover. - **Topics** - Managed AI endpoints - Private VPC Endpoints (Bedrock vs Azure AI Foundry vs Vertex AI) - Self-hosted inference - vLLM, GPU serving, hybrid/air-gapped patterns - Gateway - LiteLLM routing and failover #### Stage 42 — AI FinOps & Unit Economics (Week 43) - **Prerequisite:** Stages 33, 41 - **Core technologies:** LiteLLM, Redis, SQL - **Deliverable:** Configure model cascading so simple queries route to a lightweight model, cutting simulated token spend by 60%. - **Topics** - Cost controls - Model cascading (small-to-frontier routing), prompt prefix caching, Batch APIs - Measurement - Cross-cloud cost-per-resolution tracking #### Stage 43 — Production Observability (Week 44) - **Prerequisite:** Stages 15, 26, 41 - **Core technologies:** OpenTelemetry, Grafana, Prometheus - **Deliverable:** Instrument end-to-end OTel traces across API Gateway, Kafka, vector DB, and multi-cloud LLMs. - **Topics** - Tracing - Vendor-neutral distributed tracing across clouds and microservices - Operations - Latency bottlenecks, token cost dashboards, alerts ### Phase 8: FDE Client Execution, Communication & Productization (Weeks 44–46) **Objective:** Lead client discovery, manage executive expectations and user adoption, hand over live systems, and generalize field patterns into core product features. **Graduation milestone:** A complete FDE engagement package: discovery brief, multi-cloud diagram, executive pitch deck, ops runbook, and product RFC. #### Stage 44 — FDE Customer Discovery & Scoping (Week 45) - **Prerequisite:** Stages 1–43 - **Core technologies:** Miro, Notion, Claude Code, ADRs - **Deliverable:** Write a complete FDE discovery package: client problem brief, SLA targets, and multi-cloud architecture blueprint. - **Topics** - Discovery - Translating vague client pain points into KPIs/SLAs, ROI modeling - Technical mapping - Multi-cloud & legacy ERP mapping - Spec-driven execution - `intent.md`, architecture blueprint, ADRs #### Stage 45 — Executive Storytelling & Change Management (Week 46) - **Prerequisite:** Stage 44 - **Core technologies:** Slide Decks, Live Demo Scripts - **Deliverable:** Deliver a recorded 10-minute executive pitch translating technical architecture into business ROI and adoption steps. - **Topics** - Executive communication - Framing trade-offs for C-suite/VPs - Adoption - Overcoming end-user resistance to AI tools - Scope control - Pushing back on scope creep diplomatically #### Stage 46 — Handover & Core Productization (Week 47) - **Prerequisite:** Stages 44, 45 - **Core technologies:** Confluence, Swagger, Engineering RFCs - **Deliverable:** Deliver an ops runbook plus a Productization RFC extracting your custom client connector into a reusable core feature. - **Topics** - Handover - Operational runbooks, client team training - Productization - Generalizing one-off field hacks into reusable platform modules - Core R&D - Writing productization RFCs \"\"\" end = text[text.find(marker):] open(path,'w',encoding='utf-8',newline='\\n').write(before + detail + \"\\n\" + end) print('ok') '@ | python - (execute)","write (edit): _tmp_add_detail.py","python _tmp_add_detail.py (execute)","python -c \"text=open('FDE/FDESyllabus.md',encoding='utf-8').read(); print('## Personalization prompt' in text); print(repr(text[text.find('Personalization'):text.find('Personalization')+40]))\" (execute)","python -c \"b=open('FDE/FDESyllabus.md','rb').read(); print(b[:3]); print(b'Personalization' in b); idx=b.find(b'## Personal'); print(idx); print(b[idx:idx+60])\" (execute)","python -c \"b=open('FDE/FDESyllabus.md','rb').read(); print(len(b)); print(b[-120:])\" (execute)","python -c \"text=open('FDE/FDESyllabus.md',encoding='utf-8').read(); print('Personalization' in text); print('## Related' in text); print(text.count('## '))\" (execute)","python -c \"text=open('FDE/FDESyllabus.md',encoding='utf-8').read(); idx=text.find('## Related'); print(text[idx-200:idx+20])\" (execute)","edit (edit): _tmp_add_detail.py","Remove-Item _tmp_add_detail.py -Force; python -c \"text=open('FDE/FDESyllabus.md',encoding='utf-8').read(); print('stages:', len([l for l in text.splitlines() if l.startswith('#### Stage ')])); print('phases:', len([l for l in text.splitlines() if l.startswith('### Phase ')])); print('has personalization:', '## Personalization prompt' in text); print('has related:', '## Related' in text); print(len(text))\" (execute)"]} -->
+[Timestamp: 2026/12/15 21:07:02]
+
+**user**: create the index as book index properly
+<!-- copilot-message {"notes":["FDE/FDESyllabus.md"]} -->
+[Timestamp: 2026/12/15 21:16:59]
+
+**ai**: Reformatted the syllabus index in [[FDESyllabusGlance]] as a proper book-style index.
+
+### What changed
+- Added a **Table of Contents** near the top (links to the 8 phases + main sections).
+- Replaced the previous detail section with **`## Book Index (Phases → Stages → Topics → Sub-topics)`** using numbered hierarchy:
+  - `Phase N: ...` (heading)
+  - `N.S Stage ...` (heading) with prerequisite/technologies/deliverable
+  - `N.S.T. Topic` (numbered topic)
+  - `N.S.T.U Sub-topic` (numbered sub-topic)
+
+So the index now reads like a book: **Phase → Stage → Topic → Sub-topic** with consistent numbering (e.g. `4.2.3.1 DB replication, sharding, consistent hashing`). All 8 phases and 46 stages remain intact, and the two summary tables stay at the top.
+
+Nothing is committed or pushed.
+<!-- copilot-message {"tools":["cat \u003e _tmp_fix_index.py << 'PY' import re path='FDE/FDESyllabus.md' text=open(path,encoding='utf-8').read() start = text.find('## Detailed Index (Phases → Stages → Topics → Sub-topics)') end = text.find('## Personalization prompt') assert start!=-1 and end!=-1 section=text[start:end] lines=section.split('\\n') out=[] out.append('## Book Index (Phases → Stages → Topics → Sub-topics)') out.append('') phase_num=0 stage_num=0 topic_num=0 sub_num=0 in_topics=False current_topic_indent=None for line in lines[1:]: if line.startswith('### Phase '): phase_num += 1 stage_num = 0 in_topics=False m=re.match(r'### Phase (\\d+):\\s*(.*)', line) if m: out.append(f'### Phase {phase_num}: {m.group(2).strip()}') else: out.append(line) continue if line.startswith('**Objective:**') or line.startswith('**Graduation milestone:**'): out.append(f'\u003e {line.strip()} ') continue if line.startswith('#### Stage '): stage_num += 1 topic_num=0 in_topics=False m=re.match(r'#### Stage (\\d+)\\s+—\\s+(.*)', line) if m: out.append('') out.append(f'#### {phase_num}.{stage_num} Stage {m.group(1)} — {m.group(2).strip()}') else: out.append('') out.append(line.replace('#### Stage ', f'#### {phase_num}.{stage_num} Stage ',1)) continue if line.startswith('- **Prerequisite:**'): out.append(f'\u003e {line[2:].strip()}') continue if line.startswith('- **Core technologies:**'): out.append(f'\u003e {line[2:].strip()}') continue if line.startswith('- **Deliverable:**'): out.append(f'\u003e {line[2:].strip()} ') continue if line.strip() == '- **Topics**': in_topics=True topic_num=0 continue if in_topics and line.startswith(' - '): # topic topic_num += 1 sub_num = 0 topic = line[4:].strip() out.append(f'{phase_num}.{stage_num}.{topic_num} **{topic}**') continue if in_topics and line.startswith(' - '): sub_num += 1 sub = line[6:].strip() out.append(f' {phase_num}.{stage_num}.{topic_num}.{sub_num} {sub}') continue # blank or other if line.strip()=='': # avoid too many blanks if out and out[-1]=='': continue out.append('') else: out.append(line) # clean up result='\\n'.join(out).rstrip() + '\\n\\n' open(path,'w',encoding='utf-8',newline='\\n').write(text[:start] + result + text[end:]) print('ok') print('phases',phase_num) PY python _tmp_fix_index.py (execute)","write (edit): _tmp_fix_index.py","python _tmp_fix_index.py (execute)","Remove-Item _tmp_fix_index.py -Force; python -c \"text=open('FDE/FDESyllabus.md',encoding='utf-8').read(); print('phases:', text.count('### Phase ')); print('stages:', len(__import__('re').findall(r'^#### \\d+\\.\\d+ Stage', text, __import__('re').M))); print('has personalization:', '## Personalization prompt' in text); print(len(text))\" (execute)","python - <<'PY' path='FDE/FDESyllabus.md' text=open(path,encoding='utf-8').read() old = \"\"\"## How to use this syllabus - Follow the phases in order — each stage lists a **prerequisite check**. - Treat each **hands-on build deliverable** as the graduation gate for that stage. - Mark stages you have already completed, then build a compressed schedule for the remaining ones. - Use the [FDE Index](README.md) topic notes as supporting reference while you work through each stage.\"\"\" if old not in text: print('NOT FOUND') raise SystemExit(1) toc = old + \"\"\" ## Table of Contents - [8-Phase Macro Overview (46 Stages)](#8-phase-macro-overview-46-stages) - [Master 46-Stage Syllabus (Strict Dependency Order)](#master-46-stage-syllabus-strict-dependency-order) - [Book Index (Phases → Stages → Topics → Sub-topics)](#book-index-phases--stages--topics--sub-topics) - [Phase 1: Core Software Foundations (Weeks 1–5)](#phase-1-core-software-foundations-weeks-15) - [Phase 2: Data Engineering & Polyglot Persistence (Weeks 6–8)](#phase-2-data-engineering--polyglot-persistence-weeks-68) - [Phase 3: Backend Engineering & Legacy Integration (Weeks 9–12)](#phase-3-backend-engineering--legacy-integration-weeks-912) - [Phase 4: Distributed Systems & Multi-Cloud Architecture (Weeks 13–20)](#phase-4-distributed-systems--multi-cloud-architecture-weeks-1320) - [Phase 5: Applied AI, Multimodal & Rapid Prototyping (Weeks 21–31)](#phase-5-applied-ai-multimodal--rapid-prototyping-weeks-2131) - [Phase 6: Verification, Resilience & Adversarial Security (Weeks 32–36)](#phase-6-verification-resilience--adversarial-security-weeks-3236) - [Phase 7: Cloud-Native Deployment, Rollouts & FinOps (Weeks 37–43)](#phase-7-cloud-native-deployment-rollouts--finops-weeks-3743) - [Phase 8: FDE Client Execution, Communication & Productization (Weeks 44–46)](#phase-8-fde-client-execution-communication--productization-weeks-4446) - [Personalization prompt](#personalization-prompt)\"\"\" open(path,'w',encoding='utf-8',newline='\\n').write(text.replace(old,toc)) print('ok') PY (execute)","write (edit): _tmp_toc.py","python _tmp_toc.py; Remove-Item _tmp_toc.py -Force (execute)"]} -->
+[Timestamp: 2026/12/15 21:16:59]
+
+**user**: now once again convert the index into table with columns as 
+1 phase
+2 stage 
+3 topic number
+4 topic name
+5 week 
+etc if required add other columns also make it as book index
+<!-- copilot-message {"notes":["FDE/FDESyllabus.md"]} -->
+[Timestamp: 2026/12/15 21:45:27]
+
+**ai**: Converted the Book Index in [[FDESyllabusGlance]] into a table (book-index style).
+
+**Columns (as requested, plus extras):**
+
+| # | Phase | Stage # | Stage | Week | Topic # | Topic / Sub-topic | Prerequisite | Core Technologies | Hands-On Deliverable |
+|---:|---|---:|---|---|---|---|---|---|---|
+| 1 | Phase 1: Core Software Foundations | 1 | Terminal and Version Control | Days 1–4 | 1.1.1 | Linux permissions | None (Start here) | Linux CLI, Bash, Git, GitHub | Configure a clean dev environment... |
+
+- **236 rows** (one row per topic/sub-topic entry), covering all **46 stages / 8 phases**.
+- Numbering is hierarchical (`Phase.Stage.Topic` = e.g. `1.1.1`) plus a sequential book index `#`.
+- Kept the **Table of Contents** at the top and the two summary tables above the index.
+
+Nothing is committed or pushed.
+<!-- copilot-message {"tools":["write (edit): _tmp_table_index.py","python _tmp_table_index.py (execute)","write (edit): _tmp_table_index2.py","python _tmp_table_index2.py; Remove-Item _tmp_table_index.py,_tmp_table_index2.py -Force (execute)","python -c \" text=open('FDE/FDESyllabus.md',encoding='utf-8').read() start=text.find('## Book Index') # show some lines section=text[start:start+800] print(section) \" (execute)","python -c \"text=open('FDE/FDESyllabus.md',encoding='utf-8').read(); start=text.find('## Master 46-Stage FDE Syllabus'); end=text.find('## Book Index'); print(text[start:start+600])\" (execute)","write (edit): _tmp_rebuild_index.py","python _tmp_rebuild_index.py; Remove-Item _tmp_rebuild_index.py -Force (execute)","python -c \"text=open('FDE/FDESyllabus.md',encoding='utf-8').read(); start=text.find('## Book Index'); print(text[start:start+900])\" (execute)"]} -->
+[Timestamp: 2026/12/15 21:45:27]
+
+**user**: combine the phase 1 rows into one for column phase
+<!-- copilot-message {"notes":["FDE/FDESyllabus.md"]} -->
+[Timestamp: 2026/12/15 21:51:53]
+
+**ai**: Done. In the Book Index table, the **Phase** column now shows each phase name only on its first row and is blank for the rest of that phase’s rows (applied to all 8 phases for consistency).
+
+Markdown doesn’t support true rowspans, so this is the standard way to “combine” repeated cells while keeping the table valid. 
+
+Nothing is committed or pushed.
+<!-- copilot-message {"tools":["python -c \" path='FDE/FDESyllabus.md' text=open(path,encoding='utf-8').read() lines=text.split('\\n') out=[]; last_phase=None for line in lines: if line.startswith('| ') and not line.startswith('| #') and not line.startswith('|---'): parts=line.split('|') # parts[0] empty, parts[1]=#, parts[2]=Phase, ... if len(parts)\u003e3: phase=parts[2].strip() if phase==last_phase: parts[2]=' ' else: last_phase=phase line='|'.join(parts) elif line.startswith('| #') or line.startswith('|---'): last_phase=None out.append(line) open(path,'w',encoding='utf-8',newline='\\n').write('\\n'.join(out)) print('ok') \" (execute)","python -c \" text=open(path,encoding='utf-8').read() for line in text.split('\\n'): if '| Phase 1:' in line or (line.startswith('| 8 |') or line.startswith('| 9 |')): print(line[:120]) if '1.1.3' in line: break \" (execute)","python -c \"text=open('FDE/FDESyllabus.md',encoding='utf-8').read(); lines=[l for l in text.split('\\n') if l.startswith('| 1 |') or l.startswith('| 2 |') or l.startswith('| 8 |') or l.startswith('| 9 |')]; for l in lines[:5]: print(l[:140])\" (execute)","python -c \"text=open('FDE/FDESyllabus.md',encoding='utf-8').read(); lines=[l for l in text.split('\\n') if l.startswith('| 1 |') or l.startswith('| 2 |')]; print(lines[0][:140]); print(lines[1][:140])\" (execute)","python -c \"text=open('FDE/FDESyllabus.md',encoding='utf-8').read(); lines=text.split('\\n'); book=[l for l in lines if l.startswith('| ')]; print(book[2][:120]); print(book[3][:120])\" (execute)","python -c \"text=open('FDE/FDESyllabus.md',encoding='utf-8').read(); lines=text.split('\\n'); # find macro overview for i,l in enumerate(lines): if '8-Phase Macro Overview' in l: for j in range(i, min(i+15,len(lines))): print(lines[j][:160]) break\" (execute)","python -c \"text=open('FDE/FDESyllabus.md',encoding='utf-8').read(); lines=text.split('\\n'); for i,l in enumerate(lines): if l.strip()=='## 8-Phase Macro Overview (46 Stages)': for j in range(i, min(i+12,len(lines))): print(repr(lines[j][:140])) break\" (execute)"]} -->
+[Timestamp: 2026/12/15 21:51:53]
+
+**user**: remove the first column completely
+<!-- copilot-message {"notes":["FDE/FDESyllabus.md"]} -->
+[Timestamp: 2026/12/15 21:54:29]
+
+**ai**: **Error:** Internal error: Free usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+more message: Internal error: Free usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+<!-- copilot-message {"tools":["python -c \" path='FDE/FDESyllabus.md' text=open(path,encoding='utf-8').read() lines=text.split('\\n') out=[] in_book=False for line in lines: if line.startswith('## Book Index'): in_book=True if in_book and line.startswith('## Personalization prompt'): in_book=False if in_book and line.startswith('|'): # remove first column: split on '|' gives ['', ' # ', ' Phase ', ..., ''] parts=line.split('|') if len(parts) \u003e 2: # drop parts[1] (first data col) and keep leading '' new = [''] + parts[2:] line='|'.join(new) out.append(line) open(path,'w',encoding='utf-8',newline='\\n').write('\\n'.join(out)) print('ok') \" (execute)","python -c \"text=open('FDE/FDESyllabus.md',encoding='utf-8').read(); start=text.find('## Book Index'); print('\\n'.join(text[start:start+500].split('\\n')[:5]))\" (execute)"]} -->
+[Timestamp: 2026/12/15 21:54:29]
+
+**user**: continue
+<!-- copilot-message {"notes":["FDE/FDESyllabus.md"]} -->
+[Timestamp: 2026/12/15 21:55:29]
+
+**ai**: **Error:** Internal error: Free usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+more message: Internal error: Free usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+[Timestamp: 2026/12/15 21:55:29]
+
+**user**: try now
+<!-- copilot-message {"notes":["FDE/FDESyllabus.md"]} -->
+[Timestamp: 2026/12/15 21:57:20]
+
+**ai**: **Error:** Internal error: Free usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+more message: Internal error: Free usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+[Timestamp: 2026/12/15 21:57:20]
