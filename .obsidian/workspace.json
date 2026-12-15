@@ -47,25 +47,54 @@
               },
               "pinned": true,
               "icon": "terminal:tab-bezel",
-              "title": "C:\\Windows\\System32\\cmd.exe"
+              "title": "C:\\WINDOWS\\system32\\cmd.exe"
             }
           },
           {
-            "id": "9bdad8a8c467297e",
+            "id": "80939648cbf940c8",
             "type": "leaf",
+            "pinned": true,
             "state": {
-              "type": "markdown",
+              "type": "terminal:terminal",
               "state": {
-                "file": "README.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
+                "terminal:terminal": {
+                  "cwd": "D:\\Obsidion_notes",
+                  "focus": false,
+                  "profile": {
+                    "args": [],
+                    "environment": [],
+                    "executable": "C:\\Windows\\System32\\cmd.exe",
+                    "followTheme": true,
+                    "name": "",
+                    "platforms": {
+                      "win32": true
+                    },
+                    "pythonExecutable": "",
+                    "restoreHistory": false,
+                    "rightClickAction": "copyPaste",
+                    "successExitCodes": [
+                      "0",
+                      "SIGINT",
+                      "SIGTERM"
+                    ],
+                    "terminalOptions": {
+                      "documentOverride": null
+                    },
+                    "type": "integrated",
+                    "win32Backend": "conpty"
+                  },
+                  "profileSourceId": "win32IntegratedDefault",
+                  "serial": null,
+                  "userTitle": ""
+                }
               },
-              "icon": "lucide-file",
-              "title": "README"
+              "pinned": true,
+              "icon": "terminal:tab-bezel",
+              "title": "C:\\Windows\\System32\\cmd.exe"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -237,44 +266,55 @@
       "terminal:Open terminal": false
     }
   },
-  "active": "939161e4f0fb0e29",
+  "active": "80939648cbf940c8",
   "lastOpenFiles": [
+    "quartz/README.md",
+    "quartz/content/README 1.md",
     "README.md",
-    "FDE/Algorithmic complexity.md",
-    "FDE/FDE.md",
-    "FDE/AI Workflow 1.md",
-    "Untitled.base",
-    "FDE/index.md",
-    "FDE/README.md",
-    "FDE/Data Structure.md",
-    "FDE/System architecture.md",
-    "FDE/System Design.md",
-    "FDE/TypeScript.md",
-    "FDE/JavaScript.md",
-    "FDE/Python.md",
-    "FDE/Foundation & learn languages.md",
-    "copilot/copilot-conversations/agent__From_the_index_file_read_the_not_linked_page_topics@20261215_155713.md",
-    "FDE/Agency.md",
-    "FDE/Agentic AI.md",
-    "FDE/Cloud Providers.md",
-    "FDE/RAG.md",
-    "FDE/Types of AI.md",
-    "FDE/Computer Vision.md",
-    "FDE/NLP.md",
-    "FDE/Deep Learning.md",
-    "FDE/Machine Learning.md",
-    "FDE/Predictive AI.md",
-    "FDE/Generative AI.md",
-    "FDE/Self-Aware AI.md",
-    "copilot/copilot-conversations",
-    "copilot/skills/json-canvas/LICENSE",
-    "copilot/skills/json-canvas/references",
-    "copilot/skills/json-canvas",
-    "copilot/skills/obsidian-bases/LICENSE",
-    "copilot/skills/obsidian-bases/references",
-    "copilot/skills/obsidian-bases",
-    "copilot/skills/obsidian-markdown/LICENSE",
-    "copilot/skills/obsidian-markdown/references",
+    "quartz/public/readme-1-og-image.webp",
+    "quartz/public/readme-1.html",
+    "quartz/public/data-structure.html",
+    "quartz/public/algorithmic-complexity.html",
+    "quartz/public/fde/docker/index-og-image.webp",
+    "quartz/public/fde/docker/container-og-image.webp",
+    "quartz/public/fde/typescript/basictype/basic-types-og-image.webp",
+    "quartz/public/fde/typescript/index-og-image.webp",
+    "quartz/public/fde/typescript-og-image.webp",
+    "quartz/public/fde/types-of-ai-og-image.webp",
+    "quartz/public/fde/ways-to-interact-with-ai-og-image.webp",
+    "quartz/public/fde/theory-of-mind-ai-og-image.webp",
+    "quartz/public/fde/system-design-og-image.webp",
+    "quartz/public/fde/docker/index.html",
+    "quartz/public/fde/docker/container.html",
+    "quartz/public/fde/docker",
+    "quartz/public/fde/typescript/basictype/index.html",
+    "quartz/public/fde/typescript/basictype/basic-types.html",
+    "quartz/public/fde/typescript/index.html",
+    "quartz/public/fde/typescript/basictype",
+    "quartz/content/FDE/Typescript/BasicType/Basic types.md",
+    "quartz/content/FDE/Typescript/Typescript.md",
+    "quartz/content/FDE/Docker/Docker.md",
+    "quartz/content/FDE/Docker/Container.md",
+    "quartz/content/FDE/Ways to interact with AI.md",
+    "quartz/content/FDE/TypeScript.md",
+    "quartz/content/FDE/Theory of Mind AI.md",
+    "quartz/content/FDE/Types of AI.md",
+    "quartz/content/FDE/System Design.md",
+    "quartz/content/FDE/System architecture.md",
+    "quartz/content/FDE/SysOps.md",
+    "quartz/content/FDE/Software Product Engineer.md",
+    "quartz/content/FDE/Software Architecture.md",
+    "quartz/content/FDE/Software Engineer.md",
+    "quartz/content/FDE/Solution Engineer.md",
+    "quartz/content/FDE/Self-Aware AI.md",
+    "quartz/content/FDE/SDLC.md",
+    "quartz/content/FDE/REST.md",
+    "quartz/content/FDE/README.md",
+    "quartz/content/FDE/Reactive Machines.md",
+    "quartz/content/FDE/RAG.md",
+    "quartz/content/FDE/Python.md",
+    "quartz/content/FDE/Predictive AI.md",
+    "quartz/docs/Canvas.canvas",
     "Untitled.canvas"
   ]
 }
