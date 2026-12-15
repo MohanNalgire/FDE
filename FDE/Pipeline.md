@@ -1,0 +1,13 @@
+# Pipeline
+
+A pipeline is an automated sequence of steps that builds, tests, and delivers software or data.
+
+## Common Types
+- **CI/CD pipeline:** Build, test, deploy code
+- **Data pipeline:** Ingest, transform, and move data
+- **ML pipeline:** Train, evaluate, and deploy models
+
+## Related
+- [DevOps](DevOps.md)
+- [GitOps](GitOps.md)
+- [MLOps](MLOps.md)
