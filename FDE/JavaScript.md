@@ -1,6 +1,6 @@
 # JavaScript
 
-> Parent: [[Foundation & learn languages]] | Index: [[FDE/index|FDE Index]]
+> Parent: [[Foundation & learn languages]] | Index: [[FDE/README|FDE Index]]
 
 JavaScript is the core language of the web and a major server-side language through Node.js. For an FDE, JavaScript is essential for building integrations, web UIs, APIs, and event-driven systems.
 

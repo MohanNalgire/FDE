@@ -1,4 +1,12 @@
+---
+title: FDE Index
+---
+
 # FDE Index
+
+This folder is the knowledge base for the **Forward Deployed Engineer (FDE)** learning path. Use this README as the main index for all topics.
+
+## Topics
 
 1. [[FDE/FDE|Forward Deployed Engineer (FDE)]]
 2. [[Foundation & learn languages]]

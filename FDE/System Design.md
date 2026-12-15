@@ -1,6 +1,6 @@
 # System Design
 
-> Parent: [[Foundation & learn languages]] | Index: [[FDE/index|FDE Index]] | Related: [[System architecture]], [[Data Structure]], [[Algorithmic complexity]]
+> Parent: [[Foundation & learn languages]] | Index: [[FDE/README|FDE Index]] | Related: [[System architecture]], [[Data Structure]], [[Algorithmic complexity]]
 
 System design is the process of defining components, data flows, interfaces, and trade-offs to meet functional and non-functional requirements. For an FDE, system design means building solutions that are reliable, scalable, secure, and practical for customer environments.
 

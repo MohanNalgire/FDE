@@ -1,6 +1,6 @@
 # Foundation & learn languages
 
-> Parent: [[FDE/index|FDE Index]]
+> Parent: [[FDE/README|FDE Index]]
 
 This page defines the foundational programming knowledge an FDE needs before moving into data structures, system design, and architecture. The goal is not just to "know syntax" but to think clearly, model problems, write reliable code, and learn new languages quickly.
 

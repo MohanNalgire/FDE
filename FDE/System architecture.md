@@ -1,6 +1,6 @@
 # System architecture
 
-> Parent: [[Foundation & learn languages]] | Index: [[FDE/index|FDE Index]] | Related: [[System Design]], [[Software Architecture]], [[Design Architecture]], [[Enterprise Software Architecture]], [[Microservices]]
+> Parent: [[Foundation & learn languages]] | Index: [[FDE/README|FDE Index]] | Related: [[System Design]], [[Software Architecture]], [[Design Architecture]], [[Enterprise Software Architecture]], [[Microservices]]
 
 System architecture defines the high-level structure of a software system: its components, their responsibilities, interactions, data flow, and the principles that guide decisions. It answers how a system is organized to meet functional and non-functional requirements.
 
