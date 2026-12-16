@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>Quartz 5</title>
+      <link>https://mohannalgire.github.io/FDE</link>
+      <description>Last 10 notes on Quartz 5</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>Phase1</title>
+    <link>https://mohannalgire.github.io/FDE/syllabus/phase1</link>
+    <guid>https://mohannalgire.github.io/FDE/syllabus/phase1</guid>
+    <description><![CDATA[ Phase 1: Core Software Foundations (Weeks 1–5) ← FDE Index | ↑ FDE Index | Phase 2 → 1.1 Stage 1 · Terminal (Days 1–4) Prerequisite: None (Start here) Core technologies: Linux CLI, Bash, Git, GitHub Hands-on deliverable: Configure a clean dev environment and push a multi-branch repo with a .gitignor... ]]></description>
+    <pubDate>Wed, 16 Dec 2026 22:23:05 GMT</pubDate>
+  </item><item>
+    <title>Phase10</title>
+    <link>https://mohannalgire.github.io/FDE/syllabus/phase10</link>
+    <guid>https://mohannalgire.github.io/FDE/syllabus/phase10</guid>
+    <description><![CDATA[ Phase 10: Multimodal ← Phase 9 | ↑ FDE Index | Phase 11 → 10.1 Stage 1 · Real-Time Multimodal &amp; Voice AI (Week 36) Prerequisite: Phase 8 · Stage 3; Phase 9 · Stage 2 Core technologies: LiveKit / Pipecat, Deepgram, WebSockets Hands-on deliverable: Build a sub-500ms real-time voice/vision assistan... ]]></description>
+    <pubDate>Wed, 16 Dec 2026 22:23:05 GMT</pubDate>
+  </item><item>
+    <title>Phase11</title>
+    <link>https://mohannalgire.github.io/FDE/syllabus/phase11</link>
+    <guid>https://mohannalgire.github.io/FDE/syllabus/phase11</guid>
+    <description><![CDATA[ Phase 11: Verification ← Phase 10 | ↑ FDE Index | Phase 12 → 11.1 Stage 1 · Automated Testing and Evals (Week 37) Prerequisite: Phase 3 · Stage 1; Phase 8 · Stages 2, 4, 6 Core technologies: Pytest, Testcontainers, RAGAS, LangSmith Hands-on deliverable: Create a 50-question golden test suite that fa... ]]></description>
+    <pubDate>Wed, 16 Dec 2026 22:23:05 GMT</pubDate>
+  </item><item>
+    <title>Phase12</title>
+    <link>https://mohannalgire.github.io/FDE/syllabus/phase12</link>
+    <guid>https://mohannalgire.github.io/FDE/syllabus/phase12</guid>
+    <description><![CDATA[ Phase 12: Resilience ← Phase 11 | ↑ FDE Index | Phase 13 → 12.1 Stage 1 · Caching and Fault Tolerance (Week 38) Prerequisite: Phase 3 · Stage 2; Phase 6 · Stage 2; Phase 8 · Stage 7 Core technologies: Redis, Tenacity Hands-on deliverable: Wrap your LLM adapter with a Redis semantic cache Decorator a... ]]></description>
+    <pubDate>Wed, 16 Dec 2026 22:23:05 GMT</pubDate>
+  </item><item>
+    <title>Phase13</title>
+    <link>https://mohannalgire.github.io/FDE/syllabus/phase13</link>
+    <guid>https://mohannalgire.github.io/FDE/syllabus/phase13</guid>
+    <description><![CDATA[ Phase 13: Security and Governance ← Phase 12 | ↑ FDE Index | Phase 14 → 13.1 Stage 1 · Data Governance &amp; Compliance (Week 39) Prerequisite: Phase 7 · Stages 2, 4; Phase 8 · Stage 1 Core technologies: AWS KMS, Azure Key Vault, Presidio Hands-on deliverable: Implement a cloud-portable PII scrubbin... ]]></description>
+    <pubDate>Wed, 16 Dec 2026 22:23:05 GMT</pubDate>
+  </item><item>
+    <title>Phase14</title>
+    <link>https://mohannalgire.github.io/FDE/syllabus/phase14</link>
+    <guid>https://mohannalgire.github.io/FDE/syllabus/phase14</guid>
+    <description><![CDATA[ Phase 14: Cloud-Native Deployment ← Phase 13 | ↑ FDE Index | Phase 15 → 14.1 Stage 1 · Docker Containerization (Week 42) Prerequisite: Phase 1 · Stage 1; Phase 6 · Stage 3; Phase 12 · Stage 1 Core technologies: Docker, Docker Compose Hands-on deliverable: Package microservices, Postgres (pgvector), ... ]]></description>
+    <pubDate>Wed, 16 Dec 2026 22:23:05 GMT</pubDate>
+  </item><item>
+    <title>Phase15</title>
+    <link>https://mohannalgire.github.io/FDE/syllabus/phase15</link>
+    <guid>https://mohannalgire.github.io/FDE/syllabus/phase15</guid>
+    <description><![CDATA[ Phase 15: Rollouts ← Phase 14 | ↑ FDE Index | Phase 16 → 15.1 Stage 1 · Shadow Mode &amp; Progressive Rollouts (Week 45) Prerequisite: Phase 11 · Stage 1; Phase 14 · Stage 3 Core technologies: LaunchDarkly / Unleash, Argo Rollouts Hands-on deliverable: Configure a shadow-mode traffic splitter that l... ]]></description>
+    <pubDate>Wed, 16 Dec 2026 22:23:05 GMT</pubDate>
+  </item><item>
+    <title>Phase16</title>
+    <link>https://mohannalgire.github.io/FDE/syllabus/phase16</link>
+    <guid>https://mohannalgire.github.io/FDE/syllabus/phase16</guid>
+    <description><![CDATA[ Phase 16: FinOps ← Phase 15 | ↑ FDE Index | Phase 17 → 16.1 Stage 1 · AI FinOps &amp; Unit Economics (Week 47) Prerequisite: Phase 12 · Stage 1; Phase 15 · Stage 2 Core technologies: LiteLLM, Redis, SQL Hands-on deliverable: Configure model cascading so simple queries route to a lightweight model, c... ]]></description>
+    <pubDate>Wed, 16 Dec 2026 22:23:05 GMT</pubDate>
+  </item><item>
+    <title>Phase17</title>
+    <link>https://mohannalgire.github.io/FDE/syllabus/phase17</link>
+    <guid>https://mohannalgire.github.io/FDE/syllabus/phase17</guid>
+    <description><![CDATA[ Phase 17: Observability ← Phase 16 | ↑ FDE Index | Phase 18 → 17.1 Stage 1 · Production Observability (Week 48) Prerequisite: Phase 6 · Stage 3; Phase 8 · Stage 6; Phase 15 · Stage 2 Core technologies: OpenTelemetry, Grafana, Prometheus Hands-on deliverable: Instrument end-to-end OTel traces across ... ]]></description>
+    <pubDate>Wed, 16 Dec 2026 22:23:05 GMT</pubDate>
+  </item><item>
+    <title>Phase18</title>
+    <link>https://mohannalgire.github.io/FDE/syllabus/phase18</link>
+    <guid>https://mohannalgire.github.io/FDE/syllabus/phase18</guid>
+    <description><![CDATA[ Phase 18: Client Execution ← Phase 17 | ↑ FDE Index | Phase 19 → 18.1 Stage 1 · FDE Customer Discovery &amp; Scoping (Week 49) Prerequisite: All previous phases Core technologies: Miro, Notion, Claude Code, ADRs Hands-on deliverable: Write a complete FDE discovery package: client problem brief, SLA ... ]]></description>
+    <pubDate>Wed, 16 Dec 2026 22:23:05 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>
