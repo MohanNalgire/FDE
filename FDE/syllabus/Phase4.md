@@ -2,7 +2,7 @@
 
 > [← Phase 3](Phase3.md) | [↑ FDE Index](../../README.md) | [Phase 5 →](Phase5.md)
 
-## F1 HTML & CSS foundations (Week 6)
+## 4.1 Stage 1 · HTML & CSS foundations (Week 6)
 
 > **Core technologies:** HTML5, CSS3
 > **Hands-on deliverable:** Build a responsive multi-page static site with semantic HTML and Flexbox/Grid layouts.
@@ -13,7 +13,7 @@
 - Responsive design and media queries
 - Typography, color and spacing
 - Browser dev tools (inspector, layout, network)
-## F2 JavaScript & TypeScript (Week 6)
+## 4.2 Stage 2 · JavaScript & TypeScript (Week 6)
 
 > **Core technologies:** JavaScript (ES2023), TypeScript, npm, Vite
 > **Hands-on deliverable:** Implement a typed todo app with DOM events, ES modules and fetch.
@@ -24,7 +24,7 @@
 - Promises and error handling
 - TypeScript types, interfaces and narrowing
 - Tooling (npm, tsconfig, Vite)
-## F3 Frontend framework (React) (Week 7)
+## 4.3 Stage 3 · Frontend framework (React) (Week 7)
 
 > **Core technologies:** React, React Router
 > **Hands-on deliverable:** Rebuild the todo app in React with components, props and hooks.
@@ -35,7 +35,7 @@
 - Routing (React Router)
 - Forms and controlled inputs
 - Component composition patterns
-## F4 State, forms & API integration (Week 7)
+## 4.4 Stage 4 · State, forms & API integration (Week 7)
 
 > **Core technologies:** React, REST/GraphQL, Server-Sent Events
 > **Hands-on deliverable:** Consume your FastAPI service with loading/error states and validated forms.
@@ -46,7 +46,7 @@
 - Form validation (client + server)
 - Auth flows (tokens, cookies, CORS)
 - Real-time updates (SSE, WebSocket)
-## F5 Quality & delivery (Week 7)
+## 4.5 Stage 5 · Quality & delivery (Week 7)
 
 > **Core technologies:** ESLint, Vitest, Playwright
 > **Hands-on deliverable:** Add accessibility checks, component/E2E tests and a production Vite build.

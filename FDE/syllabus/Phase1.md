@@ -33,7 +33,7 @@
 
 ## 1.2 Stage 2 · Python Programming (Weeks 1–2)
 
-> **Prerequisite:** Stage 1
+> **Prerequisite:** Phase 1 · Stage 1
 > **Core technologies:** Python 3.12+, pydantic, uv
 > **Hands-on deliverable:** Build an asynchronous CLI file-parser that validates messy JSON records using Pydantic models.
 
@@ -80,7 +80,7 @@
 
 ## 1.3 Stage 3 · DSA and Live Debugging (Week 3)
 
-> **Prerequisite:** Stage 2
+> **Prerequisite:** Phase 1 · Stage 2
 > **Core technologies:** Python (cProfile, pdb), LeetCode
 > **Hands-on deliverable:** Solve 30 core DSA problems and diagnose/patch injected memory leaks and race conditions in a sample repo.
 
@@ -111,7 +111,7 @@
 
 ## 1.4 Stage 4 · Coding Principles (Week 4)
 
-> **Prerequisite:** Stage 2
+> **Prerequisite:** Phase 1 · Stage 2
 > **Core technologies:** Python (abc, Protocol, typing)
 > **Hands-on deliverable:** Refactor your Stage 2 parser into clean, single-responsibility classes using Python Protocol interfaces.
 
@@ -161,7 +161,7 @@
 
 ## 1.5 Stage 5 · Coding Design Patterns (Week 5)
 
-> **Prerequisite:** Stage 4
+> **Prerequisite:** Phase 1 · Stage 4
 > **Core technologies:** Python (abc, dependency-injector)
 > **Hands-on deliverable:** Implement a pluggable storage and parser layer using Factory and Strategy patterns to switch formats.
 

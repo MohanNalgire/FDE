@@ -2,13 +2,13 @@
 
 > [← Phase 19](Phase19.md) | [↑ FDE Index](../../README.md) | [FDE Index →](../../README.md)
 
-## 20.46 Stage 46 · Handover & Core Productization (Week 47)
+## 20.1 Stage 1 · Handover & Core Productization (Week 51)
 
-> **Prerequisite:** Stages 44, 45
+> **Prerequisite:** Phase 18 · Stage 1; Phase 19 · Stage 1
 > **Core technologies:** Confluence, Swagger, Engineering RFCs
 > **Hands-on deliverable:** Deliver an ops runbook plus a Productization RFC extracting your custom client connector into a reusable core feature.
 
-- **20.46.1** Operational runbooks
-- **20.46.2** client team training
-- **20.46.3** generalizing one-off field hacks into reusable platform modules
-- **20.46.4** writing core R&D RFCs
+- **20.1.1** Operational runbooks
+- **20.1.2** client team training
+- **20.1.3** generalizing one-off field hacks into reusable platform modules
+- **20.1.4** writing core R&D RFCs
