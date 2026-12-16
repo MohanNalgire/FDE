@@ -47,7 +47,7 @@
               },
               "pinned": true,
               "icon": "terminal:tab-bezel",
-              "title": "C:\\WINDOWS\\system32\\cmd.exe"
+              "title": "cmd"
             }
           },
           {
@@ -150,9 +150,24 @@
               "icon": "lucide-file",
               "title": "Phase8"
             }
+          },
+          {
+            "id": "87026b39c356f7a6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "README.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "README"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -334,8 +349,32 @@
       "terminal:Open terminal": false
     }
   },
-  "active": "80939648cbf940c8",
+  "active": "87026b39c356f7a6",
   "lastOpenFiles": [
+    "README_old.md",
+    "README.md",
+    "FDE/index.md",
+    "5980914.pdf",
+    "Phase 1.md",
+    "quartz/public/tags/index.html",
+    "quartz/public/tags/index-og-image.webp",
+    "quartz/public/tags",
+    "quartz/public/syllabus/index-og-image.webp",
+    "quartz/public/typescript/basictype/index-og-image.webp",
+    "quartz/public/phase8/index-og-image.webp",
+    "quartz/public/phase7/index-og-image.webp",
+    "quartz/public/phase6/index-og-image.webp",
+    "quartz/public/phase5/index-og-image.webp",
+    "quartz/public/phase4/index-og-image.webp",
+    "quartz/public/phase3/index-og-image.webp",
+    "quartz/public/phase18/index-og-image.webp",
+    "quartz/public/phase6/system-design.html",
+    "quartz/public/phase6/software-architecture.html",
+    "quartz/public/phase6/microservicessecurity.html",
+    "quartz/public/phase6/system-architecture.html",
+    "quartz/public/phase6/microservicestesting.html",
+    "quartz/public/phase6/microservicesservicemodeling.html",
+    "quartz/public/phase6/microservicesresilience.html",
     "FDE/syllabus/Phase8.md",
     "FDE/syllabus/Phase16.md",
     "FDE/syllabus/Phase15.md",
@@ -345,26 +384,9 @@
     "FDE/syllabus/Phase11.md",
     "FDE/syllabus/Phase10.md",
     "FDE/syllabus/Phase9.md",
-    "FDE/syllabus/Agentic AI Concepts.excalidraw",
-    "5980914.pdf",
     "FDE/syllabus/Phase1.md",
-    "README.md",
     "FDE/syllabus/Phase4.md",
     "copilot/copilot-conversations/agent__write_the_Core_Technologies_as_separate_column_and_deliverables_as@20261216_235649.md",
-    "_tmp_fix_links3.py",
-    "quartz/public/phase18/fderoleresponsibility-og-image.webp",
-    "quartz/public/phase18/solution-engineer-og-image.webp",
-    "quartz/public/phase14/platform-engineer-og-image.webp",
-    "quartz/public/phase1/software-engineer-og-image.webp",
-    "quartz/public/phase3/software-product-engineer-og-image.webp",
-    "quartz/public/phase18/index.html",
-    "quartz/public/phase18/solution-engineer.html",
-    "quartz/public/phase18/fderoleresponsibility.html",
-    "quartz/public/phase18",
-    "quartz/public/phase14/platform-engineer.html",
-    "quartz/public/phase1/software-engineer.html",
-    "quartz/public/phase3/software-product-engineer.html",
-    "quartz/public/phase6/design-architecture-og-image.webp",
     "FDE/Phase18/FDERoleResponsibility.md",
     "FDE/Phase18/Solution Engineer.md",
     "FDE/Phase14/Platform Engineer.md",
@@ -372,16 +394,8 @@
     "FDE/Phase6/Design Architecture.md",
     "FDE/Phase1/Software Engineer.md",
     "FDE/FDE.md",
-    "README_old.md",
-    "quartz/public/phase7/gcp-og-image.webp",
-    "quartz/public/phase8/dataops-og-image.webp",
-    "quartz/public/phase8/mlops-og-image.webp",
-    "quartz/public/phase8/predictive-ai-og-image.webp",
     "FDE/Phase5/Webhook.md",
     "FDE/Phase5/SOAP.md",
-    "FDE/Phase5/gRPC.md",
-    "FDE/Phase5/GraphQL.md",
-    "FDE/Phase4/WebSocket.md",
     "quartz/docs/Canvas.canvas",
     "Untitled.canvas"
   ]
