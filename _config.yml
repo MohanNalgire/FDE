@@ -1,0 +1,14 @@
+title: FDE Syllabus
+description: Forward Deployed Engineer master syllabus - 20 phases, 55 stages
+theme: minima
+markdown: kramdown
+kramdown:
+  input: GFM
+
+exclude:
+  - copilot/
+  - .obsidian/
+  - .copilot/
+  - .opencode/
+  - .claude/
+  - Excalidraw/

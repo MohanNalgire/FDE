@@ -1,6 +1,6 @@
 # FDE Syllabus
 
-> [← FDE](FDE/FDE.md) | [↑ FDE Index](README_old.md) | [Foundation & learn languages →](FDE/Phase1/Foundation%20%26%20learn%20languages.md)
+> [← FDE](FDE/FDE.md) | [↑ FDE Index](FDE/README.md) | [Foundation & learn languages →](FDE/Phase1/Foundation%20%26%20learn%20languages.md)
 
 This is the definitive **8-Phase, 46-Stage Forward Deployed Engineer (FDE) Master Syllabus**. It covers field execution, annotation, adversarial security, and stakeholder communication in strict prerequisite order.
 
@@ -244,4 +244,4 @@ This is the definitive **8-Phase, 46-Stage Forward Deployed Engineer (FDE) Maste
 
 ---
 
-> [← FDE](FDE/FDE.md) | [↑ FDE Index](README_old.md) | [Foundation & learn languages →](FDE/Phase1/Foundation%20%26%20learn%20languages.md)
+> [← FDE](FDE/FDE.md) | [↑ FDE Index](FDE/README.md) | [Foundation & learn languages →](FDE/Phase1/Foundation%20%26%20learn%20languages.md)
