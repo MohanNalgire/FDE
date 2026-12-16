@@ -3,10 +3,7 @@ description: Forward Deployed Engineer master syllabus - 20 phases, 55 stages
 theme: minima
 header_pages:
   - FDE/README.md
-markdown: kramdown
-kramdown:
-  input: GFM
-  parse_block_html: true
+markdown: CommonMark
 
 exclude:
   - copilot/
