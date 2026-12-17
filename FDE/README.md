@@ -11,6 +11,7 @@ This folder is the knowledge base for the **Forward Deployed Engineer (FDE)** le
 	1. [[Python]] - Must
 	2. [[JavaScript]] - Must
 	3. [[TypeScript]] - Must
+	4. Node.js - Must
 3. [[Data Structure]]
 4. [[System Design]]
 5. [[System architecture]]

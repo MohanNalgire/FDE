@@ -1,6 +1,6 @@
 # FDE Syllabus
 
-The Forward Deployed Engineer master syllabus - 20 phases, 55 stages.
+The Forward Deployed Engineer master syllabus - 21 phases, 56 stages (61 weeks): 19 core phases (47 stages / 52 weeks) plus 2 optional specialization phases (9 stages / 9 weeks).
 
 - [FDE index](README.md)
 
@@ -15,14 +15,18 @@ The Forward Deployed Engineer master syllabus - 20 phases, 55 stages.
 - [Phase 7: Multi-Cloud Architecture](syllabus/Phase7.md)
 - [Phase 8: AI Engineering](syllabus/Phase8.md)
 - [Phase 9: Rapid Prototyping](syllabus/Phase9.md)
-- [Phase 10: Multimodal](syllabus/Phase10.md)
-- [Phase 11: Verification](syllabus/Phase11.md)
-- [Phase 12: Resilience](syllabus/Phase12.md)
-- [Phase 13: Security and Governance](syllabus/Phase13.md)
-- [Phase 14: Cloud-Native Deployment](syllabus/Phase14.md)
-- [Phase 15: Rollouts](syllabus/Phase15.md)
-- [Phase 16: FinOps](syllabus/Phase16.md)
-- [Phase 17: Observability](syllabus/Phase17.md)
-- [Phase 18: Client Execution](syllabus/Phase18.md)
-- [Phase 19: Communication](syllabus/Phase19.md)
-- [Phase 20: Productization](syllabus/Phase20.md)
+- [Phase 10: Verification](syllabus/Phase10.md)
+- [Phase 11: Resilience](syllabus/Phase11.md)
+- [Phase 12: Security and Governance](syllabus/Phase12.md)
+- [Phase 13: Cloud-Native Deployment](syllabus/Phase13.md)
+- [Phase 14: Rollouts](syllabus/Phase14.md)
+- [Phase 15: FinOps](syllabus/Phase15.md)
+- [Phase 16: Observability](syllabus/Phase16.md)
+- [Phase 17: Client Execution](syllabus/Phase17.md)
+- [Phase 18: Communication](syllabus/Phase18.md)
+- [Phase 19: Productization](syllabus/Phase19.md)
+
+## Optional Specializations (role/domain tracks)
+
+- [Phase 20: Domain Knowledge](syllabus/Phase20.md) — banking, healthcare, plus a cross-domain survey (life sciences, insurance, retail, telecom, energy, public sector, manufacturing)
+- [Phase 21: Data Engineering & Business Analytics](syllabus/Phase21.md) — ELT/dbt, dimensional models, BI and insight delivery

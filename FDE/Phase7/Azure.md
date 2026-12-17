@@ -13,7 +13,7 @@ Microsoft Azure is a cloud computing platform offering services for compute, sto
 ## Related
 - [Cloud](Cloud.md)
 - [Multi-Cloud](Multi-Cloud.md)
-- [DevOps](../Phase14/DevOps.md)
+- [DevOps](../Phase13/DevOps.md)
 
 ---
 

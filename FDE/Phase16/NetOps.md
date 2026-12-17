@@ -1,6 +1,6 @@
 # NetOps
 
-> [← LLMOps](../Phase8/LLMOps.md) | [↑ FDE Index](../README.md) | [BizOps →](../Phase16/BizOps.md)
+> [← LLMOps](../Phase8/LLMOps.md) | [↑ FDE Index](../README.md) | [BizOps →](../Phase15/BizOps.md)
 
 NetOps (Network Operations) focuses on managing, monitoring, and optimizing network infrastructure.
 
@@ -11,9 +11,9 @@ NetOps (Network Operations) focuses on managing, monitoring, and optimizing netw
 - Security and policy enforcement
 
 ## Related
-- [DevOps](../Phase14/DevOps.md)
+- [DevOps](../Phase13/DevOps.md)
 - [AIOps](AIOps.md)
 
 ---
 
-> [← LLMOps](../Phase8/LLMOps.md) | [↑ FDE Index](../README.md) | [BizOps →](../Phase16/BizOps.md)
+> [← LLMOps](../Phase8/LLMOps.md) | [↑ FDE Index](../README.md) | [BizOps →](../Phase15/BizOps.md)

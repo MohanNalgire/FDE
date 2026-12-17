@@ -1,6 +1,6 @@
 # MLOps
 
-> [← DataOps](DataOps.md) | [↑ FDE Index](../README.md) | [AIOps →](../Phase17/AIOps.md)
+> [← DataOps](DataOps.md) | [↑ FDE Index](../README.md) | [AIOps →](../Phase16/AIOps.md)
 
 MLOps is the practice of deploying, monitoring, and maintaining machine learning models in production reliably.
 
@@ -13,9 +13,9 @@ MLOps is the practice of deploying, monitoring, and maintaining machine learning
 ## Related
 - [DataOps](DataOps.md)
 - [LLMOps](LLMOps.md)
-- [DevOps](../Phase14/DevOps.md)
-- [Pipeline](../Phase14/Pipeline.md)
+- [DevOps](../Phase13/DevOps.md)
+- [Pipeline](../Phase13/Pipeline.md)
 
 ---
 
-> [← DataOps](DataOps.md) | [↑ FDE Index](../README.md) | [AIOps →](../Phase17/AIOps.md)
+> [← DataOps](DataOps.md) | [↑ FDE Index](../README.md) | [AIOps →](../Phase16/AIOps.md)

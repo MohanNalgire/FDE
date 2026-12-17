@@ -23,7 +23,7 @@ A webhook is a reverse API: the provider sends an asynchronous HTTP POST payload
 
 ## Related
 - [API Architectures](../Phase3/API%20Architectures.md)
-- [Pipeline](../Phase14/Pipeline.md)
+- [Pipeline](../Phase13/Pipeline.md)
 - [Microservices Integration](../Phase6/MicroservicesIntegration.md)
 
 ---

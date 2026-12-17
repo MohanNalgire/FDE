@@ -157,7 +157,7 @@ System architecture defines the high-level structure of a software system: its c
 
 - On-prem, cloud, hybrid, multi-cloud (see [Cloud](../Phase7/Cloud.md), [Multi-Cloud](../Phase7/Multi-Cloud.md)).
 - VMs, containers, orchestration (Kubernetes awareness).
-- CI/CD pipelines (see [Pipeline](../Phase14/Pipeline.md), [DevOps](../Phase14/DevOps.md)).
+- CI/CD pipelines (see [Pipeline](../Phase13/Pipeline.md), [DevOps](../Phase13/DevOps.md)).
 - Environments: dev, staging, prod.
 - Infrastructure as Code (IaC) awareness.
 - Blue/green, canary, rolling deployments.

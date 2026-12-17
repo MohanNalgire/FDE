@@ -30,7 +30,7 @@ Based on *Building Microservices* by Sam Newman — chapter 8 (Monitoring).
 ## Related
 - [Microservices](Microservices.md)
 - [Microservices Testing](MicroservicesTesting.md)
-- [DevOps](../Phase14/DevOps.md)
+- [DevOps](../Phase13/DevOps.md)
 
 ---
 

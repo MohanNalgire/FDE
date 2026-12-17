@@ -5,8 +5,8 @@
 ## 5.1 Stage 1 · Legacy & Enterprise Integration (Week 12)
 
 > **Prerequisite:** Phase 1 · Stage 5; Phase 3 · Stage 3
-> **Core technologies:** Strawberry (GraphQL), gRPC, Paramiko, XML
-> **Hands-on deliverable:** Build an Anti-Corruption Layer adapter that ingests legacy XML/SFTP data into clean internal domain models.
+> **Core technologies:** Strawberry (GraphQL), gRPC, Paramiko, XML, Webhooks, OAuth2
+> **Hands-on deliverable:** Build an Anti-Corruption Layer adapter that ingests legacy XML/SFTP data into clean internal domain models, and expose a secure webhook connector with idempotent retries and audit logging.
 
 - **5.1.1** API integration styles
 	- REST (resource APIs, OpenAPI contracts, pagination)
@@ -37,7 +37,13 @@
 	- Schema mapping and validation (XSD/JSON Schema)
 	- Idempotent ingestion, deduplication and reconciliation
 - **5.1.5** Security and operations
-	- Authentication (OAuth2, mTLS, API keys, WS-Security)
-	- Secrets, certificates and SFTP keys
+	- Authentication (OAuth2 2.0, OIDC, mTLS, API keys, WS-Security)
+	- Secure credential management: vault-backed secrets, short-lived tokens, rotation, least-privilege scopes, secret scanning, no hardcoded keys
+	- Secrets, certificates and SFTP keys (issuance, rotation, revocation)
 	- Logging, tracing and error handling
 	- Retry queues and dead-letter queues
+- **5.1.6** AI connector & integration lifecycle
+	- Connector design for enterprise platforms (Salesforce, ServiceNow, Jira, Slack, SharePoint, databases, file stores)
+	- Versioned contracts, backward compatibility and deprecation policy
+	- Health checks, SLAs, replay/DLQ, idempotent sync and change-data contracts
+	- Integration lifecycle management: sandbox → pilot → production, monitoring, support ownership, runbooks

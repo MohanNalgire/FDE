@@ -1,6 +1,6 @@
 # Solution Engineer
 
-> [← Platform Engineer](../Phase14/Platform%20Engineer.html) | [↑ FDE Index](../README.md) | [SDLC →](../Phase1/SDLC.md)
+> [← Platform Engineer](../Phase13/Platform%20Engineer.html) | [↑ FDE Index](../README.md) | [SDLC →](../Phase1/SDLC.md)
 
 A solution engineer designs and demonstrates technical solutions that solve customer or business problems, often bridging sales, product, and engineering.
 
@@ -17,4 +17,4 @@ A solution engineer designs and demonstrates technical solutions that solve cust
 
 ---
 
-> [← Platform Engineer](../Phase14/Platform%20Engineer.html) | [↑ FDE Index](../README.md) | [SDLC →](../Phase1/SDLC.md)
+> [← Platform Engineer](../Phase13/Platform%20Engineer.html) | [↑ FDE Index](../README.md) | [SDLC →](../Phase1/SDLC.md)

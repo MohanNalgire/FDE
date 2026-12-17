@@ -39,17 +39,27 @@
 - **6.3.3** Service Discovery
 - **6.3.4** Saga pattern (orchestration vs. choreography)
 - **6.3.5** Strangler Fig
+- **6.3.6** Service-Oriented Architecture (SOA)
+	- SOA principles, service contracts (WSDL/SOAP), ESB, and centralized governance
+	- SOA vs. microservices: granularity, ownership, governance, transaction semantics
+	- enterprise/banking estates where SOA and microservices coexist; Strangler migration between them
 
 ## 6.4 Stage 4 · Event-Driven Messaging (Week 16)
 
 > **Prerequisite:** Phase 3 · Stage 2; Phase 6 · Stage 3
-> **Core technologies:** Apache Kafka or RabbitMQ
-> **Hands-on deliverable:** Connect your Transactional Outbox to Kafka/RabbitMQ to trigger asynchronous document processing events.
+> **Core technologies:** Apache Kafka / RabbitMQ, Schema Registry, Kafka Connect
+> **Hands-on deliverable:** Connect your Transactional Outbox to Kafka/RabbitMQ with a schema-registered event, then replay it to trigger asynchronous document processing.
 
 - **6.4.1** Pub/Sub vs. queues
+	- broker landscape: Kafka (log-based), RabbitMQ (queue-based), cloud Pub/Sub (GCP Pub/Sub, Azure Service Bus, AWS SQS/SNS) and Apache Pulsar (multi-tenant log + queue); pick per estate, not preference
 - **6.4.2** consumer groups
 - **6.4.3** partitions
 - **6.4.4** offsets
 - **6.4.5** dead-letter queues (DLQ)
 - **6.4.6** at-least-once delivery
 - **6.4.7** backpressure
+- **6.4.8** Kafka Connect and schema registry; contract evolution and compatibility checks
+- **6.4.9** exactly-once semantics vs. at-least-once plus idempotent consumers
+- **6.4.10** consumer rebalancing and partition assignment strategies
+- **6.4.11** log compaction, retention and replay for event history
+- **6.4.12** stream-processing basics: windowing, joins and stateful aggregation

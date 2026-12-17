@@ -16,7 +16,7 @@ DevOps is a set of practices that combines software development and IT operation
 - [SysOps](SysOps.md)
 - [NoOps](NoOps.md)
 - [CloudOps](CloudOps.md)
-- [FinOps](../Phase16/FinOps.md)
+- [FinOps](../Phase15/FinOps.md)
 
 ---
 

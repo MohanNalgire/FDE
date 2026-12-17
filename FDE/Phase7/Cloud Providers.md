@@ -16,7 +16,7 @@ A cloud provider typically provides:
 - **Global delivery:** Regions and availability zones for performance and resilience
 - **Billing & management:** Usage tracking, cost tools, APIs, dashboards
 
-Related: [Cloud](Cloud.md), [Multi-Cloud](Multi-Cloud.md), [FinOps](../Phase16/FinOps.md)
+Related: [Cloud](Cloud.md), [Multi-Cloud](Multi-Cloud.md), [FinOps](../Phase15/FinOps.md)
 
 ---
 
@@ -150,7 +150,7 @@ Many organizations use more than one provider.
 - **Hybrid cloud:** Mix private/on-prem with public cloud
 - **[Multi-Cloud](Multi-Cloud.md):** Use multiple providers for resilience, best-of-breed services, or lock-in reduction
 
-Related: [CloudOps](../Phase14/CloudOps.md), [FinOps](../Phase16/FinOps.md), [DevOps](../Phase14/DevOps.md)
+Related: [CloudOps](../Phase13/CloudOps.md), [FinOps](../Phase15/FinOps.md), [DevOps](../Phase13/DevOps.md)
 
 ## Related Notes
 - [Cloud](Cloud.md)
@@ -158,8 +158,8 @@ Related: [CloudOps](../Phase14/CloudOps.md), [FinOps](../Phase16/FinOps.md), [De
 - [AWS](AWS.md)
 - [Azure](Azure.md)
 - [GCP](GCP.md)
-- [DevOps](../Phase14/DevOps.md)
-- [FinOps](../Phase16/FinOps.md)
+- [DevOps](../Phase13/DevOps.md)
+- [FinOps](../Phase15/FinOps.md)
 
 ## Sources
 - [Synergy Research Group (via CRN): Cloud Market Share Q4 2025](https://www.crn.com/news/cloud/2026/cloud-market-share-q4-2025-aws-dips-microsoft-and-google-show-growth)

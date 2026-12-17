@@ -2,7 +2,9 @@
 
 > [← Phase 3](Phase3.md) | [↑ FDE Index](../../README.md) | [Phase 5 →](Phase5.md)
 
-## 4.1 Stage 1 · HTML & CSS foundations (Week 6)
+> **Track note:** the five frontend topics run in parallel with Phases 2–3 (Weeks 6–7) and are not counted among the 56 master stages.
+
+## 4.1 Frontend Topic 1 · HTML & CSS foundations (Week 6)
 
 > **Core technologies:** HTML5, CSS3
 > **Hands-on deliverable:** Build a responsive multi-page static site with semantic HTML and Flexbox/Grid layouts.
@@ -13,7 +15,8 @@
 - Responsive design and media queries
 - Typography, color and spacing
 - Browser dev tools (inspector, layout, network)
-## 4.2 Stage 2 · JavaScript & TypeScript (Week 6)
+
+## 4.2 Frontend Topic 2 · JavaScript & TypeScript (Week 6)
 
 > **Core technologies:** JavaScript (ES2023), TypeScript, npm, Vite
 > **Hands-on deliverable:** Implement a typed todo app with DOM events, ES modules and fetch.
@@ -24,7 +27,8 @@
 - Promises and error handling
 - TypeScript types, interfaces and narrowing
 - Tooling (npm, tsconfig, Vite)
-## 4.3 Stage 3 · Frontend framework (React) (Week 7)
+
+## 4.3 Frontend Topic 3 · Frontend framework (React) (Week 7)
 
 > **Core technologies:** React, React Router
 > **Hands-on deliverable:** Rebuild the todo app in React with components, props and hooks.
@@ -35,7 +39,9 @@
 - Routing (React Router)
 - Forms and controlled inputs
 - Component composition patterns
-## 4.4 Stage 4 · State, forms & API integration (Week 7)
+- Framework equivalents: React is the taught default; Next.js (React meta-framework) and Angular map onto the same component/state/API concepts
+
+## 4.4 Frontend Topic 4 · State, forms & API integration (Week 7)
 
 > **Core technologies:** React, REST/GraphQL, Server-Sent Events
 > **Hands-on deliverable:** Consume your FastAPI service with loading/error states and validated forms.
@@ -46,7 +52,8 @@
 - Form validation (client + server)
 - Auth flows (tokens, cookies, CORS)
 - Real-time updates (SSE, WebSocket)
-## 4.5 Stage 5 · Quality & delivery (Week 7)
+
+## 4.5 Frontend Topic 5 · Quality & delivery (Week 7)
 
 > **Core technologies:** ESLint, Vitest, Playwright
 > **Hands-on deliverable:** Add accessibility checks, component/E2E tests and a production Vite build.

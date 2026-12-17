@@ -1,6 +1,6 @@
 # CloudOps
 
-> [← NoOps](NoOps.md) | [↑ FDE Index](../README.md) | [FinOps →](../Phase16/FinOps.md)
+> [← NoOps](NoOps.md) | [↑ FDE Index](../README.md) | [FinOps →](../Phase15/FinOps.md)
 
 CloudOps is the practice of managing and optimizing cloud infrastructure and services.
 
@@ -13,8 +13,8 @@ CloudOps is the practice of managing and optimizing cloud infrastructure and ser
 ## Related
 - [DevOps](DevOps.md)
 - [Cloud](../Phase7/Cloud.md)
-- [FinOps](../Phase16/FinOps.md)
+- [FinOps](../Phase15/FinOps.md)
 
 ---
 
-> [← NoOps](NoOps.md) | [↑ FDE Index](../README.md) | [FinOps →](../Phase16/FinOps.md)
+> [← NoOps](NoOps.md) | [↑ FDE Index](../README.md) | [FinOps →](../Phase15/FinOps.md)

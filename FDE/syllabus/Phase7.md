@@ -8,7 +8,7 @@
 > **Core technologies:** Kong / API Gateway, VPC, Cloudflare
 > **Hands-on deliverable:** Design an enterprise network topology connecting a cloud backend to a client's private on-prem network.
 
-- **7.1.1** API Gateways
+- **7.1.1** API Gateways (Kong, AWS API Gateway, Apigee) — routing, rate limiting, auth offload and developer portal; choose per client estate
 - **7.1.2** reverse proxies
 - **7.1.3** VPC isolation
 - **7.1.4** private subnets

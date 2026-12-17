@@ -2,7 +2,7 @@
 
 > [← Phase 8](Phase8.md) | [↑ FDE Index](../../README.md) | [Phase 10 →](Phase10.md)
 
-## 9.1 Stage 1 · Zero-to-One Rapid Prototyping Sprints (Week 34)
+## 9.1 Stage 1 · Zero-to-One Rapid Prototyping Sprints (Week 35)
 
 > **Prerequisite:** Phase 8 · Stages 3, 6
 > **Core technologies:** Cursor, Claude Code, SQLite, FastAPI
@@ -12,7 +12,7 @@
 - **9.1.2** ruthless scope cutting (mocking vs. building)
 - **9.1.3** spec-driven coding (intent.md, CLAUDE.md)
 
-## 9.2 Stage 2 · Interactive Frontend UI (Week 35)
+## 9.2 Stage 2 · Interactive Frontend UI (Week 36)
 
 > **Prerequisite:** Phase 3 · Stage 3; Phase 8 · Stage 6; Phase 9 · Stage 1
 > **Core technologies:** Streamlit or React + TypeScript

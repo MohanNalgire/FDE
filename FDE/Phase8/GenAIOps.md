@@ -1,6 +1,6 @@
 # GenAIOps
 
-> [← AIOps](../Phase17/AIOps.md) | [↑ FDE Index](../README.md) | [LLMOps →](LLMOps.md)
+> [← AIOps](../Phase16/AIOps.md) | [↑ FDE Index](../README.md) | [LLMOps →](LLMOps.md)
 
 GenAIOps focuses on operating and governing generative AI applications in production.
 
@@ -17,4 +17,4 @@ GenAIOps focuses on operating and governing generative AI applications in produc
 
 ---
 
-> [← AIOps](../Phase17/AIOps.md) | [↑ FDE Index](../README.md) | [LLMOps →](LLMOps.md)
+> [← AIOps](../Phase16/AIOps.md) | [↑ FDE Index](../README.md) | [LLMOps →](LLMOps.md)

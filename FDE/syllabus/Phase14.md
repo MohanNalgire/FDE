@@ -1,42 +1,32 @@
-# Phase 14: Cloud-Native Deployment
+# Phase 14: Rollouts
 
 > [← Phase 13](Phase13.md) | [↑ FDE Index](../../README.md) | [Phase 15 →](Phase15.md)
 
-## 14.1 Stage 1 · Docker Containerization (Week 42)
+## 14.1 Stage 1 · Shadow Mode & Progressive Rollouts (Week 46)
 
-> **Prerequisite:** Phase 1 · Stage 1; Phase 6 · Stage 3; Phase 12 · Stage 1
-> **Core technologies:** Docker, Docker Compose
-> **Hands-on deliverable:** Package microservices, Postgres (pgvector), Redis, Kafka, and UI into one docker-compose up stack.
+> **Prerequisite:** Phase 10 · Stage 1; Phase 13 · Stage 3
+> **Core technologies:** LaunchDarkly / Unleash, Argo Rollouts
+> **Hands-on deliverable:** Configure a shadow-mode traffic splitter that logs AI vs. human responses silently before enabling user rollout.
 
-- **14.1.1** Multi-stage Dockerfiles
-- **14.1.2** container networking
-- **14.1.3** volumes
-- **14.1.4** healthchecks
-- **14.1.5** multi-service orchestration
+- **14.1.1** Shadow deployments (running AI silently beside human operators)
+- **14.1.2** feature flags
+- **14.1.3** canary traffic splitting
+- **14.1.4** UAT playbooks
+- **14.1.5** Post-production stabilization & user adoption
+	- hypercare window, defect triage, SLA/error-budget tracking, daily stand-up with client
+	- adoption metrics, reinforcement training, feedback capture, and handover-to-support checklist
+	- stabilization exit criteria and lessons-learned loop feeding Phase 19 productization
 
-## 14.2 Stage 2 · Multi-Cloud Kubernetes (Week 43)
+## 14.2 Stage 2 · Multi-Cloud AI Deployment Structures (Week 47)
 
-> **Prerequisite:** Phase 7 · Stage 4; Phase 14 · Stage 1
-> **Core technologies:** Kubernetes, Helm
-> **Hands-on deliverable:** Write portable Helm charts and deploy your multi-service stack onto Kubernetes with HPA autoscaling.
+> **Prerequisite:** Phase 7 · Stage 4; Phase 8 · Stage 7; Phase 13 · Stage 3
+> **Core technologies:** Bedrock, Azure OpenAI, Vertex AI, vLLM, LiteLLM
+> **Hands-on deliverable:** Deploy an AI Gateway (LiteLLM) routing seamlessly across Bedrock, Azure OpenAI, and Vertex AI with failover.
 
-- **14.2.1** Pods
-- **14.2.2** Deployments
-- **14.2.3** Services
-- **14.2.4** Ingress
-- **14.2.5** ConfigMaps/Secrets
-- **14.2.6** HPA autoscaling
-- **14.2.7** Helm charts across EKS
-- **14.2.8** AKS
-- **14.2.9** GKE
-- **14.2.10** OpenShift
-
-## 14.3 Stage 3 · Multi-Cloud IaC and CI/CD (Week 44)
-
-> **Prerequisite:** Phase 7 · Stage 4; Phase 11 · Stage 1; Phase 14 · Stage 2
-> **Core technologies:** Terraform / OpenTofu, GitHub Actions
-> **Hands-on deliverable:** Write modular Terraform scripts (for AWS/Azure/GCP) and a GitHub Actions workflow running Pytest/RAGAS.
-
-- **14.3.1** Multi-provider Infrastructure-as-Code modules
-- **14.3.2** workload identity federation (OIDC)
-- **14.3.3** automated test/deploy pipelines
+- **14.2.1** Private VPC Endpoints (Bedrock vs. Azure AI Foundry vs. Vertex AI)
+- **14.2.2** Self-Hosted GPU Inference (vLLM)
+- **14.2.3** AI Gateways
+- **14.2.4** Hybrid/Air-Gapped
+- **14.2.5** Managed AWS AI/ML options for LLM apps: Bedrock for managed model inference, SageMaker for training and deploying custom models; choose based on control, data residency and ops ownership
+- **14.2.6** Managed GCP agent deployment: Vertex AI Agent Engine / Gemini Enterprise Agent Runtime with persistent sessions and Memory Bank, Cloud Run/GKE alternatives, and A2A-exposed agents; see [[FDE/Phase7/GCP|GCP cloud note]]
+- **14.2.7** Managed Microsoft AI/ML options: Azure ML Studio for training/deploying models, Azure Cognitive Services (Vision/Language/Speech) for prebuilt AI capabilities, and DataRobot/AutoML platforms; choose managed service vs. custom build per client estate

@@ -29,8 +29,8 @@
 ## 3.3 Stage 3 · RESTful Backend APIs (Week 11)
 
 > **Prerequisite:** Phase 1 · Stage 2; Phase 3 · Stages 1, 2
-> **Core technologies:** FastAPI, Uvicorn, Postman
-> **Hands-on deliverable:** Build a CRUD REST API wired cleanly to your Unit of Work layer with auto-generated Swagger docs.
+> **Core technologies:** FastAPI, Flask, Uvicorn, Postman
+> **Hands-on deliverable:** Build a CRUD REST API wired cleanly to your Unit of Work layer with auto-generated Swagger docs, and expose one lightweight webhook/health endpoint in Flask to understand legacy client codebases.
 
 - **3.3.1** HTTP methods
 - **3.3.2** status codes
@@ -39,3 +39,11 @@
 - **3.3.5** middleware
 - **3.3.6** rate-limit headers
 - **3.3.7** OpenAPI docs
+- **3.3.8** FastAPI vs. Flask vs. Django
+	- FastAPI for typed, async, schema-first APIs (primary)
+	- Flask for lightweight services and legacy enterprise codebases (blueprints, request context, WSGI)
+	- Django for batteries-included enterprise apps (ORM, admin, auth, migrations) when a customer estate already standardises on it
+	- when to pick each in customer deployments
+- **3.3.9** Alternate enterprise stacks
+	- Java / Spring Boot and Node / TypeScript are common in enterprise and banking client estates
+	- the REST contract, DTOs, transactions, and patterns learned here transfer directly to those stacks

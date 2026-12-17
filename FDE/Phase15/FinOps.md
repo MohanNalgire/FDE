@@ -1,6 +1,6 @@
 # FinOps
 
-> [← CloudOps](../Phase14/CloudOps.md) | [↑ FDE Index](../README.md) | [Pipeline →](../Phase14/Pipeline.md)
+> [← CloudOps](../Phase13/CloudOps.md) | [↑ FDE Index](../README.md) | [Pipeline →](../Phase13/Pipeline.md)
 
 FinOps is a practice that brings finance, engineering, and business teams together to manage and optimize cloud costs.
 
@@ -11,10 +11,10 @@ FinOps is a practice that brings finance, engineering, and business teams togeth
 
 ## Related
 - [Cloud](../Phase7/Cloud.md)
-- [CloudOps](../Phase14/CloudOps.md)
+- [CloudOps](../Phase13/CloudOps.md)
 - [Multi-Cloud](../Phase7/Multi-Cloud.md)
-- [Pipeline](../Phase14/Pipeline.md)
+- [Pipeline](../Phase13/Pipeline.md)
 
 ---
 
-> [← CloudOps](../Phase14/CloudOps.md) | [↑ FDE Index](../README.md) | [Pipeline →](../Phase14/Pipeline.md)
+> [← CloudOps](../Phase13/CloudOps.md) | [↑ FDE Index](../README.md) | [Pipeline →](../Phase13/Pipeline.md)

@@ -29,8 +29,8 @@ Based on *Building Microservices* by Sam Newman — chapter 6 (Deployment).
 
 ## Related
 - [Microservices](Microservices.md)
-- [DevOps](../Phase14/DevOps.md)
-- [Pipeline](../Phase14/Pipeline.md)
+- [DevOps](../Phase13/DevOps.md)
+- [Pipeline](../Phase13/Pipeline.md)
 
 ---
 

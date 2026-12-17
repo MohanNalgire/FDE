@@ -19,7 +19,7 @@ Predictive AI uses historical data and models to forecast outcomes, trends, or a
 - Finance and risk management
 - Operations and supply chain
 - Healthcare risk prediction
-- IT anomaly detection ([AIOps](../Phase17/AIOps.md))
+- IT anomaly detection ([AIOps](../Phase16/AIOps.md))
 
 ## Limitations
 - Depends on data quality

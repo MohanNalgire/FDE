@@ -15,7 +15,7 @@ Microservice architectures describe how microservices are structured, deployed, 
 - [Microservices](Microservices.md)
 - [Microservices Patterns](Microservices%20Patterns.md)
 - [Cloud](../Phase7/Cloud.md)
-- [DevOps](../Phase14/DevOps.md)
+- [DevOps](../Phase13/DevOps.md)
 
 ---
 

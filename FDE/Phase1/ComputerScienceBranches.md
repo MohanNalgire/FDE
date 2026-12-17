@@ -69,7 +69,7 @@ graph TD
 ### 2. Software & Infrastructure
 - **Software Engineering:** SDLC, system design, testing — see [SDLC](SDLC.md) and [Software Engineer](Software%20Engineer.md).
 - **Web & Mobile Development:** frontend, backend, APIs — see [API](../Phase3/API.md).
-- **Cloud Computing & DevOps:** containers, CI/CD, infrastructure — see [Cloud](../Phase7/Cloud.md), [DevOps](../Phase14/DevOps.md), and [Microservices](../Phase6/Microservices.md).
+- **Cloud Computing & DevOps:** containers, CI/CD, infrastructure — see [Cloud](../Phase7/Cloud.md), [DevOps](../Phase13/DevOps.md), and [Microservices](../Phase6/Microservices.md).
 - **HCI & Computer Graphics:** UI/UX, 3D rendering, game development.
 
 ### 3. Data, AI & Security
@@ -113,7 +113,7 @@ See the at-a-glance priority table in [README_old](../README.md) for the topic-b
 ## Related
 - [Foundation & learn languages](Foundation%20%26%20learn%20languages.md)
 - [Data Structure](Data%20Structure.md) · [System Design](../Phase6/System%20Design.md) · [System architecture](../Phase6/System%20architecture.md)
-- [Microservices](../Phase6/Microservices.md) · [API](../Phase3/API.md) · [Cloud](../Phase7/Cloud.md) · [DevOps](../Phase14/DevOps.md)
+- [Microservices](../Phase6/Microservices.md) · [API](../Phase3/API.md) · [Cloud](../Phase7/Cloud.md) · [DevOps](../Phase13/DevOps.md)
 - [Artificial Intelligence](../Phase8/AI.md) · [DataOps](../Phase8/DataOps.md)
 
 ---

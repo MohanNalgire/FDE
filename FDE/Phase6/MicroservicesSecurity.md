@@ -30,7 +30,7 @@ Based on *Building Microservices* by Sam Newman — chapter 9 (Security).
 ## Related
 - [Microservices](Microservices.md)
 - [API](../Phase3/API.md)
-- [DevSecOps](../Phase14/DevSecOps.md)
+- [DevSecOps](../Phase13/DevSecOps.md)
 
 ---
 

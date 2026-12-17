@@ -15,7 +15,7 @@ An AI workflow is a structured sequence of steps that uses AI models and tools t
 - [AI Agents](AI%20Agents.md)
 - [Agentic AI](Agentic%20AI.md)
 - [RAG](RAG.md)
-- [Pipeline](../Phase14/Pipeline.md)
+- [Pipeline](../Phase13/Pipeline.md)
 - [Ways to interact with AI](Ways%20to%20interact%20with%20AI.md)
 
 ---

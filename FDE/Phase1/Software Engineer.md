@@ -1,6 +1,6 @@
 # Software Engineer
 
-> [← BizOps](../Phase16/BizOps.md) | [↑ FDE Index](../README.md) | [Software Architecture →](../Phase6/Software%20Architecture.md)
+> [← BizOps](../Phase15/BizOps.md) | [↑ FDE Index](../README.md) | [Software Architecture →](../Phase6/Software%20Architecture.md)
 
 A software engineer designs, builds, tests, and maintains software systems.
 
@@ -17,4 +17,4 @@ A software engineer designs, builds, tests, and maintains software systems.
 
 ---
 
-> [← BizOps](../Phase16/BizOps.md) | [↑ FDE Index](../README.md) | [Software Architecture →](../Phase6/Software%20Architecture.md)
+> [← BizOps](../Phase15/BizOps.md) | [↑ FDE Index](../README.md) | [Software Architecture →](../Phase6/Software%20Architecture.md)

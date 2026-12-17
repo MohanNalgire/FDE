@@ -33,9 +33,9 @@ Instead of buying and maintaining hardware in a local data center, organizations
 - Access to managed services (databases, AI, analytics, security)
 
 ### Related
-- [DevOps](../Phase14/DevOps.md)
-- [CloudOps](../Phase14/CloudOps.md)
-- [FinOps](../Phase16/FinOps.md)
+- [DevOps](../Phase13/DevOps.md)
+- [CloudOps](../Phase13/CloudOps.md)
+- [FinOps](../Phase15/FinOps.md)
 - [Multi-Cloud](Multi-Cloud.md)
 
 ---
@@ -96,7 +96,7 @@ Deployment models define **where cloud infrastructure runs** and **who can acces
 - **Cons:**
   - Operational complexity
   - Different APIs, billing, security models
-  - Requires strong governance and [FinOps](../Phase16/FinOps.md)
+  - Requires strong governance and [FinOps](../Phase15/FinOps.md)
 - **Best for:** Organizations needing redundancy, specialized services, or vendor diversification.
 - **Related:** [Multi-Cloud](Multi-Cloud.md)
 
@@ -246,7 +246,7 @@ Cloud services are the actual capabilities offered by providers.
 - Monitoring, logging, observability
 - Infrastructure as Code (IaC)
 - Configuration and patch management
-- Related: [DevOps](../Phase14/DevOps.md), [Pipeline](../Phase14/Pipeline.md)
+- Related: [DevOps](../Phase13/DevOps.md), [Pipeline](../Phase13/Pipeline.md)
 
 ### 5.7 Data, Analytics, and AI Services
 - Data lakes and warehouses
@@ -254,7 +254,7 @@ Cloud services are the actual capabilities offered by providers.
 - Streaming data platforms
 - Machine learning platforms
 - Generative AI services
-- Related: [DataOps](../Phase8/DataOps.md), [MLOps](../Phase8/MLOps.md), [AIOps](../Phase17/AIOps.md), [LLMOps](../Phase8/LLMOps.md)
+- Related: [DataOps](../Phase8/DataOps.md), [MLOps](../Phase8/MLOps.md), [AIOps](../Phase16/AIOps.md), [LLMOps](../Phase8/LLMOps.md)
 
 ### 5.8 Application and Integration Services
 - API gateways
@@ -307,7 +307,7 @@ Cloud services are the actual capabilities offered by providers.
 
 ## 8) Challenges and Risks
 
-- **Cost overruns:** Poor monitoring can increase bills (use [FinOps](../Phase16/FinOps.md)).
+- **Cost overruns:** Poor monitoring can increase bills (use [FinOps](../Phase15/FinOps.md)).
 - **Vendor lock-in:** Hard to migrate if tightly coupled to provider services.
 - **Security misconfiguration:** Common cause of cloud incidents.
 - **Compliance complexity:** Data residency/regulatory requirements.
@@ -354,9 +354,9 @@ Cloud services are the actual capabilities offered by providers.
 - [AWS](AWS.md)
 - [Azure](Azure.md)
 - [GCP](GCP.md)
-- [DevOps](../Phase14/DevOps.md)
-- [CloudOps](../Phase14/CloudOps.md)
-- [FinOps](../Phase16/FinOps.md)
+- [DevOps](../Phase13/DevOps.md)
+- [CloudOps](../Phase13/CloudOps.md)
+- [FinOps](../Phase15/FinOps.md)
 - [API](../Phase3/API.md)
 - [Microservices](../Phase6/Microservices.md)
 

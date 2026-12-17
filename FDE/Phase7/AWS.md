@@ -13,7 +13,7 @@ Amazon Web Services (AWS) is a cloud computing platform providing a broad set of
 ## Related
 - [Cloud](Cloud.md)
 - [Multi-Cloud](Multi-Cloud.md)
-- [DevOps](../Phase14/DevOps.md)
+- [DevOps](../Phase13/DevOps.md)
 
 ---
 
