@@ -17,13 +17,13 @@
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "README.md",
+                    "file": "FDE/syllabus/Phase8.md",
                     "mode": "source",
                     "source": false,
                     "backlinks": false
                   },
                   "icon": "lucide-file",
-                  "title": "README"
+                  "title": "Phase8"
                 }
               },
               {
@@ -277,7 +277,9 @@
   },
   "active": "f71d84dd34bd4c60",
   "lastOpenFiles": [
+    "FDE/syllabus/Phase8.md",
     "README.md",
+    "FDE/Master FDE Syllabus.md",
     "FDE/Phase8/Phase 8 Topics.md",
     "FDE/Phase8/Multimodal and Voice AI.md",
     "FDE/Phase8/AI Connectors and Copilot Extensions.md",
@@ -306,10 +308,8 @@
     "FDE/Phase16/AIOps.md",
     "FDE/Phase16",
     "FDE/Phase15/FinOps.md",
-    "FDE/Phase15/BizOps.md",
     "FDE/Phase15",
     "FDE/Phase14",
-    "FDE/Phase13/Docker/Container.md",
     "FDE/Phase13/Docker",
     "FDE/Phase13",
     "FDE/Phase12",

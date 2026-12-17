@@ -6,9 +6,9 @@ sessionId: "ses_d7c4a32c2ffeXEmgYyeg0ryjec"
 model: '{"baseModelId":"opencode/subq-savant-1.4-free","effort":"low"}'
 tags:
   - copilot-conversation
-lastReplyAt: 1797509305490
+lastReplyAt: 1797511168548
 topic: "Phase markdown, Multimodel AI move"
-usage: '{"usedTokens":276168,"contextWindow":4194304,"updatedAt":1797509305479}'
+usage: '{"usedTokens":313000,"contextWindow":4194304,"updatedAt":1797511168544}'
 ---
 
 **user**: i have updated the phase names properly i want to fix that for markdown syntax properly and i want to move the Multimodel AI to Ai Engineering only
@@ -169,3 +169,65 @@ Each note follows the vault's note style (title, index/syllabus nav, companion-s
 - No existing note was overwritten; all 16 files are new.
 <!-- copilot-message {"tools":["read (read): FDE/Phase8/RAG.md","read (read): FDE/Phase8/KnowledgeGraph.md","read (read): FDE/Phase8/LLM.md","write (edit): FDE/Phase8/AI Engineering Foundations.md","write (edit): FDE/Phase8/Transformers.md","write (edit): FDE/Phase8/Data Ingestion and Cleaning.md","write (edit): FDE/Phase8/Data Labeling and Active Learning.md","write (edit): FDE/Phase8/Prompt Engineering and Structured Outputs.md","write (edit): FDE/Phase8/Vector Embeddings and Search.md","write (edit): FDE/Phase8/Tool Calling and MCP.md","write (edit): FDE/Phase8/AI Architecture.md","write (edit): FDE/Phase8/Intent Routing.md","write (edit): FDE/Phase8/Fine-Tuning and Model Customization.md","write (edit): FDE/Phase8/Agentic AI Concepts.md","write (edit): FDE/Phase8/Agentic Workflows.md","write (edit): FDE/Phase8/AI SDLC and Evals.md","write (edit): FDE/Phase8/AI Connectors and Copilot Extensions.md","write (edit): FDE/Phase8/Multimodal and Voice AI.md","write (edit): FDE/Phase8/Phase 8 Topics.md","function Slug([string]$s) { $s = $s.ToLowerInvariant(); $s = $s -replace '[^a-z0-9 \\-_]', ''; $s = $s -replace ' ', '-'; return $s } $files = Get-ChildItem FDE\\Phase8 -Filter *.md $bad=@() foreach ($f in $files) { $t=[System.IO.File]::ReadAllText($f.FullName) foreach ($m in [regex]::Matches($t, '\\[\\[([^\\]|#]+)(#[^\\]|]+)?(\\|[^\\]]*)?\\]\\]')) { $target=$m.Groups[1].Value.Trim(); $anchor=$m.Groups[2].Value.TrimStart('#') $path = \"$target.md\" if (-not (Test-Path $path)) { $bad += (\"{0}: missing [[{1}]]\" -f $f.Name, $target); continue } if ($anchor) { $heads = Get-Content $path | Where-Object { $_ -match '^#{1,4} ' } | ForEach-Object { Slug (($_ -replace '^#{1,4}\\s+','').Trim()) } if ((Slug $anchor) -notin $heads) { $bad += (\"{0}: anchor [[{1}#{2}]] not found\" -f $f.Name, $target, $anchor) } } } } if ($bad) { $bad } else { 'all wikilinks and anchors in FDE/Phase8 resolve' } (execute)","[3 more tool calls]"]} -->
 [Timestamp: 2026/12/17 17:32:49]
+
+**user**: 
+
+## Master FDE Syllabus: Sequential Tracks, Job Roles, SDLC & AI-SDLC 
+click a separate page and from REAME.md provide a link to this page after all the phases
+<!-- copilot-message {"notes":["README.md"]} -->
+[Timestamp: 2026/12/17 17:59:29]
+
+**ai**: Done.
+
+## What changed
+
+**New page:** [[FDE/Master FDE Syllabus|Master FDE Syllabus]] (`FDE/Master FDE Syllabus.md`)
+- Contains the full `Master FDE Syllabus: Sequential Tracks, Job Roles, SDLC & AI-SDLC` table (all 56 rows, tracks, job roles, SDLC/AI-SDLC alignment).
+- Has its own title, index nav, and the stage-numbering note (now linking back to the README Phase Overview anchor).
+- Ends with a link back to the syllabus.
+
+**README.md**
+- Removed the master table section (it now lives only on the separate page).
+- Added the link at the very end, after the last phase (Phase 21):
+
+```markdown
+> [→ Master FDE Syllabus: Sequential Tracks, Job Roles, SDLC & AI-SDLC](FDE/Master%20FDE%20Syllabus.md)
+```
+
+## Verified
+- The new page has 56 table rows and 56 `P<n> · Stage <n>` labels - nothing lost in the move.
+- README's TOC and Phase Overview are untouched; the TOC anchors still resolve.
+- Both directions link correctly: README → master page, master page → `FDE/README.md` and root `README.md`.
+<!-- copilot-message {"tools":["read (read): README.md","$p = 'README.md' $enc = New-Object System.Text.UTF8Encoding($false) $lines = [System.IO.File]::ReadAllLines($p) $start = -1; $end = -1 for ($i=0; $i -lt $lines.Count; $i++) { if ($lines[$i] -match '^## Master FDE Syllabus') { $start = $i } if ($start -ge 0 -and $lines[$i] -match '^## Phase Overview') { $end = $i; break } } if ($start -lt 0 -or $end -lt 0) { throw \"section not found\" } $section = $lines[$start..($end-1)] $title = $section[0] -replace '^## ','# ' $body = @($section[1..($section.Count-1)]) while ($body.Count -gt 0 -and $body[-1].Trim() -eq '') { $body = @($body[0..($body.Count-2)]) } $new = @( $title, '', '\u003e [← FDE Index](README.md) | [↑ Main Index](../README.md) | [FDE Syllabus](../README.md)', '' ) + $body + @( '', '---', '', '\u003e [← Back to the FDE Syllabus](../README.md)' ) [System.IO.File]::WriteAllText((Join-Path (Get-Location) 'FDE\\Master FDE Syllabus.md'), ($new -join \"`n\") + \"`n\", $enc) $readme = @($lines[0..($start-1)]) + @($lines[$end..($lines.Count-1)]) [System.IO.File]::WriteAllText((Join-Path (Get-Location) $p), ($readme -join \"`n\") + \"`n\", $enc) Write-Output (\"moved section: lines {0}-{1}; new README lines: {2}\" -f ($start+1), $end, $readme.Count) (execute)","edit (edit): README.md","read (read): FDE/Master FDE Syllabus.md","$p='FDE\\Master FDE Syllabus.md'; \"lines: $((Get-Content $p).Count)\"; \"table rows: $((Select-String -Path $p -Pattern '^\\| \\*\\*Track').Count)\"; \"stage labels: $((Select-String -Path $p -Pattern '\\*\\*P\\d+ · Stage \\d+\\*\\*' -AllMatches | ForEach-Object { $_.Matches }).Count)\"; Get-Content $p | Select-Object -Last 6 (execute)","edit (edit): FDE/Master FDE Syllabus.md"]} -->
+[Timestamp: 2026/12/17 17:59:29]
+
+**user**: keep the columns same in all phases in the README.md file properly with same format
+<!-- copilot-message {"notes":["README.md"]} -->
+[Timestamp: 2026/12/17 18:01:48]
+
+**ai**: All 21 phase tables in `README.md` now use the same 9-column format.
+
+## Standard columns
+```
+Stage | Name | Duration | Prerequisite | Core Technologies | Key Topics | Core Objective | Graduation Milestone | Phase Page
+```
+
+## What I did
+- For every phase, kept the existing curated `Name`, `Duration`, `Core Objective` and `Graduation Milestone`, and filled the three new columns from the matching stage in that phase's syllabus file:
+  - **Prerequisite** from the stage's prerequisite line
+  - **Core Technologies** from its core-technologies line
+  - **Key Topics** from its top-level topic bullets (joined with `<br>`)
+- Added the missing **Phase Page** column to the Phase 8 table, so it now matches the rest.
+- Phase 4's five parallel rows stay as `Topic 1–5` but use the same columns.
+- Escaped pipes inside wikilinks (`[[path\|alias]]`) so they don't break table cells.
+- Left the tables' section headings, TOC and notes untouched.
+
+## Verified
+- **21 tables**, all with the identical header and separator row.
+- **65 data rows** total - exactly the number of stages/topics across the 21 phase files (nothing lost or duplicated).
+- Every row parses to **9 columns** (escaped pipes counted as literal text).
+- All 21 TOC anchors still resolve.
+
+A backup of the previous README was kept outside the vault in `%TEMP%\README.before-columns.md`.
+<!-- copilot-message {"tools":["$r = Get-Content README.md $counts = @{} $cur = 0 foreach ($l in $r) { if ($l -match '^### \\[Phase (\\d+):') { $cur = [int]$matches[1]; $counts[$cur] = 0; continue } if ($cur -gt 0 -and $l -match '^\\| (?:Topic |\\d+ )') { $counts[$cur]++ } } for ($n=1; $n -le 21; $n++) { $file = (Select-String -Path \"FDE\\syllabus\\Phase$n.md\" -Pattern '^## \\d+\\.\\d+ (?:Stage|Frontend Topic)').Count \"Phase{0}: README rows {1} / file stages {2}\" -f $n, $counts[$n], $file } (execute)","Copy-Item README.md \"$env:TEMP\\README.before-columns.md\" -Force; Write-Output \"backup: $env:TEMP\\README.before-columns.md\" (execute)","$code = @' $p = 'README.md' $enc = New-Object System.Text.UTF8Encoding($false) $data = @{} for ($n = 1; $n -le 21; $n++) { $pf = \"FDE\\syllabus\\Phase$n.md\" $fl = [System.IO.File]::ReadAllLines((Join-Path (Get-Location) $pf)) $blocks = New-Object System.Collections.Generic.List[object] $cur = $null foreach ($l in $fl) { if ($l -match '^## \\d+\\.\\d+ (?:Stage|Frontend Topic)') { if ($cur) { $blocks.Add($cur) } $cur = [pscustomobject]@{ Pre = ''; Tech = ''; Topics = (New-Object System.Collections.Generic.List[string]) } continue } if (-not $cur) { continue } if ($l -match '^\u003e \\*\\*Prerequisite:\\*\\*\\s*(.+)$') { $cur.Pre = $matches[1].Trim() } elseif ($l -match '^\u003e \\*\\*Core technologies:\\*\\*\\s*(.+)$') { $cur.Tech = $matches[1].Trim() } elseif ($l -match '^- (.+)$') { $t = $matches[1].Trim() $t = $t -replace '^\\*\\*[\\d.]+\\*\\*\\s*', '' $cur.Topics.Add($t) } } if ($cur) { $blocks.Add($cur) } $data[$n] = $blocks } $lines = [System.IO.File]::ReadAllLines((Join-Path (Get-Location) $p)) $out = New-Object System.Collections.Generic.List[string] $i = 0 while ($i -lt $lines.Count) { $l = $lines[$i] if ($l -match '^### \\[Phase (\\d+):') { $n = [int]$matches[1] $out.Add($l); $i++ while ($i -lt $lines.Count -and $lines[$i] -notmatch '^\\|\\s*(Stage|Topic)\\s*\\|') { $out.Add($lines[$i]); $i++ } if ($i -ge $lines.Count) { break } $i += 2 $rows = New-Object System.Collections.Generic.List[object] while ($i -lt $lines.Count -and $lines[$i].StartsWith('|')) { $cells = @(($lines[$i].Trim('|') -split '\\|') | ForEach-Object { $_.Trim() }) $rows.Add($cells); $i++ } $out.Add('| Stage | Name | Duration | Prerequisite | Core Technologies | Key Topics | Core Objective | Graduation Milestone | Phase Page |') $out.Add('| --- | --- | --- | --- | --- | --- | --- | --- | --- |') for ($r = 0; $r -lt $rows.Count; $r++) { $c = $rows[$r] $b = $data[$n][$r] if ($n -eq 8) { $stage=$c[0]; $name=$c[1]; $dur=$c[2]; $pre=$c[3]; $tech=$c[4]; $topics=$c[5]; $obj=$c[6]; $ms=$c[7] $page = '[Phase8.md](FDE/syllabus/Phase8.md)' } else { $stage=$c[0]; $name=$c[1]; $dur=$c[2]; $obj=$c[3]; $ms=$c[4]; $page=$c[5] $pre = if ($b.Pre) { $b.Pre } else { '—' } $tech = if ($b.Tech) { $b.Tech } else { '—' } $topics = if ($b.Topics.Count) { $b.Topics -join '<br\u003e' } else { '—' } } $cells = @($stage,$name,$dur,$pre,$tech,$topics,$obj,$ms,$page) | ForEach-Object { $_ -replace '\\|', '\\|' } $out.Add('| ' + ($cells -join ' | ') + ' |') } continue } $out.Add($l); $i++ } [System.IO.File]::WriteAllText((Join-Path (Get-Location) $p), ($out -join \"`n\") + \"`n\", $enc) Write-Output \"done: $($out.Count) lines\" '@ Set-Content -Path \"$env:TEMP\\rebuild-columns.ps1\" -Value $code -Encoding UTF8 & powershell -NoProfile -ExecutionPolicy Bypass -File \"$env:TEMP\\rebuild-columns.ps1\" (execute)","write (edit)","powershell -NoProfile -ExecutionPolicy Bypass -File \"$env:TEMP\\rebuild-columns.ps1\" (execute)","read (read): README.md","Select-String -Path README.md -Pattern '^\\| 14 \\| Real-Time', '^\\| Topic 1 ', '^\\| 7 \\| Tool Calling' | ForEach-Object { $_.Line.Substring(0,[Math]::Min(400,$_.Line.Length)) } (execute)","$lines = Get-Content README.md $rows = New-Object System.Collections.Generic.List[string] $start = 0 $issues = @(); $tables = 0 for ($i=0; $i -le $lines.Count; $i++) { $l = if ($i -lt $lines.Count) { $lines[$i] } else { '' } if ($l.StartsWith('|')) { if ($rows.Count -eq 0) { $start = $i+1 }; $rows.Add($l) } elseif ($rows.Count -gt 0) { $tables++ $counts = $rows | ForEach-Object { (($_).Trim('|') -split '\\|').Count } if (($counts | Sort-Object -Unique).Count -gt 1) { $issues += (\"table at line {0}: cell counts {1}\" -f $start, (($counts | Sort-Object -Unique) -join '/')) } $rows.Clear() } } \"tables: $tables\"; if ($issues) { $issues } else { 'all tables consistent' } $cols = Select-String -Path README.md -Pattern '^\\| Stage \\| Name' | ForEach-Object { (($_.Line.Trim('|') -split '\\|').Count) } \"phase table headers found: $($cols.Count); column counts: $(($cols | Sort-Object -Unique) -join ',')\" (execute)","$lines = Get-Content README.md foreach ($n in 152,165,171) { $l=$lines[$n-1]; \"line $n : $(($l.Trim('|') -split '\\|').Count) cells\"; $parts = $l.Trim('|') -split '\\|'; for($k=0;$k -lt $parts.Count;$k++){ if($parts[$k] -match '\\|'){ \" cell $k contains pipe: $($parts[$k])\" } }; $l.Substring(0,[Math]::Min(500,$l.Length)) } (execute)","$lines = Get-Content README.md for ($i=0; $i -lt $lines.Count; $i++) { if ($lines[$i].StartsWith('|')) { $c = ($lines[$i].Trim('|') -split '\\|').Count if ($c -ne 9) { \"line $($i+1): $c cells :: $($lines[$i].Substring(0,[Math]::Min(300,$lines[$i].Length)))\" } } } (execute)","$lines = Get-Content README.md foreach ($n in 155,167,173) { \"=== line $n ===\" $parts = $lines[$n-1].Trim('|') -split '\\|' for ($k=0;$k -lt $parts.Count;$k++){ \" [$k] $($parts[$k].Trim().Substring(0,[Math]::Min(120,$parts[$k].Trim().Length)))\" } } (execute)","$l = (Get-Content README.md)[154] if ($l -match 'GCP') { $idx = $l.IndexOf('GCP cloud'); $l.Substring([Math]::Max(0,$idx-80), 120) } $l2 = (Get-Content README.md)[172] $idx2 = $l2.IndexOf('Phase 5]]') if ($idx2 -ge 0) { $l2.Substring([Math]::Max(0,$idx2-60), 120) } (execute)","$lines = Get-Content FDE\\syllabus\\Phase1.md $s = ($lines | Select-String '^## 1\\.2').LineNumber $e = ($lines | Select-String '^## 1\\.3').LineNumber $lines[($s-1)..($e-2)] (execute)","$lines = Get-Content README.md $bad = @() for ($i=0; $i -lt $lines.Count; $i++) { if ($lines[$i].StartsWith('|')) { $tmp = $lines[$i] -replace '\\\\\\|', '§' $c = ($tmp.Trim('|') -split '\\|').Count if ($c -ne 9) { $bad += \"line $($i+1): $c cells\" } } } if ($bad) { $bad } else { 'all table rows have 9 columns (escaped pipes counted literally)' } (execute)","$lines = Get-Content README.md $dataRows = 0; $tables=0; $inTable=$false; $k=0 foreach ($l in $lines) { if ($l.StartsWith('|')) { if (-not $inTable) { $inTable=$true; $tables++; $k=0 } $k++ if ($k -gt 2) { $dataRows++ } } else { $inTable=$false } } \"tables: $tables; data rows: $dataRows (expected 65)\" Select-String -Path README.md -Pattern '^\\| 1 \\| AI Engineering Foundations' | ForEach-Object { $_.Line.Substring(0,[Math]::Min(450,$_.Line.Length)) } (execute)","function Slug([string]$s) { $s = $s.ToLowerInvariant(); $s = $s -replace '[^a-z0-9 \\-_]', ''; $s = $s -replace ' ', '-'; return $s } $lines = Get-Content README.md $headings = @{} foreach ($l in $lines) { if ($l -match '^###\\s+(.+)') { $txt = $matches[1] -replace '\\[([^\\]]+)\\]\\([^)]+\\)', '$1'; $headings[(Slug $txt)] = $txt } } $toc = @(); foreach ($l in $lines) { if ($l -match '^- \\[(.+?)\\]\\(#(.+?)\\)') { $toc += $matches[2] } } $broken = $toc | Where-Object { -not $headings.ContainsKey($_) } \"TOC: $($toc.Count) links; broken: $($broken.Count)\" git diff --stat -- README.md (execute)"]} -->
+[Timestamp: 2026/12/17 18:01:48]
