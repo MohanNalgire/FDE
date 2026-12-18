@@ -74,7 +74,7 @@
                   },
                   "pinned": true,
                   "icon": "terminal:tab-bezel",
-                  "title": "C:\\Windows\\System32\\cmd.exe - git  add ."
+                  "title": "C:\\Windows\\System32\\cmd.exe"
                 }
               }
             ]
@@ -243,7 +243,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 555.0999755859375
+    "width": 356.699951171875
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -310,4 +310,6 @@
     "quartz/public/phase3/index-og-image.webp",
     "quartz/public/phase18/index-og-image.webp",
     "quartz/docs/Canvas.canvas",
-    "Untitled.
+    "Untitled.canvas"
+  ]
+}

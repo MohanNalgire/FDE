@@ -3,12 +3,12 @@ epoch: 1797580367560
 mode: agent
 backendId: opencode
 sessionId: "ses_d77ddd724ffeKru5P0twYUg8bJ"
-model: '{"baseModelId":"opencode/big-pickle","effort":null}'
+model: '{"baseModelId":"opencode/subq-savant-1.4-free","effort":"low"}'
 tags:
   - copilot-conversation
-lastReplyAt: 1797588743068
+lastReplyAt: 1797589937229
 topic: "AI syllabus for Phase 8"
-usage: '{"usedTokens":81510,"contextWindow":200000,"updatedAt":1797588060846}'
+usage: '{"usedTokens":125351,"contextWindow":4194304,"updatedAt":1797589937225}'
 ---
 
 **user**: to define the syllabus in detail for this phase 8 use the following books 
@@ -685,3 +685,189 @@ more message: Internal error: Free usage limit reached. Connect a provider or su
 **ai**: **Error:** Internal error: Free usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
 more message: Internal error: Free usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
 [Timestamp: 2026/12/18 15:42:21]
+
+**user**: try now
+[Timestamp: 2026/12/18 15:42:58]
+
+**ai**: I'll add a proper book-style topic index to Stage 8.12 (numbered entries with linked notes and book references), and align the topic-index note.
+
+Now aligning the Stage 8.12 row in the topic-index note so it matches the syllabus index.
+
+
+<!-- copilot-message {"tools":["edit (edit): FDE/syllabus/Phase8.md","edit (edit): FDE/Phase8/Phase 8 Topics.md"]} -->
+[Timestamp: 2026/12/18 15:42:58]
+
+**user**: what exactly you are changing show me here take verification from me
+[Timestamp: 2026/12/18 15:43:48]
+
+**ai**: Here is exactly what changed and what I'm proposing. One change is **already applied**; the other was **declined** by you and is not applied.
+
+## 1. Already applied — `FDE/syllabus/Phase8.md`
+
+I inserted a topic index immediately after the Stage 8.12 header block (after the `Book reference` line, before `8.12.1`). Nothing else in the stage was altered.
+
+```markdown
+### 8.12 Topic index
+
+| § | Topic | Note | Primary reference |
+|---:|---|---|---|
+| 8.12.1 | AI SDLC vs. classic SDLC | [[FDE/Phase8/AI SDLC and Evals\|AI SDLC and Evals]] | Huyen Ch. 10 |
+| 8.12.2 | Lifecycle phases | [[FDE/Phase8/AI SDLC and Evals\|AI SDLC and Evals]] | Huyen Ch. 10 |
+| 8.12.3 | Artifacts per phase | [[FDE/Phase8/AI SDLC and Evals\|AI SDLC and Evals]] | Huyen Ch. 10 |
+| 8.12.4 | Eval-driven development | [[FDE/Phase8/AI SDLC and Evals\|AI SDLC and Evals]] | Huyen Ch. 3–4 |
+| 8.12.5 | Release strategy | [[FDE/Phase8/AI SDLC and Evals\|AI SDLC and Evals]] | Huyen Ch. 10 |
+| 8.12.6 | Responsible AI gates | [[FDE/Phase8/AI SDLC and Evals\|AI SDLC and Evals]] | Huyen Ch. 4 |
+| 8.12.7 | Roles and RACI | [[FDE/Phase8/AI SDLC and Evals\|AI SDLC and Evals]] | Huyen Ch. 10 |
+| 8.12.8 | Agentic SDLC | [[FDE/Phase8/AI Workflow\|AI Workflow]] | Huyen Ch. 6 |
+| 8.12.9 | The XOps landscape | [[FDE/Phase8/Data, AI and Specialized Domain Ops\|Data, AI and Specialized Domain Ops]] | LogicMonitor; nraman.n6 |
+| 8.12.10 | DevOps | [[FDE/Phase13/DevOps\|DevOps]] | LogicMonitor |
+| 8.12.11 | MLOps | [[FDE/Phase8/MLOps\|MLOps]] | LogicMonitor; nraman.n6 |
+| 8.12.12 | AIOps | [[FDE/Phase16/AIOps\|AIOps]] | LogicMonitor; nraman.n6 |
+| 8.12.13 | Agentic AIOps | [[FDE/Phase16/AIOps\|AIOps]] | LogicMonitor |
+| 8.12.14 | LLMOps | [[FDE/Phase8/LLMOps\|LLMOps]] | nraman.n6 |
+| 8.12.15 | GenAIOps (FMOps) | [[FDE/Phase8/GenAIOps\|GenAIOps]] | Huyen Ch. 7, 9 |
+| 8.12.16 | AgentOps | [[FDE/Phase8/Agentic Workflows\|Agentic Workflows]] | nraman.n6 |
+| 8.12.17 | Choosing the ops stack (decision framework) | [[FDE/Phase8/Data, AI and Specialized Domain Ops\|Data, AI and Specialized Domain Ops]] | LogicMonitor; nraman.n6 |
+| 8.12.18 | How the disciplines stack | [[FDE/Phase8/Data, AI and Specialized Domain Ops\|Data, AI and Specialized Domain Ops]] | LogicMonitor |
+| 8.12.19 | Model deployment & MLOps pipeline (hands-on) | [[FDE/Phase8/MLOps\|MLOps]] | Huyen Ch. 10 |
+| 8.12.20 | Kubeflow and portable ML pipelines | [[FDE/Phase8/MLOps\|MLOps]] | Huyen Ch. 10 |
+| 8.12.21 | DevSecOps | [[FDE/Phase13/DevSecOps\|DevSecOps]] | Huyen Ch. 10 |
+| 8.12.22 | Emerging-technology evaluation | [[FDE/Phase8/AI SDLC and Evals\|AI SDLC and Evals]] | Huyen Ch. 3 |
+| 8.12.23 | FDE application | [[FDE/Phase8/AI SDLC and Evals\|AI SDLC and Evals]] | Huyen Ch. 10 |
+```
+
+## 2. Declined, not applied — `FDE/Phase8/Phase 8 Topics.md`, Stage 8.12 row
+
+**Current:**
+```
+| 8.12 | AI SDLC | [[FDE/Phase8/AI SDLC and Evals|AI SDLC and Evals]], [[FDE/Phase8/MLOps|MLOps]], [[FDE/Phase8/LLMOps|LLMOps]], [[FDE/Phase8/GenAIOps|GenAIOps]] |
+```
+**Proposed:**
+```
+| 8.12 | AI SDLC | [[FDE/Phase8/AI SDLC and Evals|AI SDLC and Evals]], [[FDE/Phase8/MLOps|MLOps]], [[FDE/Phase8/LLMOps|LLMOps]], [[FDE/Phase8/GenAIOps|GenAIOps]], [[FDE/Phase8/Agentic Workflows|Agentic Workflows]], [[FDE/Phase8/Data, AI and Specialized Domain Ops|Data, AI and Specialized Domain Ops]] |
+```
+Only addition: two links (`Agentic Workflows`, `Data, AI and Specialized Domain Ops`) so the note's Stage 8.12 row matches the new syllabus index.
+
+## Please confirm
+
+1. Keep the applied index table as shown, or should I adjust it (e.g., different columns, or dotted-leader list style instead of a table)?
+2. Apply the `Phase 8 Topics.md` row change, or leave that file untouched?
+[Timestamp: 2026/12/18 15:43:48]
+
+**user**: fix issues related to page display for 8.1
+[Timestamp: 2026/12/18 15:48:10]
+
+**ai**: I'll inspect Stage 8.1 (and the top-of-file map) for anything that renders badly in Obsidian.
+
+The stage block itself looks structurally consistent with the other stages. "Page display for 8.1" likely refers to the 8.1 note page itself, so let me inspect it.
+
+Let me check the uncommitted diff for the 8.1 region to see if something recent broke its display.
+
+Let me look at how 8.1 is displayed on the README page too, since "page display" could refer to that row.
+
+8.1's structure is the same as every other stage, so the likely display problem is the header blockquote: all six fields and the numbered list run together without blank `>` separator lines, and the nested bullets rely on tab indentation, which renders inconsistently inside blockquotes. I'll normalize 8.1's header so each field is its own paragraph and the sub-bullets use explicit spaces.
+
+Fixed the 8.1 header rendering.
+
+## What changed (only Stage 8.1, lines 29–49)
+
+**Before:** the six header fields (Why, Can ignore, Prerequisite, Core technologies, Hands-on deliverable, Book reference) were consecutive `>` lines with no `>` blank lines between them, and the sub-bullets under the numbered list used tab indentation. In reading view that merges the fields into one run-on blockquote paragraph, and tab-indented bullets inside a blockquote render inconsistently.
+
+**After:**
+- Each field is its own blockquote paragraph, separated by a `>` blank line.
+- The nested bullets under `1. Python` … `5. Matplotlib/Seaborn` now use explicit spaces (`>    - …`) instead of tabs, so they reliably render as sub-bullets of each numbered item.
+
+Content is unchanged — only the Markdown layout.
+
+## Not changed
+- Stages 8.2–8.14 still use the old tab/single-block layout (I kept the change scoped to 8.1 as asked).
+- The topic bullets under `8.1.1`–`8.1.9` still use tabs; those are normal lists, not blockquotes, so they render fine.
+
+## For verification
+1. Do you want the same header normalization applied to **all 14 stages** so the whole page is consistent?
+2. If the display issue you saw was something else (e.g., in the `AI Engineering Foundations` note page, the book map table, or the README row), tell me what it looked like and I'll fix that specifically.
+<!-- copilot-message {"tools":["read (read): FDE/syllabus/Phase8.md","grep (search): FDE/syllabus/Phase8.md","read (read): FDE/Phase8/AI Engineering Foundations.md","git diff -U2 -- \"FDE/syllabus/Phase8.md\" | Select-String -Pattern \"8\\.1\" -Context 4,4 | Select-Object -First 40 (execute)","Test-Path \"FDE/README.md\"; git log --oneline -3 -- \"FDE/syllabus/Phase8.md\" (execute)","grep (search): README.md","$bytes = [System.IO.File]::ReadAllBytes(\"FDE\\syllabus\\Phase8.md\"); $crlf=0; $lf=0; for ($i=0; $i -lt $bytes.Length; $i++) { if ($bytes[$i] -eq 10) { if ($i -gt 0 -and $bytes[$i-1] -eq 13) { $crlf++ } else { $lf++ } } }; \"CRLF=$crlf LF-only=$lf\" (execute)","edit (edit): FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/18 15:48:10]
+
+**user**: for this 8.1.1 AI, ML, DL and generative AI landscape
+AI: systems performing tasks that normally need human intelligence; narrow AI today vs general AI aspirational — see [[FDE/Phase8/AI	AI]], [[FDE/Phase8/Types of AI	Types of AI]]
+ML: subset of AI learning patterns from data; supervised, unsupervised, reinforcement — see [[FDE/Phase8/Machine Learning	Machine Learning]]
+DL: subset of ML using neural networks; transformers now dominant for language — see [[FDE/Phase8/Deep Learning	Deep Learning]]
+generative AI / foundation models: pretrained general-purpose models adapted by prompting, RAG or fine-tuning — see [[FDE/Phase8/Generative AI	Generative AI]]
+
+why showing table on github pages
+[Timestamp: 2026/12/18 15:53:21]
+
+**ai**: Let me check where those wikilinks actually land in the published pages, since GitHub's Markdown doesn't understand Obsidian `[[...]]` syntax.
+
+Short version: it isn't a real table. It's GitHub's Markdown misreading Obsidian wikilinks.
+
+## Why it happens
+
+- `[[FDE/Phase8/AI|AI]]` is **Obsidian syntax**, not standard Markdown. GitHub/GitHub Pages (GFM + Jekyll) doesn't recognise `[[...]]`, so it renders the raw text `[[FDE/Phase8/AI|AI]]` instead of a link.
+- In GFM, `|` is the **table cell separator**. Once the raw wikilink text is on the page, every `|` looks like table column syntax — and if the line sits inside or next to a table, GitHub actually splits it into columns. That's why it "shows a table".
+- This is the same reason `README.md` escapes pipes inside its tables: `[[FDE/Phase7/GCP\|GCP cloud note]]` (lines 155, 167, 173).
+
+## Fix options
+
+| Option | Change | Result on GitHub Pages | Result in Obsidian |
+|---|---|---|---|
+| **A. Standard Markdown links** (GitHub-safe) | `[AI](../Phase8/AI.md)` | Clickable link, no table | Clickable link (relative to the note) |
+| **B. Escape the pipe** | `[[FDE/Phase8/AI\|AI]]` | Plain text `[[...]]`, no table split | Still a working wikilink |
+| **C. Leave as-is** | none | Raw wikilink text, may look like a table | Working wikilink |
+
+Option **A** is the only one that gives working links on GitHub Pages; **B** just stops the table effect.
+
+Which do you want? If A, I can convert the 8.1.1 links (or all of Phase8.md) to relative Markdown links — say the word and I'll apply it.
+<!-- copilot-message {"tools":["grep (search): README.md","Get-ChildItem -Force -Name \"_config.yml\",\"_layouts\",\"_includes\",\".github\" -ErrorAction SilentlyContinue; git remote -v (execute)"]} -->
+[Timestamp: 2026/12/18 15:53:21]
+
+**user**: same issues are there in file at other levels  also fix them
+[Timestamp: 2026/12/18 15:55:15]
+
+**ai**: Before changing anything, let me check how this vault already handles the escaped-pipe form, since README uses it inside tables.
+
+The key constraint: inside tables, Obsidian unescapes `\|`, so escaping works there (that's why README and the 8.12 index use it). Outside tables, `\|` would break the link in Obsidian. Let me measure what's actually fixable safely in Phase8.md.
+
+I'll apply the zero-risk part now: where the alias is identical to the note's name, the pipe is redundant (Obsidian displays the same text either way), so those links can drop the alias entirely. Links where the alias genuinely differs would break in Obsidian if escaped, so I'll leave those and report them.
+
+
+
+Fixed the safe cases across all of Phase8.md (not just 8.1).
+
+## What I changed
+
+Removed the **redundant alias** wherever the display text is identical to the note name. Obsidian displays a wikilink's note name by default, so the page looks exactly the same in Obsidian, but the `|` (which GitHub reads as a table column separator) disappears.
+
+**8.1.1 before:**
+```
+see [[FDE/Phase8/AI|AI]], [[FDE/Phase8/Types of AI|Types of AI]]
+```
+**after:**
+```
+see [[FDE/Phase8/AI]], [[FDE/Phase8/Types of AI]]
+```
+
+- **26 links simplified** across the file, including all five in 8.1.1.
+- Already-escaped table links (the 8.12 topic index) untouched.
+
+## What remains
+
+**7 links** where the display text genuinely differs from the note name, e.g.:
+
+- `[[FDE/syllabus/Phase20|Phase 20]]` (×2)
+- `[[FDE/Phase8/Data, AI and Specialized Domain Ops|Ops landscape]]`
+- `[[FDE/syllabus/Phase12|Phase 12]]`, `[[FDE/syllabus/Phase21|Phase 21]]`
+- `[[FDE/Phase8/KnowledgeGraph|knowledge graphs]]`, `[[FDE/Phase8/KnowledgeGraph|Knowledge Graph note]]`
+
+I left these alone because escaping the pipe (`\|`) works only inside tables; outside tables Obsidian would treat the backslash as part of the link path and break it.
+
+## Important limitation
+
+This stops the "table" appearance, but GitHub still shows wikilinks as **plain text**, not clickable links — it doesn't support `[[...]]` at all. Real links on GitHub Pages need standard Markdown links like `[Phase 20](../syllabus/Phase20.md)`, which Obsidian also resolves.
+
+Do you want me to:
+1. Apply the same safe simplification across the rest of the vault (other notes have ~870 such links), and/or
+2. Convert the remaining alias links (here and elsewhere) to standard Markdown links so GitHub renders them as real links? Note paths with spaces need encoding, so I'd do it carefully file by file.
+<!-- copilot-message {"tools":["grep (search): FDE","$files = Get-ChildItem -Recurse -Filter *.md -Path . | Where-Object { $_.FullName -notmatch '\\\\\\.git\\\\' }; $total=0; foreach ($f in $files) { $c = (Select-String -LiteralPath $f.FullName -Pattern '\\[\\[[^\\]]*\\|' -AllMatches).Matches.Count; if ($c -gt 0) { $total += $c } }; \"wikilinks-with-pipe total: $total across $($files.Count) md files\" (execute)","$path = 'FDE\\syllabus\\Phase8.md' $text = [IO.File]::ReadAllText($path) $m = [regex]::Matches($text, '\\[\\[([^\\]]*?)\\|([^\\]]+?)\\]\\]') $same = 0; $diff = 0 foreach ($x in $m) { $target = $x.Groups[1].Value $alias = $x.Groups[2].Value.Trim() $base = ($target -split '/')[-1] if ($target -notmatch '#' -and $alias -eq $base) { $same++ } else { $diff++ } } \"wikilinks with pipe: $($m.Count) | alias==basename (safe to simplify): $same | alias differs: $diff\" $m2 = [regex]::Matches($text, '!\\[\\[([^\\]]*?)\\|') \"embeds with pipe: $($m2.Count)\" (execute)","$path = 'FDE\\syllabus\\Phase8.md' $text = [IO.File]::ReadAllText($path) $parts = $text -split '```' $changed = 0 for ($i = 0; $i -lt $parts.Count; $i += 2) { $before = $parts[$i] $eval = { param($m) $t = $m.Groups[1].Value; $a = $m.Groups[2].Value.Trim() $b = ($t -split '/')[-1] if ($t -notmatch '#' -and $a -eq $b) { $script:changed++; \"[[$t]]\" } else { $m.Value } } $parts[$i] = [regex]::Replace($before, '\\[\\[([^\\]\\|\\\\]+)\\|([^\\]]+)\\]\\]', $eval) } [IO.File]::WriteAllText($path, ($parts -join '```'), (New-Object System.Text.UTF8Encoding($false))) \"simplified: $changed\" (execute)","$path = 'FDE\\syllabus\\Phase8.md' $text = [IO.File]::ReadAllText($path) $m = [regex]::Matches($text, '\\[\\[([^\\]]*?)(?<!\\\\)\\|([^\\]]+?)\\]\\]') \"remaining unescaped-pipe wikilinks: $($m.Count)\" $bytes = [IO.File]::ReadAllBytes($path); \"BOM: $($bytes[0] -eq 0xEF -and $bytes[1] -eq 0xBB)\"; \"lines: $(([regex]::Matches($text,\"`n\")).Count + 1)\" $m | ForEach-Object { $_.Value } | Select-Object -First 12 (execute)","read (read): FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/18 15:55:15]

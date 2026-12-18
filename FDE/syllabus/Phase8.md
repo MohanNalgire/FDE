@@ -27,27 +27,32 @@
 ## 8.1 Stage 1 · AI Engineering Foundations (Week 21)
 
 > **Why:** Required for every FDE — you cannot set a baseline, judge a model claim, or defend an AI decision without ML literacy; depth needed is working intuition plus honest evaluation, not research-level math.
+>
 > **Can ignore:** derivations, proofs, and advanced optimization theory; keep only intuition for linear algebra, probability and gradient descent.
+>
 > **Prerequisite:** Phase 1 · Stages 1–2
+>
 > **Core technologies (what is covered in this topic):**
 > 1. Python
-> 	- ML scripting, model training/evaluation glue code
+>    - ML scripting, model training/evaluation glue code
 > 2. NumPy
-> 	- arrays, vectorization, linear-algebra intuition
+>    - arrays, vectorization, linear-algebra intuition
 > 3. pandas
-> 	- loading, cleaning, joins, group-bys for datasets
+>    - loading, cleaning, joins, group-bys for datasets
 > 4. scikit-learn
-> 	- splits, cross-validation, baselines, metrics, regularization
+>    - splits, cross-validation, baselines, metrics, regularization
 > 5. Matplotlib/Seaborn
-> 	- exploratory analysis and metric visualization
+>    - exploratory analysis and metric visualization
+>
 > **Hands-on deliverable:** Train and evaluate a classical ML baseline (e.g., churn classifier) with proper train/validation/test splits and a metrics report.
+>
 > **Book reference:** AIMA (Russell & Norvig) — foundations of AI, search/logic/probability/ML overview; Chip Huyen, *AI Engineering* Ch. 1-2 — from ML to foundation models and AI engineering mindset.
 
 - **8.1.1** AI, ML, DL and generative AI landscape
-	- AI: systems performing tasks that normally need human intelligence; narrow AI today vs general AI aspirational — see [[FDE/Phase8/AI|AI]], [[FDE/Phase8/Types of AI|Types of AI]]
-	- ML: subset of AI learning patterns from data; supervised, unsupervised, reinforcement — see [[FDE/Phase8/Machine Learning|Machine Learning]]
-	- DL: subset of ML using neural networks; transformers now dominant for language — see [[FDE/Phase8/Deep Learning|Deep Learning]]
-	- generative AI / foundation models: pretrained general-purpose models adapted by prompting, RAG or fine-tuning — see [[FDE/Phase8/Generative AI|Generative AI]]
+	- AI: systems performing tasks that normally need human intelligence; narrow AI today vs general AI aspirational — see [[FDE/Phase8/AI]], [[FDE/Phase8/Types of AI]]
+	- ML: subset of AI learning patterns from data; supervised, unsupervised, reinforcement — see [[FDE/Phase8/Machine Learning]]
+	- DL: subset of ML using neural networks; transformers now dominant for language — see [[FDE/Phase8/Deep Learning]]
+	- generative AI / foundation models: pretrained general-purpose models adapted by prompting, RAG or fine-tuning — see [[FDE/Phase8/Generative AI]]
 	- where LLMs sit: a large neural language model, usually behind an API — the subject of this phase
 - **8.1.2** AI models: algorithms vs. models
 	- what an AI model is: the trained artifact — parameters/weights learned from data — that turns an input into a prediction or generation
@@ -168,7 +173,7 @@
 - **8.3.4** regex/NER PII redaction
 	- masking vs. tokenization vaults (reversible de-identification)
 - **8.3.5** Entity extraction and named-entity recognition
-	- identify named entities (people, organisations, locations, dates, IDs) and domain-specific entities in unstructured text — see [[FDE/Phase8/NLP|NLP]]
+	- identify named entities (people, organisations, locations, dates, IDs) and domain-specific entities in unstructured text — see [[FDE/Phase8/NLP]]
 	- approaches: regex/dictionaries, rule-based taggers, sequence-tagging ML models and LLM-based extraction with a typed output contract
 	- relation extraction: link entities into facts that feed [[FDE/Phase8/KnowledgeGraph|knowledge graphs]] and GraphRAG (8.8.3)
 	- confidence scores, human review of low-confidence extractions and a versioned entity schema
@@ -252,7 +257,7 @@
 	- access models: hosted API (OpenAI/Anthropic/Gemini) vs. open weights (Llama/Qwen/Mistral)
 	- FDE consequences: capability, cost, latency, data residency, lock-in — see [[FDE/Phase8/LLM]]
 - **8.5.3** Conversational AI and chatbots
-	- dialogue systems: task-oriented (booking, support, triage) vs. open-domain chat — see [[FDE/Phase8/AI Chatbots|AI Chatbots]], [[FDE/Phase8/Ways to interact with AI|Ways to interact with AI]]
+	- dialogue systems: task-oriented (booking, support, triage) vs. open-domain chat — see [[FDE/Phase8/AI Chatbots]], [[FDE/Phase8/Ways to interact with AI]]
 	- classic architecture: NLU → dialogue-state tracking → policy → natural-language generation; modern LLM agents fold these into a model plus tools
 	- turn-taking, context maintenance, persona/tone and clarification when intent is ambiguous
 	- grounding in retrieved facts and tools so answers are supported, not improvised (links to 8.6, 8.7, 8.8)
@@ -343,7 +348,7 @@
 - **8.6.5** HNSW indexing
 	- index parameters and the recall/latency trade-off
 - **8.6.6** Full-text search and inverted indexes
-	- inverted index: term → postings list of document IDs; the foundation of lexical search — see [[FDE/Phase8/Vector Embeddings and Search|Vector Embeddings and Search]]
+	- inverted index: term → postings list of document IDs; the foundation of lexical search — see [[FDE/Phase8/Vector Embeddings and Search]]
 	- query forms: phrase, wildcard, prefix, fielded and boolean queries; exact matching on identifiers, codes and names
 	- fuzzy search: edit distance (Levenshtein), n-gram overlap and typo tolerance to match misspellings and name variants
 	- when lexical/fuzzy search beats dense retrieval: rare terms, exact IDs, compliance lookups — complement, not competitor, to embeddings
@@ -487,7 +492,7 @@
 	- AI gateway, vector store, eval platform, observability
 - **8.8.9** Grounding and hallucination control
 	- hallucinations: fluent but unsupported output — causes include knowledge gaps, ambiguous prompts, retrieval misses and decoding randomness
-	- grounding: tie answers to retrieved/cited sources or tool results and abstain when evidence is insufficient — see [[FDE/Phase8/RAG|RAG]]
+	- grounding: tie answers to retrieved/cited sources or tool results and abstain when evidence is insufficient — see [[FDE/Phase8/RAG]]
 	- techniques: retrieval with citations, "answer only from context" constraints, confidence thresholds, tool-grounded facts, verification/self-check passes
 	- evaluation: faithfulness/groundedness metrics and hallucination rate on golden sets; gate releases on them (Stage 8.12)
 	- FDE rule: ungrounded claims must never reach high-stakes decisions; deterministic rule gates override probabilistic reasoning (8.10.11)
@@ -591,23 +596,23 @@
 > **Book reference:** Jay Alammar & Maarten Grootendorst, *An Illustrated Guide to AI Agents* — reasoning models, memory, planning, multi-agent systems; AIMA (Russell & Norvig) — intelligent agents, search, planning, uncertainty, multi-agent foundations.
 
 - **8.10.1** Agentic AI foundations
-	- what makes a system agentic: goals, initiative, persistence, adaptation — see [[FDE/Phase8/Agentic AI|Agentic AI]], [[FDE/Phase8/Agency|Agency]]
-	- traditional AI vs. autonomous systems vs. agentic AI — see [[FDE/Phase8/Automation|Automation]]
-	- narrow vs. general AI (weak vs. strong AI); where today's agents sit — [[FDE/Phase8/Narrow AI|Narrow AI]], [[FDE/Phase8/AGI|AGI]] and [[FDE/Phase8/ASI|ASI]] are aspirational labels, not shipped capabilities
+	- what makes a system agentic: goals, initiative, persistence, adaptation — see [[FDE/Phase8/Agentic AI]], [[FDE/Phase8/Agency]]
+	- traditional AI vs. autonomous systems vs. agentic AI — see [[FDE/Phase8/Automation]]
+	- narrow vs. general AI (weak vs. strong AI); where today's agents sit — [[FDE/Phase8/Narrow AI]], [[FDE/Phase8/AGI]] and [[FDE/Phase8/ASI]] are aspirational labels, not shipped capabilities
 	- when an agent beats a fixed pipeline – and when it doesn't
 - **8.10.2** Agent concepts and types
 	- goals, planning, self-reflection, situatedness
 	- agent taxonomies: reactive, deliberative, BDI, hybrid
 - **8.10.3** Agent systems
 	- single agent system
-		- one autonomous agent works independently in its environment toward specific goals; centralised control, no peer agents — see [[FDE/Phase8/AI Agents|AI Agents]]
+		- one autonomous agent works independently in its environment toward specific goals; centralised control, no peer agents — see [[FDE/Phase8/AI Agents]]
 		- excels at well-defined problems with minimal external interaction (recommendation, fraud detection, support triage): simpler to build, cheaper, more predictable outcomes
 		- limits: one reasoning loop and one context window cap what it can tackle; no division of labour or parallelism
 	- multi agent system
 		- multiple autonomous, interacting agents in a shared environment that collaborate, coordinate, negotiate or compete toward individual or collective goals; control and decision-making are distributed rather than centralised — Google Cloud, *Guide to multi-agent systems*: https://cloud.google.com/discover/what-is-a-multi-agent-system
 		- core components: agents (autonomous, role-specific decision-makers), the shared environment (resources, constraints, medium for indirect communication) and interaction mechanisms (message formats such as JSON/XML, transports such as HTTP/MQTT, ACLs such as FIPA ACL and KQML, coordination by bidding, voting or contract nets)
 		- how it works: perception → reasoning/decision-making (an LLM acts as the agent's "brain") → action → interaction with peers → orchestration (a supervisor or graph sequences agents and routes information; frameworks: CrewAI, AutoGen, LangGraph)
-		- benefits: specialised problem-solving, scalability, robustness when one agent fails, adaptability, parallelism and shared learning — see [[FDE/Phase8/Agentic AI|Agentic AI]]
+		- benefits: specialised problem-solving, scalability, robustness when one agent fails, adaptability, parallelism and shared learning — see [[FDE/Phase8/Agentic AI]]
 		- challenges: communication overload, emergent and unexpected behaviour, safety and data leakage between agents, high LLM/API cost, hard debugging and evaluation, and hallucination/grounding risk — needs trajectory tracing and eval gates (Stage 8.12)
 		- use cases: multi-step workflows (supply chain, customer service, software development), dynamic environments (traffic, warehouses, robotics) and simulation/modelling (trading, healthcare resources, social behaviour)
 		- implementation steps: define goals → design agent roles/capabilities/independence → model the environment → choose communication and coordination → integrate tools → build with a framework → test and validate → deploy and monitor
@@ -653,7 +658,7 @@
 	- healthcare: clinical decision support, medical imaging, triage and patient records — with red-flag deterministic gates
 	- retail: recommendation, demand forecasting, personalisation, customer service and inventory
 	- cross-cutting: sensitive data, regulated approvals, human oversight, and how an FDE maps generic patterns to domain constraints
-	- customer-facing deployments draw on [[FDE/Phase8/AI Chatbots|AI Chatbots]]; sequencing choices on [[FDE/Phase8/Ways to interact with AI|Ways to interact with AI]]
+	- customer-facing deployments draw on [[FDE/Phase8/AI Chatbots]]; sequencing choices on [[FDE/Phase8/Ways to interact with AI]]
 - **8.10.13** FDE application
 	- pick the simplest architecture that satisfies the workflow
 	- map the safety and oversight topics to the customer's risk review
@@ -738,6 +743,34 @@
 > **Hands-on deliverable:** Take your Stage 7 agent and write its full AI-SDLC delivery packet: intent spec, eval report, release plan (shadow → canary → rollout) and operational runbook.
 > **Book reference:** Chip Huyen, *AI Engineering* — evaluation methodology, AI-as-judge, inference optimization, observability, feedback loops, and AI system design.
 
+### 8.12 Topic index
+
+| § | Topic | Note | Primary reference |
+|---:|---|---|---|
+| 8.12.1 | AI SDLC vs. classic SDLC | [[FDE/Phase8/AI SDLC and Evals\|AI SDLC and Evals]] | Huyen Ch. 10 |
+| 8.12.2 | Lifecycle phases | [[FDE/Phase8/AI SDLC and Evals\|AI SDLC and Evals]] | Huyen Ch. 10 |
+| 8.12.3 | Artifacts per phase | [[FDE/Phase8/AI SDLC and Evals\|AI SDLC and Evals]] | Huyen Ch. 10 |
+| 8.12.4 | Eval-driven development | [[FDE/Phase8/AI SDLC and Evals\|AI SDLC and Evals]] | Huyen Ch. 3–4 |
+| 8.12.5 | Release strategy | [[FDE/Phase8/AI SDLC and Evals\|AI SDLC and Evals]] | Huyen Ch. 10 |
+| 8.12.6 | Responsible AI gates | [[FDE/Phase8/AI SDLC and Evals\|AI SDLC and Evals]] | Huyen Ch. 4 |
+| 8.12.7 | Roles and RACI | [[FDE/Phase8/AI SDLC and Evals\|AI SDLC and Evals]] | Huyen Ch. 10 |
+| 8.12.8 | Agentic SDLC | [[FDE/Phase8/AI Workflow\|AI Workflow]] | Huyen Ch. 6 |
+| 8.12.9 | The XOps landscape | [[FDE/Phase8/Data, AI and Specialized Domain Ops\|Data, AI and Specialized Domain Ops]] | LogicMonitor; nraman.n6 |
+| 8.12.10 | DevOps | [[FDE/Phase13/DevOps\|DevOps]] | LogicMonitor |
+| 8.12.11 | MLOps | [[FDE/Phase8/MLOps\|MLOps]] | LogicMonitor; nraman.n6 |
+| 8.12.12 | AIOps | [[FDE/Phase16/AIOps\|AIOps]] | LogicMonitor; nraman.n6 |
+| 8.12.13 | Agentic AIOps | [[FDE/Phase16/AIOps\|AIOps]] | LogicMonitor |
+| 8.12.14 | LLMOps | [[FDE/Phase8/LLMOps\|LLMOps]] | nraman.n6 |
+| 8.12.15 | GenAIOps (FMOps) | [[FDE/Phase8/GenAIOps\|GenAIOps]] | Huyen Ch. 7, 9 |
+| 8.12.16 | AgentOps | [[FDE/Phase8/Agentic Workflows\|Agentic Workflows]] | nraman.n6 |
+| 8.12.17 | Choosing the ops stack (decision framework) | [[FDE/Phase8/Data, AI and Specialized Domain Ops\|Data, AI and Specialized Domain Ops]] | LogicMonitor; nraman.n6 |
+| 8.12.18 | How the disciplines stack | [[FDE/Phase8/Data, AI and Specialized Domain Ops\|Data, AI and Specialized Domain Ops]] | LogicMonitor |
+| 8.12.19 | Model deployment & MLOps pipeline (hands-on) | [[FDE/Phase8/MLOps\|MLOps]] | Huyen Ch. 10 |
+| 8.12.20 | Kubeflow and portable ML pipelines | [[FDE/Phase8/MLOps\|MLOps]] | Huyen Ch. 10 |
+| 8.12.21 | DevSecOps | [[FDE/Phase13/DevSecOps\|DevSecOps]] | Huyen Ch. 10 |
+| 8.12.22 | Emerging-technology evaluation | [[FDE/Phase8/AI SDLC and Evals\|AI SDLC and Evals]] | Huyen Ch. 3 |
+| 8.12.23 | FDE application | [[FDE/Phase8/AI SDLC and Evals\|AI SDLC and Evals]] | Huyen Ch. 10 |
+
 - **8.12.1** AI SDLC vs. classic SDLC
 	- what changes: data as a dependency, probabilistic outputs, model upgrades as releases
 	- evals instead of unit tests; drift instead of bit-rot
@@ -799,7 +832,7 @@
 		- AIOps consumes the telemetry (metrics, events, logs, traces) that DevOps pipelines generate — but DevOps itself does not run ML workflows or manage IT incidents
 	- FDE lens: application-delivery automation is the baseline; AI work adds model and prompt artifacts on top of it, not a replacement for it
 - **8.12.11** MLOps
-	- what it is: disciplined build/deploy/maintain loop for custom ML models trained on the customer's own data — see [[FDE/Phase8/MLOps|MLOps]]; focus area: ML lifecycle management; primary users: ML engineers and data scientists; core purpose: deploy, monitor and retrain models
+	- what it is: disciplined build/deploy/maintain loop for custom ML models trained on the customer's own data — see [[FDE/Phase8/MLOps]]; focus area: ML lifecycle management; primary users: ML engineers and data scientists; core purpose: deploy, monitor and retrain models
 	- core use cases: fraud detection, recommendation engines, demand forecasting, computer-vision quality control
 	- workflow: define business objective → gather structured/unstructured data → clean and transform → feature engineering → select algorithm → train and tune → deploy → monitor and retrain → scale and automate
 	- key components: data versioning and lineage (DVC), experiment tracking (MLflow, Weights & Biases), feature stores for consistent transforms, model registry, A/B testing for gradual rollout, drift detection with retraining triggers; typical toolchain also includes Kubeflow, TFX and SageMaker
@@ -830,7 +863,7 @@
 	- human role: removes repetitive low-value toil rather than replacing teams, so they spend less time firefighting and more time architecting, scaling and innovating
 	- FDE lens: propose guarded autonomy — scope, policy guardrails, approval gates and rollback — before letting agents act on production infrastructure
 - **8.12.14** LLMOps
-	- what it is: practices and tools for deploying, monitoring and maintaining LLM-powered applications — the LLM application runtime: prompts, retrieval, tokens and feedback loops — see [[FDE/Phase8/LLMOps|LLMOps]]
+	- what it is: practices and tools for deploying, monitoring and maintaining LLM-powered applications — the LLM application runtime: prompts, retrieval, tokens and feedback loops — see [[FDE/Phase8/LLMOps]]
 	- core concerns: prompt management and evaluation, RAG pipeline quality, latency/cost/token usage, hallucination and safety guardrails, observability and feedback loops
 	- use cases: domain chatbots, document analysis/extraction, code assistance, semantic search
 	- workflow: define task → choose hosted or open-weights model → prepare context documents → prompt engineering and optional fine-tuning → integrate RAG/tools → test accuracy and bias → deploy → monitor quality and cost → detect drift and response-quality issues → iterate
@@ -841,7 +874,7 @@
 	- relation to GenAIOps (8.12.15): LLMOps owns the LLM application runtime; GenAIOps adds the wider generative surface (multimodal outputs, content safety, governance and compliance)
 	- FDE lens: the unit of release is prompt + retrieval + model + tools, not just code; even "simple" chatbots need this discipline from day one
 - **8.12.15** GenAIOps (FMOps)
-	- what it is: operating and governing generative-AI applications in production — the broader discipline around LLM and foundation-model applications, including multimodal output and the compliance surface — see [[FDE/Phase8/GenAIOps|GenAIOps]]
+	- what it is: operating and governing generative-AI applications in production — the broader discipline around LLM and foundation-model applications, including multimodal output and the compliance surface — see [[FDE/Phase8/GenAIOps]]
 	- focus areas: prompt and model versioning, evaluation and quality monitoring, safety/guardrails/compliance, cost and latency optimisation
 	- use cases: content-generation pipelines, multimodal generation (text, image, audio, video), enterprise generative assistants
 	- production concerns: multimodal serving, GPU orchestration, content-safety and moderation layers, output validation, license/IP and PII controls
@@ -850,7 +883,7 @@
 	- implementation roadmap: eval framework with test cases → safety filters and output validation → quality monitoring → cost and latency optimisation → governance sign-off gates
 	- FDE lens: treat generative output as a governed artifact — version it, evaluate it, moderate it and prove compliance before release
 - **8.12.16** AgentOps
-	- what it is: operating autonomous, multi-step AI systems that choose tools and actions at runtime — see [[FDE/Phase8/Agentic Workflows|Agentic Workflows]]
+	- what it is: operating autonomous, multi-step AI systems that choose tools and actions at runtime — see [[FDE/Phase8/Agentic Workflows]]
 	- emerging applications: research agents, DevOps remediation agents, sales qualification, data-analysis agents, multi-step personal assistants
 	- framework: define goal → design architecture → select tools and LLM → develop logic → prompt templates and function calls → test/debug → accuracy and bias gates → deploy → monitor execution traces → trace/log and evaluate results → iterate
 	- unique challenges: monitoring reasoning chains and decision paths, tool-usage and failure patterns, state across long interactions, evaluating complex tasks, debugging emergent behaviour, autonomy vs. human oversight
@@ -883,7 +916,7 @@
 	- FDE lens: portable pipelines make handover and re-runs reproducible across client environments
 - **8.12.21** DevSecOps: embed security, compliance and governance controls in every SDLC gate
 	- shift-left security automation: SAST/DAST, dependency and SBOM scanning, secret scanning, policy-as-code
-	- compliance-driven development: evidence and approvals as pipeline gates, linked to the responsible-AI gates (8.12.6) and AISecOps (8.12.9) — see [[FDE/syllabus/Phase12|Phase 12]] and [[FDE/Phase13/DevSecOps|DevSecOps]]
+	- compliance-driven development: evidence and approvals as pipeline gates, linked to the responsible-AI gates (8.12.6) and AISecOps (8.12.9) — see [[FDE/syllabus/Phase12|Phase 12]] and [[FDE/Phase13/DevSecOps]]
 	- no promotion without security, license/IP and governance sign-off
 - **8.12.22** Emerging-technology evaluation
 	- maintain a tech radar (adopt / trial / assess / hold) for new AI tools, models and frameworks
@@ -977,7 +1010,7 @@
 	- detect user speech during playback, cancel in-flight TTS and re-plan the turn
 - **8.14.6** vision parsing
 	- frame/screen capture, OCR and object parsing in the live loop; ground answers in what the camera sees
-	- frame sampling vs. streaming video models; temporal context and event detection — see [[FDE/Phase8/Computer Vision|Computer Vision]]
+	- frame sampling vs. streaming video models; temporal context and event detection — see [[FDE/Phase8/Computer Vision]]
 - **8.14.7** Agentic video understanding
 	- video as sampled frames/clips; the agent decides when to sample, what to inspect and when to act or answer
 	- temporal reasoning across frames (sequence of actions, changes, anomalies) rather than a single still image
