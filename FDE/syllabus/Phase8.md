@@ -2,27 +2,27 @@
 
 > [← Phase 7](Phase7.md) | [↑ FDE Index](../../README.md) | [Phase 9 →](Phase9.md)
 
-- This phase is defined in detail using the reference books below. 
+- This phase is defined in detail using the reference books below.
 - Use **AI Engineering** (Chip Huyen) as the primary end-to-end guide for modern applied AI, then go deeper with the specialized books per stage.
 
 ### Book-guided coverage map
 
-| Stage | Primary book(s) | What to take from the book |
-|---|---|---|
-| 8.1 Foundations | AIMA (Russell & Norvig); Huyen Ch. 1-2 | AI landscape, ML basics, problem framing, probabilistic thinking; how foundation models changed AI engineering. |
-| 8.2 Deep Learning & Transformers | Raschka (full); Jurafsky SLP3 (neural/transformer/LM chapters); AIMA (deep learning chapters) | From-scratch transformer mechanics (Raschka); linguistic/LM foundations (Jurafsky); conceptual breadth (AIMA). |
-| 8.3 Data Ingestion & Cleaning | Huyen (dataset engineering, data quality) | Data-centric AI, source handling, quality, and pipeline concerns for production AI. |
-| 8.4 Labeling & Active Learning | Huyen (dataset engineering, annotation) | Annotation guidelines, data augmentation, active learning, and data flywheel. |
-| 8.5 LLM APIs, Prompting & Structured Outputs | Huyen (prompt engineering, model selection, structured outputs) | Prompting, sampling, structured output, provider/model selection trade-offs. |
-| 8.6 Vector Embeddings & Search | Huyen (RAG, retrieval); Jurafsky SLP3 (embeddings/information retrieval) | Chunking, embeddings, retrieval, reranking, hybrid search, evaluation. |
-| 8.7 Tool Calling, MCP & Agent Workflows | Huyen (agents, tool use); Alammar & Grootendorst (tools, MCP, workflows) | Function calling, tool design, planning, memory, MCP, agent workflows. |
-| 8.8 AI Architecture | Huyen (architecture, evaluation, inference, finetuning decisions); AIMA (search/planning/reasoning) | RAG vs fine-tuning vs long context, routing, system design trade-offs, defensible ADRs. |
-| 8.9 Model Customization | Huyen (finetuning, dataset engineering); Raschka (pretraining/finetuning/alignment) | LoRA/QLoRA, SFT/DPO/RLHF, data curation, evaluation, serving. |
-| 8.10 Agentic AI Concepts | Alammar & Grootendorst (reasoning, memory, multi-agent concepts); AIMA (agents/search/planning) | Agent definitions, planning, memory, reasoning under uncertainty, multi-agent coordination, safety. |
-| 8.11 AI Agentic Workflows | Alammar & Grootendorst (full, hands-on patterns); Huyen (agents) | ReAct, planning/reflection, tool use, MCP, multi-agent patterns, memory, evaluation, production concerns. |
-| 8.12 AI SDLC | Huyen (evaluation, deployment, monitoring, feedback) | Eval-driven development, release/rollback, monitoring, governance, AI product lifecycle. |
-| 8.13 Connectors, Plugins & Copilot Extensions | Huyen (tool use/agents); Alammar & Grootendorst (MCP/tools) | Connector contracts, MCP servers, tool/action safety, lifecycle, integration patterns. |
-| 8.14 Real-Time Multimodal & Voice AI | Huyen (multimodal/production considerations); Jurafsky SLP3 (speech/dialogue) | Streaming STT/TTS, latency, multimodal inputs, speech/dialogue foundations. |
+| Stage                                         | Primary book(s)                                                                                     | What to take from the book                                                                                      |
+| --------------------------------------------- | --------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
+| 8.1 Foundations                               | AIMA (Russell & Norvig); Huyen Ch. 1-2                                                              | AI landscape, ML basics, problem framing, probabilistic thinking; how foundation models changed AI engineering. |
+| 8.2 Deep Learning & Transformers              | Raschka (full); Jurafsky SLP3 (neural/transformer/LM chapters); AIMA (deep learning chapters)       | From-scratch transformer mechanics (Raschka); linguistic/LM foundations (Jurafsky); conceptual breadth (AIMA).  |
+| 8.3 Data Ingestion & Cleaning                 | Huyen (dataset engineering, data quality)                                                           | Data-centric AI, source handling, quality, and pipeline concerns for production AI.                             |
+| 8.4 Labeling & Active Learning                | Huyen (dataset engineering, annotation)                                                             | Annotation guidelines, data augmentation, active learning, and data flywheel.                                   |
+| 8.5 LLM APIs, Prompting & Structured Outputs  | Huyen (prompt engineering, model selection, structured outputs)                                     | Prompting, sampling, structured output, provider/model selection trade-offs.                                    |
+| 8.6 Vector Embeddings & Search                | Huyen (RAG, retrieval); Jurafsky SLP3 (embeddings/information retrieval)                            | Chunking, embeddings, retrieval, reranking, hybrid search, evaluation.                                          |
+| 8.7 Tool Calling, MCP & Agent Workflows       | Huyen (agents, tool use); Alammar & Grootendorst (tools, MCP, workflows)                            | Function calling, tool design, planning, memory, MCP, agent workflows.                                          |
+| 8.8 AI Architecture                           | Huyen (architecture, evaluation, inference, finetuning decisions); AIMA (search/planning/reasoning) | RAG vs fine-tuning vs long context, routing, system design trade-offs, defensible ADRs.                         |
+| 8.9 Model Customization                       | Huyen (finetuning, dataset engineering); Raschka (pretraining/finetuning/alignment)                 | LoRA/QLoRA, SFT/DPO/RLHF, data curation, evaluation, serving.                                                   |
+| 8.10 Agentic AI Concepts                      | Alammar & Grootendorst (reasoning, memory, multi-agent concepts); AIMA (agents/search/planning)     | Agent definitions, planning, memory, reasoning under uncertainty, multi-agent coordination, safety.             |
+| 8.11 AI Agentic Workflows                     | Alammar & Grootendorst (full, hands-on patterns); Huyen (agents)                                    | ReAct, planning/reflection, tool use, MCP, multi-agent patterns, memory, evaluation, production concerns.       |
+| 8.12 AI SDLC                                  | Huyen (evaluation, deployment, monitoring, feedback)                                                | Eval-driven development, release/rollback, monitoring, governance, AI product lifecycle.                        |
+| 8.13 Connectors, Plugins & Copilot Extensions | Huyen (tool use/agents); Alammar & Grootendorst (MCP/tools)                                         | Connector contracts, MCP servers, tool/action safety, lifecycle, integration patterns.                          |
+| 8.14 Real-Time Multimodal & Voice AI          | Huyen (multimodal/production considerations); Jurafsky SLP3 (speech/dialogue)                       | Streaming STT/TTS, latency, multimodal inputs, speech/dialogue foundations.                                     |
 
 ## 8.1 Stage 1 · AI Engineering Foundations (Week 21)
 
@@ -49,55 +49,19 @@
 > **Book reference:** AIMA (Russell & Norvig) — foundations of AI, search/logic/probability/ML overview; Chip Huyen, *AI Engineering* Ch. 1-2 — from ML to foundation models and AI engineering mindset.
 
 - **8.1.1** AI, ML, DL and generative AI landscape
-	- AI: systems performing tasks that normally need human intelligence; narrow AI today vs general AI aspirational — see [[FDE/Phase8/AI]], [[FDE/Phase8/Types of AI]]
-	- ML: subset of AI learning patterns from data; supervised, unsupervised, reinforcement — see [[FDE/Phase8/Machine Learning]]
-	- DL: subset of ML using neural networks; transformers now dominant for language — see [[FDE/Phase8/Deep Learning]]
-	- generative AI / foundation models: pretrained general-purpose models adapted by prompting, RAG or fine-tuning — see [[FDE/Phase8/Generative AI]]
-	- where LLMs sit: a large neural language model, usually behind an API — the subject of this phase
-- **8.1.2** AI models: algorithms vs. models
-	- what an AI model is: the trained artifact — parameters/weights learned from data — that turns an input into a prediction or generation
-	- algorithm vs. model: the algorithm is the procedure (gradient descent, decision-tree induction, EM); the model is the fitted result you save, version and deploy
-	- parameters (learned) vs. hyperparameters (set before training); hyperparameters are the tuning knobs
-	- model as a reusable asset: save/load, versioning, model cards, portability across environments
-	- deterministic vs. probabilistic outputs; why the same model can return different answers at serving time
-	- classical vs. foundation models: a task-specific fitted model vs. one large pretrained model reused across tasks
-- **8.1.3** Math for AI
-	- linear algebra (vectors, matrices, dot products, eigenvalues intuition)
-	- probability and statistics (distributions, Bayes, expectation, variance)
-	- calculus intuition (derivatives, chain rule, gradient descent)
-- **8.1.4** Data manipulation
-	- NumPy arrays and vectorization
-	- pandas: loading, cleaning, joins and group-bys
-	- exploratory analysis with Matplotlib/Seaborn
-- **8.1.5** ML problem framing
-	- supervised vs. unsupervised, classification vs. regression
-	- semi-supervised and self-supervised learning
-	- features, labels and data leakage
-	- when a rule-based system beats ML
-- **8.1.6** Generative vs. discriminative models
-	- discriminative models: learn a decision boundary or $P(y\mid x)$ — classify/regress; examples: logistic regression, SVM, discriminative trees
-	- generative models: learn the data distribution $P(x)$ or joint $P(x,y)$ — can sample new data; examples: Naive Bayes, LDA topic models, VAEs, GANs, diffusion models, language models
-	- why the split matters: choose discriminative for a decision, generative when you must produce text/images/data or model latent structure
-	- hybrids in practice: generative models as feature/embedding sources for discriminative heads; LLMs as generative engines inside decision pipelines
-	- modern framing: nearly all foundation-model LLMs are autoregressive generative models
-- **8.1.7** Classical ML with scikit-learn
-	- baselines: logistic regression, decision trees, gradient boosting
-	- also SVM, k-NN, random forest and k-means clustering
-	- probabilistic baselines: Naive Bayes (generative classifier, strong on text with little data) and LDA — latent Dirichlet allocation for topic modeling, plus linear discriminant analysis for classification (same acronym, different method)
-	- ensemble methods: bagging (random forests) reduces variance by averaging decorrelated models; boosting (AdaBoost, gradient boosting) reduces bias by sequentially fixing errors; stacking combines diverse models with a meta-learner
-	- time-series forecasting: baselines (naive, moving average), seasonality/trend decomposition, backtesting and horizon-aware metrics
-	- when a classical baseline beats an LLM on tabular data: cost, latency, explainability, determinism
-- **8.1.8** Model evaluation, validation and metrics
-	- train/validation/test splits and the leakage rules that make them honest
-	- cross-validation variants: k-fold, stratified k-fold (imbalanced labels), leave-one-out (tiny datasets), grouped and time-series rolling-origin splits, nested CV for tuning
-	- classification metrics: confusion matrix (TP/FP/TN/FN), accuracy, precision/recall, F1, ROC-AUC; pick by the cost of each error type
-	- regression metrics: MAE (robust), MSE/RMSE (penalizes large errors), MAPE (relative error, watch zero values)
-	- bias-variance trade-off: underfitting (high bias — too little capacity or excessive regularization) vs. overfitting (high variance — memorizing training data); how to detect and fix each
-	- regularization and hyperparameter search: grid/random/Bayesian search gated by validation or CV
-- **8.1.9** FDE application
-	- every AI engagement needs a measured classical baseline before an LLM; report metrics, not impressions
-	- match the metric to the customer's error costs (false positives vs. false negatives), not to a leaderboard
-	- explainability matters to customers; simple models often win
+	- what is AI: [[FDE/Phase8/AI]], [[FDE/Phase8/Types of AI]]
+	- what is ML: [[FDE/Phase8/Machine Learning]]
+	- what is DL: [[FDE/Phase8/Deep Learning]]
+	- what is generative AI / foundation models: [[FDE/Phase8/Generative AI]]
+	- where LLMs sit: [[FDE/Phase8/LLM]]
+- **8.1.2** AI models: algorithms vs. models: [[FDE/Phase8/AI Models]]
+- **8.1.3** Math for AI: [[FDE/Phase8/Math for AI]]
+- **8.1.4** Data manipulation: [[FDE/Phase8/Data Manipulation]]
+- **8.1.5** ML problem framing: [[FDE/Phase8/Machine Learning]]
+- **8.1.6** Generative vs. discriminative models: [[FDE/Phase8/Generative AI]], [[FDE/Phase8/Predictive AI]]
+- **8.1.7** Classical ML with scikit-learn: [[FDE/Phase8/Machine Learning]]
+- **8.1.8** Model evaluation, validation and metrics: [[FDE/Phase8/AI SDLC and Evals]], [[FDE/Phase8/Machine Learning]]
+- **8.1.9** FDE application: [[FDE/Phase8/AI Engineering Foundations]]
 
 ## 8.2 Stage 2 · Deep Learning and Transformers (Week 22)
 
@@ -115,24 +79,73 @@
 > **Book reference:** Sebastian Raschka, *Build a Large Language Model (From Scratch)* — tokenization, attention, GPT architecture, pretraining, finetuning; Jurafsky & Martin, *SLP3* — neural nets, transformers, pretrained LMs; AIMA — deep learning background.
 
 - **8.2.1** Neural network fundamentals
-	- tensors, layers, activation functions, loss functions
-	- forward pass, backpropagation, optimizers, learning rate
+	- tensors,
+	- layers,
+	- activation functions,
+	- loss functions
+	- forward pass,
+	- backpropagation,
+	- optimizers,
+	- learning rate
 - **8.2.2** Training engineering
-	- data loaders, batching, GPU utilization
-	- overfitting controls: dropout, early stopping, augmentation
+	- data loaders,
+	- batching,
+	- GPU utilization
+	- overfitting controls:
+		- dropout,
+		- early stopping,
+		- augmentation
 - **8.2.3** Architecture landscape
-	- MLPs, CNNs (vision), RNNs/LSTMs (sequence) and why attention won
-	- object detection for vision: YOLO-family single-shot detectors, bounding boxes/IoU, and when detection beats classification
-	- generative model families: VAEs, GANs, diffusion models and autoregressive transformers
-- **8.2.4** Transformers
-	- tokenization, embeddings, positional encoding
-	- self-attention, multi-head attention, feed-forward blocks
-	- encoder vs. decoder vs. encoder–decoder
-- **8.2.5** Pretrained model workflows
-	- Hugging Face pipelines, model hub and tokenizers
-	- transfer learning and embedding extraction
-	- model families in practice: Gemma (open-weights Google) alongside Gemini, Llama, Mistral and GPT-class models
-	- framework landscape: PyTorch as the default, TensorFlow/Keras as the other major stack (read and port a Keras model, don't maintain both)
+	- MLPs,
+	- CNNs (vision),
+	- RNNs/LSTMs (sequence) and why attention won
+	- object detection for vision:
+		- YOLO-family single-shot detectors,
+		- bounding boxes/IoU,
+		- and when detection beats classification
+	- generative model families:
+		- VAEs,
+		- GANs,
+		- diffusion models and autoregressive transformers
+- **8.2.4** Transformers in ML
+	- what is transformers in ML?/ What is a transformer model?
+	- transformer models importance
+	- benefits of transformer model
+	- use cases of transformer model
+	- How transformer model work?
+		- tokenization,
+		- embeddings,
+		- positional encoding
+		- self-attention,
+		- multi-head attention,
+		- feed-forward blocks
+	- Types of transformer model
+		- bidirectional transformers
+		- generative pre-trained transformers
+		- autoregressive transformers
+		- transformers for multimodal tasks
+		- vision transformers
+	- transformer variants
+		- encoder only
+		- decoder only
+		- encoder-decoder
+		- encoder vs. decoder vs. encoder–decoder
+- **8.2.5** Model training
+	- what is model training?
+	- Pretrained model
+		- model hubs
+			- where to find the pretrained models
+	- pretrained model workflows
+		- Hugging Face pipelines, model hub and tokenizers
+		- transfer learning and embedding extraction
+		- model families in practice:
+			- Gemma (open-weights Google) alongside Gemini,
+			- Llama,
+			- Mistral and
+			- GPT-class models
+		- framework landscape:
+			- PyTorch as the default,
+			- TensorFlow/Keras as the other major stack (read and port a Keras model, don't maintain both)
 - **8.2.6** Experiment tracking
 	- Weights & Biases runs, metrics and artifact versioning
 - **8.2.7** FDE application
@@ -161,7 +174,9 @@
 > **Book reference:** Chip Huyen, *AI Engineering* — dataset engineering, data quality, data processing for foundation models.
 
 - **8.3.1** Data sources and formats for AI
-	- structured (tables/SQL), semi-structured (JSON/CSV/XML), unstructured (PDF, Office, HTML, images, audio)
+	- structured (tables/SQL),
+	- semi-structured (JSON/CSV/XML),
+	- unstructured (PDF, Office, HTML, images, audio)
 	- enterprise sources: document stores, warehouses, CRM/ERP, queues, object storage
 	- why AI ingestion differs from classic ETL: layout and metadata must survive into retrieval chunks
 	- lineage: every chunk must trace back to its source document
@@ -194,7 +209,7 @@
 	- adapters must be pluggable per customer and safe under retries
 	- every stored row must trace back to its source document
 
-## 8.4 Stage 4 · Data Labeling, Annotation & Active Learning (Week 24)
+## 8.4 Stage 4 · Data Labeling, Data Annotation & Active Learning (Week 24)
 
 > **Why:** Required for every FDE shipping measured AI — golden sets and SME corrections are what make quality auditable; you must design the loop even if you don't run the labeling at scale.
 > **Can ignore:** heavyweight annotation tooling at small volume — spreadsheets work until scale demands Label Studio or Argilla.
@@ -211,8 +226,25 @@
 > **Hands-on deliverable:** Set up an SME annotation workflow that captures human corrections on edge-case documents into a versioned dataset.
 > **Book reference:** Chip Huyen, *AI Engineering* — data annotation, synthesis, active learning, and data-centric iteration.
 
-- **8.4.1** SME annotation guidelines
-	- clear label schemas, examples and decision boundaries
+- **8.4.1** Data labeling
+	- data annotations
+	- data annotations guidelines
+	- types of data annotation
+		- image annotation
+		- video annotation
+		- text annotation
+		- audio annotation
+		- sensor data annotation
+		- video and image segmentation
+		- 3D point cloud annotation
+		- textual intent annotation
+		- sentimental annotation
+	- data annotation common challenges
+		- Addressing the management sensitive data
+		- role of subjective and bias interpretation
+		- clarifying class overlap
+	- SME annotation guidelines
+		- clear label schemas, examples and decision boundaries
 - **8.4.2** inter-annotator agreement (Cohen's Kappa)
 	- disagreement triage and adjudication
 - **8.4.3** programmatic labeling
@@ -229,7 +261,7 @@
 	- the customer's domain experts are the labelers; respect their time
 	- corrections on edge cases become a versioned data flywheel, not one-off fixes
 
-## 8.5 Stage 5 · LLM APIs, Prompting & Structured Outputs (Week 25)
+## 8.5 Stage 5 · LM, LLM, LLM APIs, Prompting & Structured Outputs (Week 25)
 
 > **Why:** Required for almost every FDE engagement — reliable, provider-agnostic LLM calls with validated structured output are the basic unit of AI feature work.
 > **Can ignore:** provider-specific quirks — keep an adapter that abstracts them; never skip output validation.
@@ -247,51 +279,28 @@
 > **Book reference:** Chip Huyen, *AI Engineering* — prompt engineering, model selection, sampling, structured outputs, defensive prompting.
 
 - **8.5.1** Language model
-	- definition: a model that assigns probabilities to token sequences and generates by predicting the next token
-	- types: statistical n-gram → neural (RNN/LSTM) → transformer-based
+	- definition
+	- what can a language model do?
+	- language model types
+	- evolution of language model
+	- Language model applications
+	- language model limitations
+	- language models vs large language models
 	- training objective: next-token prediction on a corpus; what it learns (syntax, facts, patterns)
 	- uses: generation, summarization, question answering, code, chat — see [[FDE/Phase8/Language Model]]
 - **8.5.2** Large language model
-	- what "large" means: billions of parameters, broad pretraining, emergent in-context abilities
-	- foundation model framing: one pretrained model reused across tasks rather than training per task
-	- access models: hosted API (OpenAI/Anthropic/Gemini) vs. open weights (Llama/Qwen/Mistral)
-	- FDE consequences: capability, cost, latency, data residency, lock-in — see [[FDE/Phase8/LLM]]
 - **8.5.3** Conversational AI and chatbots
-	- dialogue systems: task-oriented (booking, support, triage) vs. open-domain chat — see [[FDE/Phase8/AI Chatbots]], [[FDE/Phase8/Ways to interact with AI]]
-	- classic architecture: NLU → dialogue-state tracking → policy → natural-language generation; modern LLM agents fold these into a model plus tools
-	- turn-taking, context maintenance, persona/tone and clarification when intent is ambiguous
-	- grounding in retrieved facts and tools so answers are supported, not improvised (links to 8.6, 8.7, 8.8)
-	- evaluation: task success, coherence, safety and hand-off quality; escalate to a human on low confidence
 - **8.5.4** Working of LLM
-	- inference path: prompt → tokenize → embeddings + positions → transformer layers → logits → decoding/sampling → output
-	- pretraining vs inference: weights fixed at serving time; prompts change context, not the model
-	- why sampling parameters change output without retraining
-	- what it does not do: no live data, no persistent memory, no actions unless tools are wired in
 - **8.5.5** LLM architecture
-	- decoder stack: token/positional embeddings, masked self-attention, feed-forward, residuals/norm
-	- context window as an architectural limit; attention cost grows with sequence length
-	- encoder-only, decoder-only, encoder–decoder families and typical uses
-	- model cards: what an FDE can and cannot infer from them
 - **8.5.6** Tokenization
-	- sub-word tokenizers (BPE, SentencePiece); token counts vs. words — tokens drive cost and context limits
 - **8.5.7** context windows
-	- input/output limits and effective usable context; long-context pitfalls ("lost in the middle")
 - **8.5.8** temperature
-	- sampling randomness vs. determinism; top-p; low temperature for extraction, higher for ideation
 - **8.5.9** system prompts
-	- instruction hierarchy and role separation; keep untrusted user data out of instructions to limit prompt injection
 - **8.5.10** Strategy pattern for multi-LLM routing
-	- one adapter interface with interchangeable providers; config-driven routing and the same tests across providers
 - **8.5.11** JSON outputs
 	- schema-first design, native JSON-schema modes, strict vs. lenient parsing
 - **8.5.12** Foundation model selection
-	- OpenAI API, Anthropic API, Google Gemini API (Google AI SDK / Vertex AI) and open-weight families (GPT/Claude/Gemini/Llama/Qwen class)
-	- decision axes: task quality on domain data, cost per million tokens, data residency, latency, data retention/privacy commitments
-	- provider-agnostic adapter contract: same prompt/schema/tests runnable across OpenAI, Gemini, and Anthropic
 - **8.5.13** Prompt engineering
-	- few-shot examples, decomposition, chain-of-thought
-	- prompt versioning and regression checks
-	- vibe coding / spec-driven development: natural-language specs → working prototypes with AI coding agents (Claude Code/Cursor), with review, tests and guardrails so speed does not replace engineering discipline
 - **8.5.14** Structured output reliability
 	- Pydantic schemas, Instructor, native JSON-schema modes
 	- validation, retries and graceful fallback on malformed output
@@ -299,15 +308,19 @@
 	- Server-Sent Events (SSE) token streaming
 	- incremental parsing of structured streams
 - **8.5.16** Generative UI
-	- interfaces whose layout, copy or components are produced by a model from a natural-language request or structured output
-	- patterns: structured output → UI components, streaming partial UI updates, generated copy on a fixed layout, personalised dashboards
-	- guardrails: constrain output to an allowed component schema, validate before render, keep destructive actions behind confirmation
-	- trade-offs: flexibility and prototype speed vs. determinism, accessibility, testability and brand control — prefer a fixed UI for governed production flows
-	- treat it as a product decision for demos and adaptive internal tools, not a default for every surface
 - **8.5.17** Operational concerns
 	- token accounting and cost estimation
 	- rate limits, retries with exponential backoff
-- **8.5.18** FDE application
+- **8.5.18** RAG
+	- what is RAG
+	- Why RAG
+	- benefits of using RAG
+	- Applications of RAG
+	- RAG paradigms
+		- Naive RAG
+		- Advanced RAG
+		- Modular RAG
+- **8.5.19** FDE application
 	- model-agnostic adapters from day one; the model that starts an engagement rarely ships
 	- the customer may prohibit certain providers; routing must be configurable
 	- validate the same Pydantic schema against OpenAI, Gemini, and Anthropic before committing to a provider
@@ -386,26 +399,42 @@
 > **Can ignore:** heavy agent frameworks for simple chains — earn complexity from the problem.
 > **Prerequisite:** Phase 3 · Stage 3; Phase 8 · Stages 5, 6
 > **Core technologies (what is covered in this topic):**
-> 1. MCP Python SDK / FastMCP
+> 1. MCP
+> 	1. About MCP
+> 	2. concepts of MCP
+> 		1. MCP host
+> 		2. MCP client
+> 		3. MCP server
+> 	3. MCP layers
+> 	4. MCP primitives
+> 	5. MCP specification
+> 	6. MCP SDK
+> 	7. MCP development toolkit
+> 	8. MCP inspector
+> 	9. MCP reference server inspector
+> 	10. MCP architecture
+> 	11. MCP servers
+> 2. MCP Python SDK / FastMCP
 > 	- MCP servers, tools/resources/prompts, transports
-> 2. JSON-RPC
+> 3. JSON-RPC
 > 	- MCP protocol messaging
-> 3. LangGraph
+> 4. LangGraph
 > 	- state machines, cycles, conditional routing, durable execution, HITL interrupts
-> 4. LangChain / LlamaIndex / Pydantic AI
+> 5. LangChain / LlamaIndex / Pydantic AI
 > 	- framework-selection trade-offs
-> 5. ReAct / planning / reflection / subagents
+> 6. ReAct / planning / reflection / subagents
 > 	- agentic patterns
-> 6. trajectory evals
+> 7. trajectory evals
 > 	- evaluating the steps, not just the answer
 > **Hands-on deliverable:** Build a multi-step agent using the State pattern that searches docs, calls SQL tools through an MCP server, and pauses for approval.
-> **Book reference:** Chip Huyen, *AI Engineering* — agents, tool use, planning; Jay Alammar & Maarten Grootendorst, *An Illustrated Guide to AI Agents* — tool calling, MCP, workflows, memory, multi-agent patterns (visual guide).
+> **Book reference:** Chip Huyen, *AI Engineering* — agents, tool use, planning; Jay Alammar & Maarten Grootendorst, *An Illustrated Guide to AI Agents* — tool calling, MCP, workflows, memory, multi-agent patterns (visual guide); Jay Alammar & Maarten Grootendorst, *Hands-On Large Language Models* — practical LLM foundations behind tool use and MCP ([reference 14](#References)).
 
 - **8.7.1** JSON schema function calling
 	- tools described as JSON schemas; the model picks a tool and arguments, which are validated before execution
 - **8.7.2** safe read/write tool execution
 	- permission boundaries and human approval for destructive writes
 - **8.7.3** MCP (Model Context Protocol)
+	- further reading: Jay Alammar & Maarten Grootendorst, *Hands-On Large Language Models* — https://rexresearch1.com/LargeLanguageModelsLibrary/HandsOn%20Large%20Language%20Models%20LanguageAlammar.pdf
 	- clients vs. servers; stdio and streamable HTTP transports
 	- primitives: tools, resources, prompts
 	- protocol landscape: MCP is agent-to-tool; A2A and ACP are agent-to-agent; plain APIs are ordinary service calls
@@ -799,36 +828,36 @@
 	- Agentic AIOps: autonomous detection-to-resolution — detailed in 8.12.13
 	- LLMOps: LLM application runtime operations — detailed in 8.12.14
 	- GenAIOps (FMOps): generative-AI governance and multimodal operations — detailed in 8.12.15
-	- AgentOps: 
-		- trajectory tracing, 
-		- tool-call telemetry, 
-		- loop limits, memory state, 
+	- AgentOps:
+		- trajectory tracing,
+		- tool-call telemetry,
+		- loop limits, memory state,
 		- HITL gates — detailed in 8.12.16
-	- DataOps: 
-		- pipeline reliability, 
-		- lineage and RAG chunking; 
-	- AISecOps: 
-		- prompt-injection defense, 
-		- PII redaction, j
-		- ailbreak guardrails, 
-		- RBAC tool permissions; 
-	- AI FinOps (TokenOps): 
-		- token tracking, 
-		- dynamic model routing, 
-		- caching, 
-		- quota limits, 
+	- DataOps:
+		- pipeline reliability,
+		- lineage and RAG chunking;
+	- AISecOps:
+		- prompt-injection defense,
+		- PII redaction,
+		- jailbreak guardrails,
+		- RBAC tool permissions;
+	- AI FinOps (TokenOps):
+		- token tracking,
+		- dynamic model routing,
+		- caching,
+		- quota limits,
 		- cost per resolved task
 	- framing: these are parallel problem spaces for different teams, not stages on one maturity curve — LogicMonitor, *Ops Explained: AIOps vs. DevOps vs. MLOps vs. Agentic AIOps*: https://www.logicmonitor.com/blog/aiops-devops-mlops-and-agentic-aiops
 - **8.12.10** DevOps
 	- what it is: cultural and technical movement joining software development and operations to build, test and deploy code reliably; CI/CD, Infrastructure as Code (IaC) and container orchestration replaced slow manual release processes
 	- focus area: application delivery automation; primary users: developers and DevOps engineers; core purpose: automate and accelerate code releases
 	- key tools: Jenkins, GitLab CI/CD, Terraform, Kubernetes
-	- why it matters: 
-		- automates the build-and-release cycle, 
+	- why it matters:
+		- automates the build-and-release cycle,
 		- reduces errors,
 		- accelerates deployments and lets teams ship with confidence and consistency
-	- interacts with other Ops: 
-		- MLOps adapts DevOps principles (CI/CD, versioning) to model workflows; 
+	- interacts with other Ops:
+		- MLOps adapts DevOps principles (CI/CD, versioning) to model workflows;
 		- AIOps consumes the telemetry (metrics, events, logs, traces) that DevOps pipelines generate — but DevOps itself does not run ML workflows or manage IT incidents
 	- FDE lens: application-delivery automation is the baseline; AI work adds model and prompt artifacts on top of it, not a replacement for it
 - **8.12.11** MLOps
@@ -1033,13 +1062,15 @@
 
 ### Supporting references already integrated into the syllabus
 
-| Sr | Name | Author(s) / source | URL |
-|---:|---|---|---|
-| 6 | The Agentic AI Handbook: Concepts, Design Patterns, and Future Directions | Kaushik Bar | [SSRN paper page](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5980914) |
-| 7 | What are agentic workflows? | Anna Gutowska, Cole Stryker | https://www.ibm.com/think/topics/agentic-workflows |
-| 8 | Agentic AI concept map (Instagram) | aifolksorg | https://www.instagram.com/p/DanfURUvmS6/ |
-| 9 | AI Agents — article series (Medium list) | 0s & 1s — All About Software | https://medium.com/@0s.and.1s/list/agentic-ai-669a20b6e38b |
-| 10 | What is artificial intelligence (AI)? | Cole Stryker, Eda Kavlakoglu | https://www.ibm.com/think/topics/artificial-intelligence |
-| 11 | Guide to multi-agent systems (MAS) | Google Cloud | https://cloud.google.com/discover/what-is-a-multi-agent-system |
-| 12 | The Complete Guide to MLOps, AIOps, LLMOps and AgentOps | nraman.n6 (Medium) | https://medium.com/@nraman.n6/the-complete-guide-to-mlops-aiops-llmops-and-agentops-544ff89e5ee1 |
-| 13 | Ops Explained: AIOps vs. DevOps vs. MLOps vs. Agentic AIOps | Margo Poda, LogicMonitor | https://www.logicmonitor.com/blog/aiops-devops-mlops-and-agentic-aiops |
+|  Sr | Name                                                                      | Author(s) / source           | URL                                                                                              |
+| --: | ------------------------------------------------------------------------- | ---------------------------- | ------------------------------------------------------------------------------------------------ |
+|   6 | The Agentic AI Handbook: Concepts, Design Patterns, and Future Directions | Kaushik Bar                  | [SSRN paper page](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5980914)                   |
+|   7 | What are agentic workflows?                                               | Anna Gutowska, Cole Stryker  | https://www.ibm.com/think/topics/agentic-workflows                                               |
+|   8 | Agentic AI concept map (Instagram)                                        | aifolksorg                   | https://www.instagram.com/p/DanfURUvmS6/                                                         |
+|   9 | AI Agents — article series (Medium list)                                  | 0s & 1s — All About Software | https://medium.com/@0s.and.1s/list/agentic-ai-669a20b6e38b                                       |
+|  10 | What is artificial intelligence (AI)?                                     | Cole Stryker, Eda Kavlakoglu | https://www.ibm.com/think/topics/artificial-intelligence                                         |
+|  11 | Guide to multi-agent systems (MAS)                                        | Google Cloud                 | https://cloud.google.com/discover/what-is-a-multi-agent-system                                   |
+|  12 | The Complete Guide to MLOps, AIOps, LLMOps and AgentOps                   | nraman.n6 (Medium)           | https://medium.com/@nraman.n6/the-complete-guide-to-mlops-aiops-llmops-and-agentops-544ff89e5ee1 |
+|  13 | Ops Explained: AIOps vs. DevOps vs. MLOps vs. Agentic AIOps               | Margo Poda, LogicMonitor     | https://www.logicmonitor.com/blog/aiops-devops-mlops-and-agentic-aiops                           |
+|  14 | Hands-On Large Language Models                                            | Jay Alammar, Maarten Grootendorst | https://rexresearch1.com/LargeLanguageModelsLibrary/HandsOn%20Large%20Language%20Models%20LanguageAlammar.pdf |
+|  15 | LLM Course                                                                | Hugging Face                 | https://huggingface.co/learn/llm-course/chapter1/1                                                |
