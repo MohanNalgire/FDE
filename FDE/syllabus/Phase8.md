@@ -261,7 +261,7 @@
 	- the customer's domain experts are the labelers; respect their time
 	- corrections on edge cases become a versioned data flywheel, not one-off fixes
 
-## 8.5 Stage 5 · LM, LLM, LLM APIs, Prompting & Structured Outputs (Week 25)
+## 8.5 Stage 5 · LM, LLM, RAG, LLM APIs, Prompting & Structured Outputs (Week 25)
 
 > **Why:** Required for almost every FDE engagement — reliable, provider-agnostic LLM calls with validated structured output are the basic unit of AI feature work.
 > **Can ignore:** provider-specific quirks — keep an adapter that abstracts them; never skip output validation.
@@ -278,54 +278,58 @@
 > **Hands-on deliverable:** Build a provider-agnostic LLM adapter that classifies tickets and returns guaranteed Pydantic JSON objects.
 > **Book reference:** Chip Huyen, *AI Engineering* — prompt engineering, model selection, sampling, structured outputs, defensive prompting.
 
-- **8.5.1** Language model
-	- definition
-	- what can a language model do?
-	- language model types
-	- evolution of language model
-	- Language model applications
-	- language model limitations
-	- language models vs large language models
-	- training objective: next-token prediction on a corpus; what it learns (syntax, facts, patterns)
-	- uses: generation, summarization, question answering, code, chat — see [[FDE/Phase8/Language Model]]
-- **8.5.2** Large language model
-- **8.5.3** Conversational AI and chatbots
-- **8.5.4** Working of LLM
-- **8.5.5** LLM architecture
-- **8.5.6** Tokenization
-- **8.5.7** context windows
-- **8.5.8** temperature
-- **8.5.9** system prompts
-- **8.5.10** Strategy pattern for multi-LLM routing
-- **8.5.11** JSON outputs
-	- schema-first design, native JSON-schema modes, strict vs. lenient parsing
-- **8.5.12** Foundation model selection
-- **8.5.13** Prompt engineering
-- **8.5.14** Structured output reliability
-	- Pydantic schemas, Instructor, native JSON-schema modes
-	- validation, retries and graceful fallback on malformed output
-- **8.5.15** Streaming
-	- Server-Sent Events (SSE) token streaming
-	- incremental parsing of structured streams
-- **8.5.16** Generative UI
-- **8.5.17** Operational concerns
-	- token accounting and cost estimation
-	- rate limits, retries with exponential backoff
-- **8.5.18** RAG
-	- what is RAG
-	- Why RAG
-	- benefits of using RAG
-	- Applications of RAG
-	- RAG paradigms
-		- Naive RAG
-		- Advanced RAG
-		- Modular RAG
-- **8.5.19** FDE application
+- **8.5.1** [[FDE/Phase8/Language Model|Language model]]
+- **8.5.2** [[FDE/Phase8/LLM|Large language model]]
+- **8.5.3** [[FDE/Phase8/AI Chatbots|Conversational AI and chatbots]]
+- **8.5.4** [[FDE/Phase8/LLM|Working of LLM]]
+- **8.5.5** [[FDE/Phase8/LLM|LLM architecture]]
+- **8.5.6** [[FDE/Phase8/Tokenization, Context Windows and Parameters|Tokenization]]
+- **8.5.7** [[FDE/Phase8/Tokenization, Context Windows and Parameters|context windows]]
+- **8.5.8** [[FDE/Phase8/Tokenization, Context Windows and Parameters|temperature]]
+- **8.5.9** [[FDE/Phase8/Prompt Engineering and Structured Outputs|system prompts]]
+- **8.5.10** [[FDE/Phase8/Foundation Model Selection and Multi-LLM Routing|Strategy pattern for multi-LLM routing]]
+- **8.5.11** [[FDE/Phase8/Prompt Engineering and Structured Outputs|JSON outputs]]
+- **8.5.12** [[FDE/Phase8/Foundation Model Selection and Multi-LLM Routing|Foundation model selection]]
+- **8.5.13** [[FDE/Phase8/Prompt Engineering and Structured Outputs|Prompt engineering]]
+- **8.5.14** [[FDE/Phase8/Prompt Engineering and Structured Outputs|Structured output reliability]]
+- **8.5.15** [[FDE/Phase8/Prompt Engineering and Structured Outputs|Streaming]]
+- **8.5.16** [[FDE/Phase8/Generative UI|Generative UI]]
+- **8.5.17** [[FDE/Phase8/Prompt Engineering and Structured Outputs|Operational concerns]]
+- **8.5.18** [[FDE/Phase8/Knowledge Augmentation in Agentic AI system|Knowledge Augmentation in Agentic AI system]]
+	- Ref: https://dev.to/leolanese/rag-cag-kag-and-jev-from-rag-to-agentic-ai-systems-49bh
+- **8.5.19** [[FDE/Phase8/RAG|RAG (Retrieval-Augmented Generation)]]
+	- [[FDE/Phase8/What is RAG|What is RAG]]
+	- [[FDE/Phase8/Why RAG|Why RAG]]
+	- [[FDE/Phase8/Benefits of RAG|Benefits of RAG]]
+	- [[FDE/Phase8/Limitations of RAG|Limitations of RAG]]
+	- [[FDE/Phase8/Applications of RAG|Applications of RAG]]
+	- [[FDE/Phase8/Building RAG Systems|Building RAG systems]]
+	- [[FDE/Phase8/RAG Paradigms|RAG paradigms]]: Naive RAG, Advanced RAG, Modular RAG
+	- RAG types / architectures: see [[FDE/Phase8/Types of RAG|Types of RAG]]
+	- [[FDE/Phase8/RAG Pipeline and Optimization|RAG pipeline and optimization]]
+		- [[FDE/Phase8/RAG Chunking Strategies|Chunking strategies]]
+		- [[FDE/Phase8/RAG Query Rewriting|Query rewriting]]
+		- [[FDE/Phase8/RAG Reranking|Reranking]]
+		- [[FDE/Phase8/Hybrid Search RAG|Hybrid search RAG]]
+		- [[FDE/Phase8/RAG Indexing|RAG indexing]]
+		- [[FDE/Phase8/RAG Evaluation|RAG evaluation]]
+		- [[FDE/Phase8/RAG Guardrails|RAG guardrails and grounding]]
+	- RAG comparisons and use cases: see [[FDE/Phase8/RAG Comparisons|RAG Comparisons]]
+		- RAG vs fine-tuning / long-context LLMs / prompt engineering
+		- RAG vs CAG / KAG / MCP
+		- GraphRAG vs Vector RAG
+		- RAG for structured data (benefits, challenges, examples)
+		- RAG for customer support / business / medical data
+	- Ref: https://www.meilisearch.com/blog/tag/ai
+- **8.5.20** [[FDE/Phase8/RAG Comparisons|CAG (Cache-Augmented Generation)]]
+- **8.5.21** [[FDE/Phase8/RAG Comparisons|KAG (Knowledge-Augmented Generation)]]
+- **8.5.22** FDE application
 	- model-agnostic adapters from day one; the model that starts an engagement rarely ships
 	- the customer may prohibit certain providers; routing must be configurable
 	- validate the same Pydantic schema against OpenAI, Gemini, and Anthropic before committing to a provider
+## 8.6 Stage 6 · Building RAG systems
 
-## 8.6 Stage 6 · Vector Embeddings and Search (Week 26)
+8.7 Vector Embeddings and Search (Week 26)
 
 > **Why:** Required for any FDE building RAG — retrieval quality is the usual ceiling, and hybrid search plus reranking is the highest-return fix you must be able to implement and evaluate.
 > **Can ignore:** large-scale vector-store benchmarking — pgvector is the default until a measurement says otherwise.
@@ -1047,6 +1051,136 @@
 	- use cases: live monitoring, visual QA and remote assistance — and where a fixed rule beats an agent
 - **8.14.8** FDE application
 	- integrate provider STT/TTS rather than training models; measure end-to-end latency, handle interruption safely, and ground answers in enterprise data
+
+## 8.15 Stage 15 · Production RAG Systems Engineering (Capstone)
+
+> **Why:** End-to-end production RAG requires combining ingestion, retrieval, generation, evaluation, security, and deployment into one reliable system.
+> **Prerequisite:** Phase 8 · Stages 3, 5, 6, 7, 10, 11
+> **See also:** [[FDE/Phase8/Building RAG Systems]], [[FDE/Phase8/RAG Pipeline and Optimization]], [[FDE/Phase8/Data Ingestion and Cleaning]], [[FDE/Phase8/Vector Embeddings and Search]], [[FDE/Phase8/LLMOps]], [[FDE/Phase8/RAG Guardrails]]
+
+### UNIT 1: Foundations of Retrieval-Augmented Generation & Data Ingestion
+
+- **1.1 RAG Architecture Fundamentals**
+	- 1.1.1 Parametric vs. Non-Parametric Memory
+	- 1.1.2 Fine-Tuning vs. RAG vs. Long-Context Windows (Trade-offs & Cost Analysis)
+	- 1.1.3 End-to-End RAG Lifecycle (Offline Ingestion Pipeline vs. Online Inference Pipeline)
+- **1.2 Document Parsing & Unstructured Data Extraction**
+	- 1.2.1 File Format Challenges (Native PDFs, Scanned PDFs, DOCX, HTML, Markdown, CSV/JSON)
+	- 1.2.2 Layout-Aware Parsing & Table Extraction (Docling, Unstructured.io, LlamaParse, PyMuPDF)
+	- 1.2.3 Optical Character Recognition (OCR) & Vision-Language Model (VLM) Parsing
+- **1.3 Chunking & Text Segmentation Strategies**
+	- 1.3.1 Tokenization & Context Window Budgeting
+	- 1.3.2 Fixed-Size & Recursive Character Splitting with Overlap
+	- 1.3.3 Document-Structure-Aware Chunking (Markdown Headers, HTML Tags, Code ASTs)
+	- 1.3.4 Semantic Chunking & Late Chunking
+	- 1.3.5 Hierarchical Indexing: Parent-Child (Small-to-Big) & Sentence-Window Retrieval
+- **1.4 Metadata Engineering**
+	- 1.4.1 Structural Metadata (Source URI, Page Numbers, Section Headers, Timestamps)
+	- 1.4.2 LLM-Generated Metadata (Automated Summaries, Keywords, Entity Extraction)
+- **1.5 Practical Lab 1:** Building a Multi-Format Document Ingestion & Metadata Tagging Pipeline
+
+### UNIT 2: Vector Representations, Embeddings & Vector Databases
+
+- **2.1 Vector Space & Embedding Models**
+	- 2.1.1 Dense Embeddings vs. Sparse Vectors
+	- 2.1.2 Similarity Metrics: Cosine Similarity, Dot Product, and Euclidean Distance (L2)
+	- 2.1.3 Embedding Model Selection & Benchmarking (MTEB Leaderboard, Dimensionality, Matryoshka Embeddings)
+	- 2.1.4 Proprietary vs. Open-Weight Embeddings (OpenAI text-embedding-3, Cohere embed-v3, BGE-M3, E5)
+- **2.2 Vector Indexing Algorithms**
+	- 2.2.1 Exact Search (Flat / KNN) vs. Approximate Nearest Neighbor (ANN)
+	- 2.2.2 Graph-Based Indexing: HNSW (Hierarchical Navigable Small World)
+	- 2.2.3 Partition-Based & Compression Indexing: IVF (Inverted File Index) & Product Quantization (PQ)
+- **2.3 Vector Storage Systems**
+	- 2.3.1 Dedicated Vector Databases (Qdrant, Pinecone, Weaviate, Milvus)
+	- 2.3.2 Relational & Hybrid Extensions (PostgreSQL + pgvector, MongoDB Atlas, Elasticsearch/OpenSearch)
+	- 2.3.3 Local & Embedded Stores (ChromaDB, FAISS, LanceDB)
+	- 2.3.4 Metadata Filtering Mechanics (Pre-Filtering vs. Post-Filtering)
+- **2.4 Practical Lab 2:** Deploying a Vector Store with HNSW Indexing & Metadata Pre-Filtering
+
+### UNIT 3: Advanced Retrieval & Query Optimization
+
+- **3.1 Hybrid Search Architecture**
+	- 3.1.1 Lexical / Keyword Search Mechanics (TF-IDF, BM25, SPLADE)
+	- 3.1.2 Combining Dense & Sparse Results via Reciprocal Rank Fusion (RRF)
+- **3.2 Query Transformation & Routing**
+	- 3.2.1 Query Rewriting & Decomposition (Sub-Query Generation)
+	- 3.2.2 Multi-Query Expansion
+	- 3.2.3 Hypothetical Document Embeddings (HyDE) & Step-Back Prompting
+	- 3.2.4 Semantic & Logical Query Routing (Vector Store vs. SQL vs. Web Search)
+- **3.3 Post-Retrieval Processing & Reranking**
+	- 3.3.1 Bi-Encoders vs. Cross-Encoders (Two-Stage Retrieval Architecture)
+	- 3.3.2 Reranking Models & APIs (Cohere Rerank, BGE-Reranker, FlashRank)
+	- 3.3.3 Context Compression & Lost-in-the-Middle Mitigation
+- **3.4 GraphRAG (Knowledge Graph + Vector Retrieval)**
+	- 3.4.1 Entity-Relationship Extraction & Graph Construction (Neo4j, Microsoft GraphRAG)
+	- 3.4.2 Multi-Hop Reasoning over Subgraphs + Vector Chunks
+- **3.5 Practical Lab 3:** Implementing Hybrid Search (BM25 + Dense) with Cross-Encoder Reranking
+
+### UNIT 4: Orchestration Frameworks, Generation & Agentic RAG
+
+- **4.1 RAG Orchestration Frameworks**
+	- 4.1.1 Data-Centric Orchestration (LlamaIndex)
+	- 4.1.2 Chain & Graph-Based Workflows (LangChain, LangGraph, Haystack)
+	- 4.1.3 Full-Stack TypeScript / Web Integration (Vercel AI SDK, LangChain.js)
+	- 4.1.4 Raw SDK Implementation (Building Zero-Dependency Pipelines)
+- **4.2 Grounded Generation & Prompt Engineering**
+	- 4.2.1 System Prompting for Strict Context Adherence & Hallucination Prevention
+	- 4.2.2 Inline Source Citations & Verifiable Attribution
+	- 4.2.3 Handling Unanswerable Queries & Abstention Logic
+	- 4.2.4 Structured Outputs (JSON Schema / Pydantic Enforcement)
+- **4.3 Conversational Memory & State Management**
+	- 4.3.1 Contextualizing Follow-Up Questions (History-Aware Retrievers)
+	- 4.3.2 Short-Term Session Memory vs. Long-Term User Memory
+- **4.4 Agentic RAG Patterns**
+	- 4.4.1 Tool-Calling Retrievers & Multi-Source Federation
+	- 4.4.2 Self-Reflective RAG (Self-RAG) & Corrective RAG (CRAG)
+	- 4.4.3 Human-in-the-Loop (HITL) Verification Workflows
+- **4.5 Practical Lab 4:** Building a Stateful, Citation-Backed Agentic RAG Pipeline with Corrective Fallback
+
+### UNIT 5: Evaluation, Benchmarking & LLMOps Observability
+
+- **5.1 Evaluation Dataset Engineering**
+	- 5.1.1 Curating Golden Datasets (Question, Ground-Truth Context, Ground-Truth Answer)
+	- 5.1.2 Automated Synthetic Test Data Generation
+- **5.2 Quantitative RAG Evaluation Metrics**
+	- 5.2.1 Retrieval Metrics: Hit Rate, MRR (Mean Reciprocal Rank), NDCG, Context Precision, Context Recall
+	- 5.2.2 Generation Metrics: Faithfulness (Groundedness), Answer Relevance, Answer Correctness
+	- 5.2.3 LLM-as-a-Judge Frameworks (Ragas, DeepEval, TruLens)
+- **5.3 Production Tracing & Observability**
+	- 5.3.1 Distributed Tracing of Retrieval & Generation Spans
+	- 5.3.2 Monitoring Token Usage, Cost per Query, and Time-to-First-Token (TTFT)
+	- 5.3.3 Observability Platforms (Langfuse, LangSmith, Arize Phoenix, OpenTelemetry)
+- **5.4 Practical Lab 5:** Setting Up Automated Ragas Evaluation & End-to-End Query Tracing
+
+### UNIT 6: Enterprise Security, Governance & Guardrails
+
+- **6.1 Identity & Access Control**
+	- 6.1.1 Document-Level Role-Based Access Control (RBAC) & Attribute-Based Access Control (ABAC)
+	- 6.1.2 Syncing Enterprise Permissions (Okta / Active Directory) into Vector Metadata
+- **6.2 Data Privacy & Compliance**
+	- 6.2.1 PII Detection & Redaction Pipelines (Microsoft Presidio, AWS Comprehend)
+	- 6.2.2 Encryption at Rest and in Transit; Zero-Data-Retention (ZDR) LLM Endpoints
+- **6.3 AI Safety & Guardrails**
+	- 6.3.1 Defending Against Direct & Indirect Prompt Injection in Retrieved Documents
+	- 6.3.2 Topical Guardrails & Output Moderation (NeMo Guardrails, Guardrails AI, Llama Guard)
+- **6.4 Practical Lab 6:** Enforcing Multi-Tenant RBAC Filtering & Prompt Injection Guardrails
+
+### UNIT 7: Cloud Architecture, Scaling & Production Deployment
+
+- **7.1 Backend API & Asynchronous Ingestion Architecture**
+	- 7.1.1 Streaming APIs via Server-Sent Events (SSE) (FastAPI, NestJS)
+	- 7.1.2 Event-Driven Document Ingestion Workers (Celery, BullMQ, Kafka, AWS SQS)
+	- 7.1.3 Change Data Capture (CDC), File Hashing (SHA-256), and Incremental Upserts/Deletions
+- **7.2 Performance & Cost Optimization (FinOps)**
+	- 7.2.1 Semantic Caching (Redis / GPTCache)
+	- 7.2.2 Prompt Caching & Model Routing (Small Models for Routing/Grading, Large Models for Synthesis)
+	- 7.2.3 Vector Quantization & Storage Tiering
+- **7.3 Cloud-Native RAG Reference Architectures**
+	- 7.3.1 AWS Stack: Amazon Bedrock (Models & Knowledge Bases), OpenSearch Serverless / Aurora pgvector, ECS Fargate, S3 Event Notifications
+	- 7.3.2 Azure Stack: Azure AI Foundry, Azure AI Search (Hybrid + Semantic Ranker), Azure Container Apps, Blob Storage
+	- 7.3.3 GCP Stack: Vertex AI, AlloyDB (pgvector) / Vertex AI Search, Cloud Run, Cloud Storage
+	- 7.3.4 Self-Hosted / Private Cloud Stack: vLLM / Ollama, Qdrant, PostgreSQL, Kubernetes
+- **7.4 Practical Lab 7:** Containerizing & Deploying a Full-Stack Cloud RAG Service with Semantic Caching and Async Ingestion
 
 ## References
 
