@@ -16,7 +16,8 @@ Agents are how AI reaches customer systems and takes real actions safely. Tool c
 
 - **Architecture:** clients vs. servers; stdio and streamable HTTP transports.
 - **Primitives:** tools, resources, prompts.
-- **Protocol landscape:** MCP (tools/resources) vs. A2A and ACP (agent-to-agent) vs. plain APIs.
+- **Protocol landscape:** MCP (tools/resources) vs. A2A and ACP (agent-to-agent) vs. plain APIs; see [[FDE/Phase8/MCP Alternatives and Protocol Landscape|MCP Alternatives and Protocol Landscape]].
+- **Security and limits:** third-party MCP servers are untrusted code with credentials; see [[FDE/Phase8/MCP Security and Limitations|MCP Security and Limitations]].
 - **MCP as an AI-connector pattern:** expose customer systems as reusable, permissioned connectors (read for data, write for actions).
 - **FastMCP (Python)** to stand up tool/action servers quickly; the low-level MCP SDK when you need fine-grained transport/session control.
 
@@ -41,3 +42,8 @@ Agents are how AI reaches customer systems and takes real actions safely. Tool c
 - [[FDE/Phase8/Agentic AI|Agentic AI]]
 - [[FDE/Phase8/AI Connectors and Copilot Extensions|AI Connectors and Copilot Extensions]]
 - [[FDE/Phase8/Agentic Workflows|Agentic Workflows]]
+- [[FDE/Phase8/MCP Alternatives and Protocol Landscape|MCP Alternatives and Protocol Landscape]]
+- [[FDE/Phase8/Universal Tool Calling Protocol|Universal Tool Calling Protocol]]
+- [[FDE/Phase8/Agent2Agent Protocol|Agent2Agent Protocol]]
+- [[FDE/Phase8/Agent Communication Protocol|Agent Communication Protocol]]
+- [[FDE/Phase8/MCP Security and Limitations|MCP Security and Limitations]]

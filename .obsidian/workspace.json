@@ -32,13 +32,13 @@
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "FDE/Phase8/Why RAG, Benefits and Applications.md",
+                    "file": "FDE/syllabus/Phase8.md",
                     "mode": "source",
                     "source": false,
                     "backlinks": false
                   },
                   "icon": "lucide-file",
-                  "title": "Why RAG, Benefits and Applications"
+                  "title": "Phase8"
                 }
               },
               {
@@ -56,7 +56,8 @@
                   "title": "Knowledge Augmentation in Agentic AI system"
                 }
               }
-            ]
+            ],
+            "currentTab": 1
           },
           {
             "id": "efceb5b2444b19b9",
@@ -271,7 +272,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 566.2999877929688
+    "width": 518.2999877929688
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -293,12 +294,21 @@
   "active": "afe666a673b7490c",
   "lastOpenFiles": [
     "FDE/syllabus/Phase8.md",
+    "copilot/copilot-conversations/agent__we_are_using_the_phase8_file_in_this_file_update@20261219_194758.md",
+    "FDE/Phase8/Why RAG, Benefits and Applications.md",
+    "copilot/copilot-conversations/agent__use_the_internet_to_write_the_index_for_following_points@20261219_182545.md",
+    "FDE/Phase8/Agent Communication Protocol.md",
+    "FDE/Phase8/Agent2Agent Protocol.md",
+    "FDE/Phase8/Universal Tool Calling Protocol.md",
+    "FDE/Phase8/MCP Security and Limitations.md",
+    "FDE/Phase8/MCP Alternatives and Protocol Landscape.md",
+    "copilot/copilot-conversations/agent__make_the_phase8_page_as_readable_on_github_pages@20261219_144953.md",
+    "_tmp_phase8_slice.txt",
     "FDE/Phase8/Limitations of RAG.md",
     "FDE/Phase8/Building RAG Systems.md",
     "FDE/Phase8/Applications of RAG.md",
     "FDE/Phase8/Benefits of RAG.md",
     "FDE/Phase8/Why RAG.md",
-    "FDE/Phase8/Why RAG, Benefits and Applications.md",
     "FDE/Phase8/RAG Comparisons.md",
     "FDE/Phase8/RAG Pipeline and Optimization.md",
     "FDE/Phase8/RAG Paradigms.md",
@@ -310,14 +320,6 @@
     "FDE/Phase8/Tokenization, Context Windows and Parameters.md",
     "FDE/Phase8/Zero-Indexing and Web-Augmented Generation.md",
     "FDE/Phase8/RAG Guardrails.md",
-    "FDE/Phase8/RAG Evaluation.md",
-    "FDE/Phase8/RAG Indexing.md",
-    "FDE/Phase8/Hybrid Search RAG.md",
-    "FDE/Phase8/RAG Reranking.md",
-    "FDE/Phase8/RAG Query Rewriting.md",
-    "FDE/Phase8/RAG Chunking Strategies.md",
-    "FDE/Phase8/RAG.md",
-    "copilot/copilot-conversations/agent__phase8_use_this_document_to_create_the_note_pages_of@20261219_102049.md",
     "verify_phase8.ps1",
     "FDE/Phase20",
     "FDE/Phase19",
@@ -327,7 +329,6 @@
     "FDE/Phase15",
     "FDE/Phase14",
     "FDE/Phase13/Docker",
-    "FDE/Phase13",
     "quartz/public/tags/index-og-image.webp",
     "quartz/public/syllabus/index-og-image.webp",
     "quartz/public/typescript/basictype/index-og-image.webp",

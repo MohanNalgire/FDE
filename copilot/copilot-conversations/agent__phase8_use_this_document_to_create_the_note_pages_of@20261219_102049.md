@@ -3,12 +3,12 @@ epoch: 1797655849560
 mode: agent
 backendId: opencode
 sessionId: "ses_d73611982ffelJdotROAg31WOT"
-model: '{"baseModelId":"opencode/big-pickle","effort":null}'
+model: '{"baseModelId":"opencode/subq-savant-1.4-free","effort":"low"}'
 tags:
   - copilot-conversation
-lastReplyAt: 1797668407947
+lastReplyAt: 1797671709821
 topic: "RAG notes for Phase 8.5"
-usage: '{"usedTokens":107125,"contextWindow":200000,"updatedAt":1797668407941}'
+usage: '{"usedTokens":87067,"contextWindow":4194304,"updatedAt":1797671709818}'
 ---
 
 **user**: phase8 use this document to create the note pages of rag  in details with rag topics in 8.5 https://www.meilisearch.com/blog/rag-types
@@ -3822,3 +3822,1221 @@ File: `FDE/syllabus/Phase8.md` (add pointer from 8.5.19 to 8.15)
 Reply with `yes` to apply Change 2, or tell me where you’d prefer the pointer.
 <!-- copilot-message {"tools":["edit (edit): FDE/syllabus/Phase8.md"]} -->
 [Timestamp: 2026/12/19 13:49:16]
+
+**user**: I want to apply the unit naming for the phase8 page so crreate the prompt with AI flundecy delegance, description, deligation desrnment concept and show here for verification
+[Timestamp: 2026/12/19 13:54:30]
+
+**ai**: Here’s a draft prompt you can use (copy/paste). I included the **AI Fluency 4D framework** (Delegation, Description, Discernment, Diligence) since that fits what you mentioned.
+
+```text
+You are working in my Obsidian vault (Phase 8 syllabus notes). I want you to apply consistent “Unit” naming across the Phase 8 page.
+
+## Context (Delegation)
+- Task owner: I decide the final naming convention and approve changes.
+- Your role: propose a clear, consistent unit-naming scheme for the Phase 8 page, show the exact changes before applying, and apply only after my confirmation.
+- Scope: `FDE/syllabus/Phase8.md` (and only other files if I explicitly approve).
+
+## Goal (Description)
+Update the Phase 8 syllabus page so unit naming is consistent, clear, and easy to navigate.
+
+Please do the following:
+1. Audit current naming patterns in Phase 8 (e.g., “Stage”, “8.5.x”, “UNIT 1/2/3...”, labs, topic bullets).
+2. Propose a unit-naming convention (with examples) that fits the existing structure. 
+   - Keep existing stage numbering intact unless I approve renumbering.
+   - For Stage 8.15 (Production RAG Systems Engineering), convert/align “UNIT 1–7” naming to the Phase 8 style (or propose a better consistent format).
+3. Show a before/after diff (normal format) for each change.
+4. Ask for confirmation one change at a time before applying.
+5. After applying, list which headings/links were renamed and confirm internal links still make sense.
+
+## Naming/Quality Criteria (Discernment)
+Use these checks before proposing changes:
+- Consistency: same level uses same naming pattern.
+- Clarity: a reader can tell whether an item is a stage, unit, topic, subtopic, or lab.
+- Minimal disruption: avoid unnecessary renumbering/link breakage.
+- Traceability: preserve meaning of existing topics; don’t drop content.
+- Obsidian-friendly: keep headings/link targets stable where possible.
+
+## Working Rules (Diligence)
+- Do not apply changes without showing the exact before/after.
+- One change at a time.
+- Preserve existing content and links unless I approve edits.
+- If a rename may break heading links, warn me and propose a safe alternative.
+- Use concise, professional wording.
+
+Start by proposing the naming convention and the first change only (show before/after). Wait for my “yes” before applying.
+```
+
+If you want, I can also tighten this prompt for a specific outcome (for example: “rename only 8.15 units to `8.15.1–8.15.7` format” or “make every Phase 8 stage use `Unit` instead of `Stage`”). Reply with which naming style you want.
+[Timestamp: 2026/12/19 13:54:30]
+
+**user**: You are working in my Obsidian vault (Phase 8 syllabus notes). I want you to apply consistent “Unit” naming across the Phase 8 page.
+
+## Context (Delegation)
+- Task owner: I decide the final naming convention and approve changes.
+- Your role: propose a clear, consistent unit-naming scheme for the Phase 8 page, show the exact changes before applying, and apply only after my confirmation.
+- Scope: `FDE/syllabus/Phase8.md` (and only other files if I explicitly approve).
+
+## Goal (Description)
+Update the Phase 8 syllabus page so unit naming is consistent, clear, and easy to navigate.
+
+Please do the following:
+1. Audit current naming patterns in Phase 8 (e.g., “Stage”, “8.5.x”, “UNIT 1/2/3...”, labs, topic bullets).
+2. Propose a unit-naming convention (with examples) that fits the existing structure. 
+   - Keep existing stage numbering intact unless I approve renumbering.
+   - For Stage 8.15 (Production RAG Systems Engineering), convert/align “UNIT 1–7” naming to the Phase 8 style (or propose a better consistent format).
+3. Show a before/after diff (normal format) for each change.
+4. Ask for confirmation one change at a time before applying.
+5. After applying, list which headings/links were renamed and confirm internal links still make sense.
+
+## Naming/Quality Criteria (Discernment)
+Use these checks before proposing changes:
+- Consistency: same level uses same naming pattern.
+- Clarity: a reader can tell whether an item is a stage, unit, topic, subtopic, or lab.
+- Minimal disruption: avoid unnecessary renumbering/link breakage.
+- Traceability: preserve meaning of existing topics; don’t drop content.
+- Obsidian-friendly: keep headings/link targets stable where possible.
+
+## Working Rules (Diligence)
+- Do not apply changes without showing the exact before/after.
+- One change at a time.
+- Preserve existing content and links unless I approve edits.
+- If a rename may break heading links, warn me and propose a safe alternative.
+- Use concise, professional wording.
+
+Start by proposing the naming convention and the first change only (show before/after). Wait for my “yes” before applying.
+[Timestamp: 2026/12/19 13:56:25]
+
+**ai**: 
+
+## Audit (current naming patterns in [[FDE/syllabus/Phase8]])
+
+- **H2 module headings (consistent):** `## 8.1 Stage 1 · ...` through `## 8.15 Stage 15 · ...`
+- **Top-level topic bullets (consistent):** `- **8.1.1** ...`, `- **8.5.19** ...` etc.
+- **Deliverables (mostly consistent):** `> **Hands-on deliverable:** ...` (Stages 8.1–8.14 style)
+- **Inconsistent section (8.15 only):** `### UNIT 1: ...` to `### UNIT 7: ...`, internal numbering `1.1.1...`, and `- **1.5 Practical Lab 1:** ...`
+
+## Proposed naming convention (minimal disruption, recommended)
+
+- **Keep H2 stage headings unchanged** (avoids link/TOC breakage): `## 8.X Stage X · ...`
+- **Use “Unit” naming inside 8.15 only** (where you asked to normalize), aligned to Phase 8 numbering:
+  - `### 8.15.N Unit N · <Title>` (for UNIT 1–7)
+  - Keep internal subtopics as-is for now (`1.1.1`, `1.2.1` etc.) unless you approve a second pass to renumber them to `8.15.N.x`
+  - Keep practical labs as-is for now; optional later pass to normalize lab labels
+- **No renumbering** of 8.1–8.14.
+
+If you prefer, I can instead rename all `Stage` headings to `Unit` across 8.1–8.15 (bigger change, possible heading-link impact) — but I recommend the minimal option above.
+
+---
+
+**Change 1/7 (approval needed)** — normalize 8.15 UNIT 1 heading only  
+File: `FDE/syllabus/Phase8.md`
+
+**Old:**
+```md
+### UNIT 1: Foundations of Retrieval-Augmented Generation & Data Ingestion
+```
+
+**New:**
+```md
+### 8.15.1 Unit 1 · Foundations of Retrieval-Augmented Generation & Data Ingestion
+```
+
+Reply with `yes` to apply Change 1. After that I’ll show Change 2 (UNIT 2 heading) in the same before/after format. If you want a different convention (e.g., rename all `Stage` -> `Unit`, or convert 8.15 units to `- **8.15.1**` bullets), reply with that choice before I apply.
+<!-- copilot-message {"tools":["cd \"Obsidion_notes\"; Select-String -Path \"FDE\\syllabus\\Phase8.md\" -Pattern \"^## 8\\.|^### UNIT|^\\- \\*\\*8\\.[0-9]+\\.|Practical Lab|Hands-on deliverable\" | Select-Object -First 40 | ForEach-Object { \"{0}: {1}\" -f $_.LineNumber, $_.Line } (execute)","cd \"Obsidion_notes\"; Select-String -Path \"FDE\\syllabus\\Phase8.md\" -Pattern \"^## 8\\.15|^### UNIT|Practical Lab\" | ForEach-Object { \"{0}: {1}\" -f $_.LineNumber, $_.Line } | Select-Object -First 40 (execute)"]} -->
+[Timestamp: 2026/12/19 13:56:25]
+
+**user**: 
+
+### UNIT 1: Foundations of Retrieval-Augmented Generation & Data Ingestion use like this in acomplete file  
+this is proper implementiaotn  so use like this
+<!-- copilot-message {"notes":["FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/19 13:58:46]
+
+**ai**: Got it — you want the `### UNIT 1: ...` style kept as the proper format.
+
+Before I change anything, I need to confirm the scope (one change at a time):
+
+1. **Only 8.15:** keep `UNIT 1–7` in 8.15 as-is (no renaming).  
+2. **Whole file:** apply the same UNIT-style naming across all of [[FDE/syllabus/Phase8]] (this is a bigger refactor and may affect heading/link consistency).
+
+Reply with `1` or `2`. If you choose `2`, I’ll propose the exact naming convention + show the **first change only** (before/after) for confirmation.
+[Timestamp: 2026/12/19 13:58:46]
+
+**user**: 8.15 is best and have already perfect naming so use the same in other
+<!-- copilot-message {"notes":["FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/19 14:01:07]
+
+**ai**: 
+
+## Audit (quick)
+
+- **8.1–8.14:** `## 8.X Stage X · <Title> (Week N)` (H2) + `- **8.X.Y**` topic bullets.
+- **8.15:** `## 8.15 Stage 15 · ...` (H2) + `### UNIT 1: ...` (H3) + `1.1.1` sub-items + `Practical Lab` bullets. (This is the style you marked as best.)
+
+## Proposed convention (apply 8.15 style to other stages)
+
+- Keep content/numbering intact.
+- Change top-level stage headings from `Stage` style to `UNIT` style (matching 8.15’s UNIT naming):
+  - `## 8.1 Stage 1 · AI Engineering Foundations (Week 21)` → `## UNIT 8.1: AI Engineering Foundations (Week 21)`
+- Keep existing `- **8.X.Y**` topic bullets unchanged (no renumbering/content loss).
+- Leave 8.15 internal `### UNIT 1–7` blocks unchanged (already perfect).
+
+**Link warning:** renaming H2 headings can break existing Obsidian heading links like `[[FDE/syllabus/Phase8#8.1 Stage 1 · ...]]`. I’ll keep the change minimal and can also add/update links if you point me to any.
+
+---
+
+**Change 1/14 (approval needed)** — apply UNIT style to 8.1 heading only  
+File: `FDE/syllabus/Phase8.md`
+
+**Old:**
+```md
+## 8.1 Stage 1 · AI Engineering Foundations (Week 21)
+```
+
+**New:**
+```md
+## UNIT 8.1: AI Engineering Foundations (Week 21)
+```
+
+Reply with `yes` to apply Change 1. After that I’ll show Change 2 (8.2 heading) only. If you want a different UNIT format, reply with the exact format to use.
+[Timestamp: 2026/12/19 14:01:07]
+
+**user**: yes
+<!-- copilot-message {"notes":["FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/19 14:02:22]
+
+**ai**: Change 1 applied.
+
+**Change 2/14 (approval needed)** — 8.2 heading  
+File: `FDE/syllabus/Phase8.md`
+
+**Old:**
+```md
+## 8.2 Stage 2 · Deep Learning and Transformers (Week 22)
+```
+
+**New:**
+```md
+## UNIT 8.2: Deep Learning and Transformers (Week 22)
+```
+
+Reply with `yes` to apply Change 2.
+<!-- copilot-message {"tools":["edit (edit): FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/19 14:02:22]
+
+**user**: yes
+<!-- copilot-message {"notes":["FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/19 14:02:47]
+
+**ai**: Change 2 applied.
+
+**Change 3/14 (approval needed)** — 8.3 heading
+
+**Old:**
+```md
+## 8.3 Stage 3 · Data Ingestion and Cleaning (Week 23)
+```
+
+**New:**
+```md
+## UNIT 8.3: Data Ingestion and Cleaning (Week 23)
+```
+
+Reply with `yes` to apply Change 3.
+<!-- copilot-message {"tools":["edit (edit): FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/19 14:02:47]
+
+**user**: revert the above changes for naming
+<!-- copilot-message {"notes":["FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/19 14:03:32]
+
+**ai**: I can revert the 2 applied naming changes (one at a time).
+
+**Revert 1/2 (approval needed)** — restore 8.1 heading  
+File: `FDE/syllabus/Phase8.md`
+
+**Old (current):**
+```md
+## UNIT 8.1: AI Engineering Foundations (Week 21)
+```
+
+**New (revert to original):**
+```md
+## 8.1 Stage 1 · AI Engineering Foundations (Week 21)
+```
+
+Reply with `yes` to apply Revert 1.
+[Timestamp: 2026/12/19 14:03:32]
+
+**user**: yes
+<!-- copilot-message {"notes":["FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/19 14:03:52]
+
+**ai**: Revert 1 applied.
+
+**Revert 2/2 (approval needed)** — restore 8.2 heading
+
+**Old (current):**
+```md
+## UNIT 8.2: Deep Learning and Transformers (Week 22)
+```
+
+**New (revert to original):**
+```md
+## 8.2 Stage 2 · Deep Learning and Transformers (Week 22)
+```
+
+Reply with `yes` to apply Revert 2.
+<!-- copilot-message {"tools":["edit (edit): FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/19 14:03:52]
+
+**user**: yes
+<!-- copilot-message {"notes":["FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/19 14:04:15]
+
+**ai**: Revert 2 applied. Both naming changes are reverted (8.1 and 8.2 restored to original `Stage` headings).
+<!-- copilot-message {"tools":["edit (edit): FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/19 14:04:15]
+
+**user**: 
+
+### Book-guided coverage map update and add the links for stage
+<!-- copilot-message {"notes":["FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/19 14:05:15]
+
+**ai**: **Change 1/1 (approval needed)** — update Book-guided coverage map and add stage links (including 8.15)  
+File: `FDE/syllabus/Phase8.md`
+
+**Old:**
+```md
+### Book-guided coverage map
+
+| Stage                                         | Primary book(s)                                                                                     | What to take from the book                                                                                      |
+| --------------------------------------------- | --------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
+| 8.1 Foundations                               | AIMA (Russell & Norvig); Huyen Ch. 1-2                                                              | AI landscape, ML basics, problem framing, probabilistic thinking; how foundation models changed AI engineering. |
+| 8.2 Deep Learning & Transformers              | Raschka (full); Jurafsky SLP3 (neural/transformer/LM chapters); AIMA (deep learning chapters)       | From-scratch transformer mechanics (Raschka); linguistic/LM foundations (Jurafsky); conceptual breadth (AIMA).  |
+| 8.3 Data Ingestion & Cleaning                 | Huyen (dataset engineering, data quality)                                                           | Data-centric AI, source handling, quality, and pipeline concerns for production AI.                             |
+| 8.4 Labeling & Active Learning                | Huyen (dataset engineering, annotation)                                                             | Annotation guidelines, data augmentation, active learning, and data flywheel.                                   |
+| 8.5 LLM APIs, Prompting & Structured Outputs  | Huyen (prompt engineering, model selection, structured outputs)                                     | Prompting, sampling, structured output, provider/model selection trade-offs.                                    |
+| 8.6 Vector Embeddings & Search                | Huyen (RAG, retrieval); Jurafsky SLP3 (embeddings/information retrieval)                            | Chunking, embeddings, retrieval, reranking, hybrid search, evaluation.                                          |
+| 8.7 Tool Calling, MCP & Agent Workflows       | Huyen (agents, tool use); Alammar & Grootendorst (tools, MCP, workflows)                            | Function calling, tool design, planning, memory, MCP, agent workflows.                                          |
+| 8.8 AI Architecture                           | Huyen (architecture, evaluation, inference, finetuning decisions); AIMA (search/planning/reasoning) | RAG vs fine-tuning vs long context, routing, system design trade-offs, defensible ADRs.                         |
+| 8.9 Model Customization                       | Huyen (finetuning, dataset engineering); Raschka (pretraining/finetuning/alignment)                 | LoRA/QLoRA, SFT/DPO/RLHF, data curation, evaluation, serving.                                                   |
+| 8.10 Agentic AI Concepts                      | Alammar & Grootendorst (reasoning, memory, multi-agent concepts); AIMA (agents/search/planning)     | Agent definitions, planning, memory, reasoning under uncertainty, multi-agent coordination, safety.             |
+| 8.11 AI Agentic Workflows                     | Alammar & Grootendorst (full, hands-on patterns); Huyen (agents)                                    | ReAct, planning/reflection, tool use, MCP, multi-agent patterns, memory, evaluation, production concerns.       |
+| 8.12 AI SDLC                                  | Huyen (evaluation, deployment, monitoring, feedback)                                                | Eval-driven development, release/rollback, monitoring, governance, AI product lifecycle.                        |
+| 8.13 Connectors, Plugins & Copilot Extensions | Huyen (tool use/agents); Alammar & Grootendorst (MCP/tools)                                         | Connector contracts, MCP servers, tool/action safety, lifecycle, integration patterns.                          |
+| 8.14 Real-Time Multimodal & Voice AI          | Huyen (multimodal/production considerations); Jurafsky SLP3 (speech/dialogue)                       | Streaming STT/TTS, latency, multimodal inputs, speech/dialogue foundations.                                     |
+```
+
+**New:**
+```md
+### Book-guided coverage map
+
+| Stage                                         | Primary book(s)                                                                                     | What to take from the book                                                                                      |
+| --------------------------------------------- | --------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
+| [[#8.1 Stage 1 · AI Engineering Foundations (Week 21)\|8.1 Foundations]] | AIMA (Russell & Norvig); Huyen Ch. 1-2 | AI landscape, ML basics, problem framing, probabilistic thinking; how foundation models changed AI engineering. |
+| [[#8.2 Stage 2 · Deep Learning and Transformers (Week 22)\|8.2 Deep Learning & Transformers]] | Raschka (full); Jurafsky SLP3 (neural/transformer/LM chapters); AIMA (deep learning chapters) | From-scratch transformer mechanics (Raschka); linguistic/LM foundations (Jurafsky); conceptual breadth (AIMA). |
+| [[#8.3 Stage 3 · Data Ingestion and Cleaning (Week 23)\|8.3 Data Ingestion & Cleaning]] | Huyen (dataset engineering, data quality) | Data-centric AI, source handling, quality, and pipeline concerns for production AI. |
+| [[#8.4 Stage 4 · Data Labeling, Data Annotation & Active Learning (Week 24)\|8.4 Labeling & Active Learning]] | Huyen (dataset engineering, annotation) | Annotation guidelines, data augmentation, active learning, and data flywheel. |
+| [[#8.5 Stage 5 · LM, LLM, RAG, LLM APIs, Prompting & Structured Outputs (Week 25)\|8.5 LLM APIs, Prompting & Structured Outputs]] | Huyen (prompt engineering, model selection, structured outputs) | Prompting, sampling, structured output, provider/model selection trade-offs. |
+| [[#8.6 Stage 6 · Building RAG systems\|8.6 Vector Embeddings & Search / Building RAG systems]] | Huyen (RAG, retrieval); Jurafsky SLP3 (embeddings/information retrieval) | Chunking, embeddings, retrieval, reranking, hybrid search, evaluation. |
+| [[#8.7 Stage 7 · Tool Calling, MCP & Agent Workflows (Weeks 27-28)\|8.7 Tool Calling, MCP & Agent Workflows]] | Huyen (agents, tool use); Alammar & Grootendorst (tools, MCP, workflows) | Function calling, tool design, planning, memory, MCP, agent workflows. |
+| [[#8.8 Stage 8 · AI Architecture (Week 29)\|8.8 AI Architecture]] | Huyen (architecture, evaluation, inference, finetuning decisions); AIMA (search/planning/reasoning) | RAG vs fine-tuning vs long context, routing, system design trade-offs, defensible ADRs. |
+| [[#8.9 Stage 9 · Model Customization (Week 30)\|8.9 Model Customization]] | Huyen (finetuning, dataset engineering); Raschka (pretraining/finetuning/alignment) | LoRA/QLoRA, SFT/DPO/RLHF, data curation, evaluation, serving. |
+| [[#8.10 Stage 10 · Agentic AI Concepts (Week 31)\|8.10 Agentic AI Concepts]] | Alammar & Grootendorst (reasoning, memory, multi-agent concepts); AIMA (agents/search/planning) | Agent definitions, planning, memory, reasoning under uncertainty, multi-agent coordination, safety. |
+| [[#8.11 Stage 11 · AI Agentic Workflows (Week 32)\|8.11 AI Agentic Workflows]] | Alammar & Grootendorst (full, hands-on patterns); Huyen (agents) | ReAct, planning/reflection, tool use, MCP, multi-agent patterns, memory, evaluation, production concerns. |
+| [[#8.12 Stage 12 · AI SDLC (Week 33)\|8.12 AI SDLC]] | Huyen (evaluation, deployment, monitoring, feedback) | Eval-driven development, release/rollback, monitoring, governance, AI product lifecycle. |
+| [[#8.13 Stage 13 · AI Connectors, Plugins & Copilot Extensions (Week 34)\|8.13 Connectors, Plugins & Copilot Extensions]] | Huyen (tool use/agents); Alammar & Grootendorst (MCP/tools) | Connector contracts, MCP servers, tool/action safety, lifecycle, integration patterns. |
+| [[#8.14 Stage 14 · Real-Time Multimodal & Voice AI (Week 37)\|8.14 Real-Time Multimodal & Voice AI]] | Huyen (multimodal/production considerations); Jurafsky SLP3 (speech/dialogue) | Streaming STT/TTS, latency, multimodal inputs, speech/dialogue foundations. |
+| [[#8.15 Stage 15 · Production RAG Systems Engineering (Capstone)\|8.15 Production RAG Systems Engineering]] | Huyen (RAG, evals, deployment); Jurafsky SLP3 (retrieval/embeddings); Phase 8.3/8.6/8.11 notes | End-to-end production RAG: ingestion, embeddings/indexing, retrieval/reranking, orchestration, evals, security, deployment. |
+```
+
+Reply with `yes` to apply this change, or tell me what to adjust (wording, row details, or link style).
+<!-- copilot-message {"tools":["cd \"Obsidion_notes\"; Select-String -Path \"FDE\\syllabus\\Phase8.md\" -Pattern \"Book-guided coverage map|Coverage map\" | ForEach-Object { \"{0}: {1}\" -f $_.LineNumber, $_.Line } | Select-Object -First 20 (execute)","read (read): FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/19 14:05:15]
+
+**user**: yes
+<!-- copilot-message {"notes":["FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/19 14:06:38]
+
+**ai**: Applied. Updated the “Book-guided coverage map” in [[FDE/syllabus/Phase8]]:
+
+- Added same-file stage links for 8.1–8.14.
+- Added missing 8.15 row (linked to [[#8.15 Stage 15 · Production RAG Systems Engineering (Capstone)|8.15 Production RAG Systems Engineering]]).
+<!-- copilot-message {"tools":["edit (edit): FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/19 14:06:38]
+
+**user**: In the document for 8.12 the topic index are Units so make them proper like 8.15
+<!-- copilot-message {"notes":["FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/19 14:13:56]
+
+**ai**: I’ll convert 8.12 into `### UNIT ...` blocks like 8.15 (one change at a time).
+
+**Proposed grouping (for 8.12):**
+- UNIT 1: AI SDLC Foundations & Lifecycle (8.12.1–8.12.7)
+- UNIT 2: Agentic SDLC & AI-Assisted Delivery (8.12.8)
+- UNIT 3: XOps Landscape & Operating Models (8.12.9–8.12.18)
+- UNIT 4: Deployment, Pipelines & DevSecOps (8.12.19–8.12.21)
+- UNIT 5: Emerging Tech Evaluation & FDE Application (8.12.22–8.12.23)
+
+**Change 1/5 (approval needed)** — replace 8.12 topic-index table + 8.12.1–8.12.7 bullets with `### UNIT 1` (8.15 style)  
+File: `FDE/syllabus/Phase8.md`
+
+**Old:**
+```md
+### 8.12 Topic index
+
+|       A | Topic                                        | Note                                                                                    | Primary reference       |
+| ------: | -------------------------------------------- | --------------------------------------------------------------------------------------- | ----------------------- |
+|  8.12.1 | AI SDLC vs. classic SDLC                     | [[FDE/Phase8/AI SDLC and Evals\|AI SDLC and Evals]]                                     | Huyen Ch. 10            |
+|  8.12.2 | Lifecycle phases                             | [[FDE/Phase8/AI SDLC and Evals\|AI SDLC and Evals]]                                     | Huyen Ch. 10            |
+|  8.12.3 | Artifacts per phase                          | [[FDE/Phase8/AI SDLC and Evals\|AI SDLC and Evals]]                                     | Huyen Ch. 10            |
+|  8.12.4 | Eval-driven development                      | [[FDE/Phase8/AI SDLC and Evals\|AI SDLC and Evals]]                                     | Huyen Ch. 3�?"4           |
+|  8.12.5 | Release strategy                             | [[FDE/Phase8/AI SDLC and Evals\|AI SDLC and Evals]]                                     | Huyen Ch. 10            |
+|  8.12.6 | Responsible AI gates                         | [[FDE/Phase8/AI SDLC and Evals\|AI SDLC and Evals]]                                     | Huyen Ch. 4             |
+|  8.12.7 | Roles and RACI                               | [[FDE/Phase8/AI SDLC and Evals\|AI SDLC and Evals]]                                     | Huyen Ch. 10            |
+|  8.12.8 | Agentic SDLC                                 | [[FDE/Phase8/AI Workflow\|AI Workflow]]                                                 | Huyen Ch. 6             |
+|  8.12.9 | The XOps landscape                           | [[FDE/Phase8/Data, AI and Specialized Domain Ops\|Data, AI and Specialized Domain Ops]] | LogicMonitor; nraman.n6 |
+| 8.12.10 | DevOps                                       | [[FDE/Phase13/DevOps\|DevOps]]                                                          | LogicMonitor            |
+| 8.12.11 | MLOps                                        | [[FDE/Phase8/MLOps\|MLOps]]                                                             | LogicMonitor; nraman.n6 |
+| 8.12.12 | AIOps                                        | [[FDE/Phase16/AIOps\|AIOps]]                                                            | LogicMonitor; nraman.n6 |
+| 8.12.13 | Agentic AIOps                                | [[FDE/Phase16/AIOps\|AIOps]]                                                            | LogicMonitor            |
+| 8.12.14 | LLMOps                                       | [[FDE/Phase8/LLMOps\|LLMOps]]                                                           | nraman.n6               |
+| 8.12.15 | GenAIOps (FMOps)                             | [[FDE/Phase8/GenAIOps\|GenAIOps]]                                                       | Huyen Ch. 7, 9          |
+| 8.12.16 | AgentOps                                     | [[FDE/Phase8/Agentic Workflows\|Agentic Workflows]]                                     | nraman.n6               |
+| 8.12.17 | Choosing the ops stack (decision framework)  | [[FDE/Phase8/Data, AI and Specialized Domain Ops\|Data, AI and Specialized Domain Ops]] | LogicMonitor; nraman.n6 |
+| 8.12.18 | How the disciplines stack                    | [[FDE/Phase8/Data, AI and Specialized Domain Ops\|Data, AI and Specialized Domain Ops]] | LogicMonitor            |
+| 8.12.19 | Model deployment & MLOps pipeline (hands-on) | [[FDE/Phase8/MLOps\|MLOps]]                                                             | Huyen Ch. 10            |
+| 8.12.20 | Kubeflow and portable ML pipelines           | [[FDE/Phase8/MLOps\|MLOps]]                                                             | Huyen Ch. 10            |
+| 8.12.21 | DevSecOps                                    | [[FDE/Phase13/DevSecOps\|DevSecOps]]                                                    | Huyen Ch. 10            |
+| 8.12.22 | Emerging-technology evaluation               | [[FDE/Phase8/AI SDLC and Evals\|AI SDLC and Evals]]                                     | Huyen Ch. 3             |
+| 8.12.23 | FDE application                              | [[FDE/Phase8/AI SDLC and Evals\|AI SDLC and Evals]]                                     | Huyen Ch. 10            |
+
+- **8.12.1** AI SDLC vs. classic SDLC
+	- what changes: data as a dependency, probabilistic outputs, model upgrades as releases
+	- evals instead of unit tests; drift instead of bit-rot
+- **8.12.2** Lifecycle phases
+	- discovery and intent �+' data �+' build �+' evaluate �+' release �+' operate �+' retire
+	- gates between phases and who signs each one
+- **8.12.3** Artifacts per phase
+	- intent spec, data card, model card, ADR, eval report, runbook
+- **8.12.4** Eval-driven development
+	- golden sets and regression gates; eval-gated CI/CD
+- **8.12.5** Release strategy
+	- dev/staging/prod; shadow mode �+' canary �+' progressive rollout
+	- rollback plan for model and prompt changes
+- **8.12.6** Responsible AI gates
+	- security review, PII handling, bias and fairness checks, governance sign-off
+- **8.12.7** Roles and RACI
+	- FDE, ML engineer, data engineer, security, customer SME
+```
+
+**New:**
+```md
+### UNIT 1: AI SDLC Foundations & Lifecycle
+
+- **8.12.1** AI SDLC vs. classic SDLC — [[FDE/Phase8/AI SDLC and Evals|AI SDLC and Evals]]
+	- what changes: data as a dependency, probabilistic outputs, model upgrades as releases
+	- evals instead of unit tests; drift instead of bit-rot
+- **8.12.2** Lifecycle phases — [[FDE/Phase8/AI SDLC and Evals|AI SDLC and Evals]]
+	- discovery and intent → data → build → evaluate → release → operate → retire
+	- gates between phases and who signs each one
+- **8.12.3** Artifacts per phase — [[FDE/Phase8/AI SDLC and Evals|AI SDLC and Evals]]
+	- intent spec, data card, model card, ADR, eval report, runbook
+- **8.12.4** Eval-driven development — [[FDE/Phase8/AI SDLC and Evals|AI SDLC and Evals]]
+	- golden sets and regression gates; eval-gated CI/CD
+- **8.12.5** Release strategy — [[FDE/Phase8/AI SDLC and Evals|AI SDLC and Evals]]
+	- dev/staging/prod; shadow mode → canary → progressive rollout
+	- rollback plan for model and prompt changes
+- **8.12.6** Responsible AI gates — [[FDE/Phase8/AI SDLC and Evals|AI SDLC and Evals]]
+	- security review, PII handling, bias and fairness checks, governance sign-off
+- **8.12.7** Roles and RACI — [[FDE/Phase8/AI SDLC and Evals|AI SDLC and Evals]]
+	- FDE, ML engineer, data engineer, security, customer SME
+```
+
+Reply with `yes` to apply Change 1. After that I’ll show Change 2 (UNIT 2: Agentic SDLC) for the next bullet block. (Note: this removes the old table and folds its link info into the UNIT 1 bullets; I’ll keep links when converting the remaining units too.)
+<!-- copilot-message {"tools":["cd \"Obsidion_notes\"; $lines = Get-Content \"FDE\\syllabus\\Phase8.md\"; $start = 757; $end = 962; $lines[$start..$end] | ForEach-Object { $_ } | Select-Object -First 80 (execute)"]} -->
+[Timestamp: 2026/12/19 14:13:56]
+
+**user**: yes
+<!-- copilot-message {"notes":["FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/19 14:15:04]
+
+**ai**: Change 1 applied. Let me remove the temporary scratch file I used.Now let me read the current 8.12.8–8.12.16 block to prepare the next change.I'll continue the 8.12 UNIT conversion. Let me first read the exact current text for the remaining blocks before proposing Change 2.Change 1 (UNIT 1) is applied. Here is the next change.
+
+**Change 2/5 (approval needed)** — add `### UNIT 2` above 8.12.8 and restore its note link from the removed table  
+File: `FDE/syllabus/Phase8.md`
+
+**Old:**
+```md
+- **8.12.8** Agentic SDLC
+	- agents across the dev lifecycle: spec-driven development, AI IDEs, agent review loops
+	- enterprise AI tools in daily delivery: GitHub Copilot / Microsoft 365 Copilot / GenAI platforms for coding, code review, documentation, analysis, and productivity workflows
+	- guardrails: human review, secret/PII handling, license/IP checks, and prompt/log retention policies for AI-assisted work
+```
+
+**New:**
+```md
+### UNIT 2: Agentic SDLC & AI-Assisted Delivery
+
+- **8.12.8** Agentic SDLC — [[FDE/Phase8/AI Workflow|AI Workflow]]
+	- agents across the dev lifecycle: spec-driven development, AI IDEs, agent review loops
+	- enterprise AI tools in daily delivery: GitHub Copilot / Microsoft 365 Copilot / GenAI platforms for coding, code review, documentation, analysis, and productivity workflows
+	- guardrails: human review, secret/PII handling, license/IP checks, and prompt/log retention policies for AI-assisted work
+```
+
+The `[[FDE/Phase8/AI Workflow|AI Workflow]]` link is restored from the old table (which was removed in Change 1). Reply with `yes` to apply Change 2, then I'll show Change 3 (UNIT 3: 8.12.9–8.12.18).
+<!-- copilot-message {"tools":["cd \"Obsidion_notes\"; $lines = Get-Content \"FDE\\syllabus\\Phase8.md\"; for($i=757; $i -lt 830; $i++){ \"{0}: {1}\" -f ($i+1), $lines[$i] } (execute)","cd \"Obsidion_notes\"; python -c \"lines=open('FDE/syllabus/Phase8.md','r',encoding='utf-8').read().splitlines(); print('\\n'.join(lines[779:824]))\" | Out-File -Encoding utf8 \"_tmp_phase8_slice.txt\" ; echo \"ok\" (execute)","cd \"Obsidion_notes\"; Get-Content \"_tmp_phase8_slice.txt\" -Raw (execute)","cd \"Obsidion_notes\"; python - <<'PY' path='FDE/syllabus/Phase8.md' text=open(path,'r',encoding='utf-8').read() old=open('_tmp_phase8_slice.txt','r',encoding='utf-8').read().rstrip('\\n') new = r\"\"\"### UNIT 1: AI SDLC Foundations & Lifecycle - **8.12.1** AI SDLC vs. classic SDLC — [[FDE/Phase8/AI SDLC and Evals|AI SDLC and Evals]] - what changes: data as a dependency, probabilistic outputs, model upgrades as releases - evals instead of unit tests; drift instead of bit-rot - **8.12.2** Lifecycle phases — [[FDE/Phase8/AI SDLC and Evals|AI SDLC and Evals]] - discovery and intent → data → build → evaluate → release → operate → retire - gates between phases and who signs each one - **8.12.3** Artifacts per phase — [[FDE/Phase8/AI SDLC and Evals|AI SDLC and Evals]] - intent spec, data card, model card, ADR, eval report, runbook - **8.12.4** Eval-driven development — [[FDE/Phase8/AI SDLC and Evals|AI SDLC and Evals]] - golden sets and regression gates; eval-gated CI/CD - **8.12.5** Release strategy — [[FDE/Phase8/AI SDLC and Evals|AI SDLC and Evals]] - dev/staging/prod; shadow mode → canary → progressive rollout - rollback plan for model and prompt changes - **8.12.6** Responsible AI gates — [[FDE/Phase8/AI SDLC and Evals|AI SDLC and Evals]] - security review, PII handling, bias and fairness checks, governance sign-off - **8.12.7** Roles and RACI — [[FDE/Phase8/AI SDLC and Evals|AI SDLC and Evals]] - FDE, ML engineer, data engineer, security, customer SME\"\"\" assert old in text, 'not found' open(path,'w',encoding='utf-8').write(text.replace(old, new)) print('ok') PY (execute)","edit (edit): FDE/syllabus/Phase8.md","cd \"Obsidion_notes\"; Remove-Item \"_tmp_phase8_slice.txt\" -ErrorAction SilentlyContinue; echo \"cleaned\" (execute)","read (read): FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/19 14:15:04]
+
+**user**: yes
+<!-- copilot-message {"notes":["FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/19 14:18:13]
+
+**ai**: Change 2 applied. Now let me read the exact current text for the 8.12.9–8.12.18 block to prepare Change 3.Change 2 is applied. Here is Change 3.
+
+**Change 3/5 (approval needed)** — add `### UNIT 3` above 8.12.9 and restore the note links for 8.12.9–8.12.18 from the removed table. All sub-bullets stay unchanged; only the 10 header lines change and one new heading is inserted.
+
+**Insert new heading before 8.12.9:**
+```md
+### UNIT 3: XOps Landscape & Operating Models
+```
+
+**Header lines — before → after:**
+
+```md
+- **8.12.9** The XOps landscape
+```
+→
+```md
+- **8.12.9** The XOps landscape — [[FDE/Phase8/Data, AI and Specialized Domain Ops|Data, AI and Specialized Domain Ops]]
+```
+
+```md
+- **8.12.10** DevOps
+```
+→
+```md
+- **8.12.10** DevOps — [[FDE/Phase13/DevOps|DevOps]]
+```
+
+```md
+- **8.12.11** MLOps
+```
+→
+```md
+- **8.12.11** MLOps — [[FDE/Phase8/MLOps|MLOps]]
+```
+
+```md
+- **8.12.12** AIOps
+```
+→
+```md
+- **8.12.12** AIOps — [[FDE/Phase16/AIOps|AIOps]]
+```
+
+```md
+- **8.12.13** Agentic AIOps
+```
+→
+```md
+- **8.12.13** Agentic AIOps — [[FDE/Phase16/AIOps|AIOps]]
+```
+
+```md
+- **8.12.14** LLMOps
+```
+→
+```md
+- **8.12.14** LLMOps — [[FDE/Phase8/LLMOps|LLMOps]]
+```
+
+```md
+- **8.12.15** GenAIOps (FMOps)
+```
+→
+```md
+- **8.12.15** GenAIOps (FMOps) — [[FDE/Phase8/GenAIOps|GenAIOps]]
+```
+
+```md
+- **8.12.16** AgentOps
+```
+→
+```md
+- **8.12.16** AgentOps — [[FDE/Phase8/Agentic Workflows|Agentic Workflows]]
+```
+
+```md
+- **8.12.17** Choosing the ops stack (decision framework)
+```
+→
+```md
+- **8.12.17** Choosing the ops stack (decision framework) — [[FDE/Phase8/Data, AI and Specialized Domain Ops|Data, AI and Specialized Domain Ops]]
+```
+
+```md
+- **8.12.18** How the disciplines stack
+```
+→
+```md
+- **8.12.18** How the disciplines stack — [[FDE/Phase8/Data, AI and Specialized Domain Ops|Data, AI and Specialized Domain Ops]]
+```
+
+Note: some of these bullets already have related links inside their sub-bullets (e.g. 8.12.12 links the "Ops landscape" note). Adding these header links preserves the original table's targets, including the `[[FDE/Phase16/AIOps]]` links that were not otherwise present. Reply with `yes` to apply Change 3, then I'll show Change 4 (UNIT 4: 8.12.19–8.12.21).
+<!-- copilot-message {"tools":["edit (edit): FDE/syllabus/Phase8.md","read (read): FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/19 14:18:13]
+
+**user**: yes
+<!-- copilot-message {"notes":["FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/19 14:18:56]
+
+**ai**: Let me verify the applied block before continuing.Change 3 applied and verified. Now let me read the exact current text for the 8.12.19–8.12.21 block to prepare Change 4.Change 3 is applied and verified. Here is Change 4.
+
+**Change 4/5 (approval needed)** — add `### UNIT 4` above 8.12.19 and restore note links for 8.12.19–8.12.21. Sub-bullets unchanged.
+
+**Insert new heading before 8.12.19:**
+```md
+### UNIT 4: Deployment, Pipelines & DevSecOps
+```
+
+**Header lines — before → after:**
+
+```md
+- **8.12.19** Model deployment & MLOps pipeline (hands-on)
+```
+→
+```md
+- **8.12.19** Model deployment & MLOps pipeline (hands-on) — [[FDE/Phase8/MLOps|MLOps]]
+```
+
+```md
+- **8.12.20** Kubeflow and portable ML pipelines
+```
+→
+```md
+- **8.12.20** Kubeflow and portable ML pipelines — [[FDE/Phase8/MLOps|MLOps]]
+```
+
+```md
+- **8.12.21** DevSecOps: embed security, compliance and governance controls in every SDLC gate
+```
+→
+```md
+- **8.12.21** DevSecOps: embed security, compliance and governance controls in every SDLC gate — [[FDE/Phase13/DevSecOps|DevSecOps]]
+```
+
+Reply with `yes` to apply Change 4, then I'll show Change 5 (UNIT 5: 8.12.22–8.12.23).
+<!-- copilot-message {"tools":["edit (edit): FDE/syllabus/Phase8.md","read (read): FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/19 14:18:56]
+
+**user**: yes
+<!-- copilot-message {"notes":["FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/19 14:20:48]
+
+**ai**: Change 4 applied. Let me read the exact current text for the final block (8.12.22–8.12.23).Change 4 is applied. Here is the final change.
+
+**Change 5/5 (approval needed)** — add `### UNIT 5` above 8.12.22 and restore note links for 8.12.22–8.12.23. Sub-bullets unchanged.
+
+**Insert new heading before 8.12.22:**
+```md
+### UNIT 5: Emerging Tech Evaluation & FDE Application
+```
+
+**Header lines — before → after:**
+
+```md
+- **8.12.22** Emerging-technology evaluation
+```
+→
+```md
+- **8.12.22** Emerging-technology evaluation — [[FDE/Phase8/AI SDLC and Evals|AI SDLC and Evals]]
+```
+
+```md
+- **8.12.23** FDE application
+```
+→
+```md
+- **8.12.23** FDE application — [[FDE/Phase8/AI SDLC and Evals|AI SDLC and Evals]]
+```
+
+Reply with `yes` to apply Change 5. After that I'll list all renamed headings and confirm the 8.12 links are intact.
+<!-- copilot-message {"tools":["edit (edit): FDE/syllabus/Phase8.md","read (read): FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/19 14:20:48]
+
+**user**: yes
+<!-- copilot-message {"notes":["FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/19 14:21:49]
+
+**ai**: All five changes are applied. Let me verify the final 8.12 structure and links.All 5 changes are applied and verified. The 8.12 topic index now uses the same `### UNIT N: ...` style as 8.15.
+
+**New UNIT headings added in [[FDE/syllabus/Phase8]] (8.12):**
+- `### UNIT 1: AI SDLC Foundations & Lifecycle` — 8.12.1–8.12.7
+- `### UNIT 2: Agentic SDLC & AI-Assisted Delivery` — 8.12.8
+- `### UNIT 3: XOps Landscape & Operating Models` — 8.12.9–8.12.18
+- `### UNIT 4: Deployment, Pipelines & DevSecOps` — 8.12.19–8.12.21
+- `### UNIT 5: Emerging Tech Evaluation & FDE Application` — 8.12.22–8.12.23
+
+**Links:** the old 8.12 topic-index table was removed, so I restored all its note links onto the corresponding bullet headers. Every bullet 8.12.1–8.12.23 now carries its link (e.g. `[[FDE/Phase8/AI SDLC and Evals]]`, `[[FDE/Phase13/DevOps]]`, `[[FDE/Phase8/MLOps]]`, `[[FDE/Phase16/AIOps]]`, `[[FDE/Phase8/GenAIOps]]`, `[[FDE/Phase13/DevSecOps]]`, `[[FDE/Phase8/Agentic Workflows]]`, `[[FDE/Phase8/Data, AI and Specialized Domain Ops]]`, `[[FDE/Phase8/AI Workflow]]`). No content was dropped and no unrelated stage numbering was changed.
+
+One thing to flag: because the table links were restored onto headers that sometimes already had the same link in their sub-bullets (8.12.11, 8.12.14, 8.12.15, 8.12.16, 8.12.21), those notes are now linked twice in the same bullet. It's harmless, but if you'd prefer a single link per bullet I can remove the duplicate inline one — say the word and I'll show that as a separate change.
+<!-- copilot-message {"tools":["edit (edit): FDE/syllabus/Phase8.md","cd \"Obsidion_notes\"; Select-String -Path \"FDE\\syllabus\\Phase8.md\" -Pattern \"^### UNIT|^- \\*\\*8\\.12\\.[0-9]+\\*\\*\" | Where-Object { $_.LineNumber -ge 759 -and $_.LineNumber -le 950 } | ForEach-Object { \"{0}: {1}\" -f $_.LineNumber, $_.Line } (execute)"]} -->
+[Timestamp: 2026/12/19 14:21:49]
+
+**user**: fix it and make it clear and match with 8.15 for properly index numbering
+<!-- copilot-message {"notes":["FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/19 14:23:30]
+
+**ai**: I'll first inspect the exact 8.15 structure so I can match its numbering precisely, then show you the proposed fixes before applying anything.I've reviewed 8.15's pattern: `### UNIT N: Title` → `- **N.k Topic Title**` → `\t- N.k.m sub-item`. Let me confirm the exact duplicate-link lines in 8.12 before proposing.I checked 8.15's exact convention: `### UNIT N: Title` → `- **N.k Topic Title**` → `\t- N.k.m sub-item`. Our 8.12 has the UNIT headings but still uses stage-global `8.12.N` numbers and unnumbered sub-items, so it doesn't match yet.
+
+I'll do this in two steps. Step 1 is the duplicate-link cleanup (the "fix it" part).
+
+**Change 1 — remove duplicate inline links (5 lines).** The note already linked in each header no longer needs the second inline link.
+
+**Line 847 — before:**
+```md
+	- what it is: disciplined build/deploy/maintain loop for custom ML models trained on the customer's own data — see [[FDE/Phase8/MLOps]]; focus area: ML lifecycle management; primary users: ML engineers and data scientists; core purpose: deploy, monitor and retrain models
+```
+**after:**
+```md
+	- what it is: disciplined build/deploy/maintain loop for custom ML models trained on the customer's own data; focus area: ML lifecycle management; primary users: ML engineers and data scientists; core purpose: deploy, monitor and retrain models
+```
+
+**Line 878 — before:**
+```md
+	- what it is: practices and tools for deploying, monitoring and maintaining LLM-powered applications — the LLM application runtime: prompts, retrieval, tokens and feedback loops — see [[FDE/Phase8/LLMOps]]
+```
+**after:**
+```md
+	- what it is: practices and tools for deploying, monitoring and maintaining LLM-powered applications — the LLM application runtime: prompts, retrieval, tokens and feedback loops
+```
+
+**Line 889 — before:**
+```md
+	- what it is: operating and governing generative-AI applications in production — the broader discipline around LLM and foundation-model applications, including multimodal output and the compliance surface — see [[FDE/Phase8/GenAIOps]]
+```
+**after:**
+```md
+	- what it is: operating and governing generative-AI applications in production — the broader discipline around LLM and foundation-model applications, including multimodal output and the compliance surface
+```
+
+**Line 898 — before:**
+```md
+	- what it is: operating autonomous, multi-step AI systems that choose tools and actions at runtime — see [[FDE/Phase8/Agentic Workflows]]
+```
+**after:**
+```md
+	- what it is: operating autonomous, multi-step AI systems that choose tools and actions at runtime
+```
+
+**Line 933 — before:**
+```md
+	- compliance-driven development: evidence and approvals as pipeline gates, linked to the responsible-AI gates (8.12.6) and AISecOps (8.12.9) — see [[FDE/syllabus/Phase12|Phase 12]] and [[FDE/Phase13/DevSecOps]]
+```
+**after:**
+```md
+	- compliance-driven development: evidence and approvals as pipeline gates, linked to the responsible-AI gates (8.12.6) and AISecOps (8.12.9) — see [[FDE/syllabus/Phase12|Phase 12]]
+```
+
+(The `[[FDE/Phase8/Data, AI and Specialized Domain Ops|Ops landscape]]` on 8.12.12 stays — it is a different note, not a duplicate.)
+
+**Step 2 — numbering to match 8.15** (I'll show the full before/after after step 1):
+- `8.12.1–8.12.7` → `1.1–1.7`; `8.12.8` → `2.1`; `8.12.9–8.12.18` → `3.1–3.10`; `8.12.19–8.12.21` → `4.1–4.3`; `8.12.22–8.12.23` → `5.1–5.2`
+- Header format becomes `- **1.1 AI SDLC vs. classic SDLC** — [[link]]`
+- Internal cross-references like "detailed in 8.12.10" and "AgentOps (8.12.16)" must be updated to the new numbers too, or they'll be stale.
+
+Reply `yes` to apply Step 1 (the 5 link fixes), and tell me whether Step 2 should number **only the topic headers** (like 8.15's `N.k`) or **every sub-item as well** (`N.k.m`, exact 8.15 match). I recommend sub-items too, but it is a much larger change.
+<!-- copilot-message {"tools":["read (read): FDE/syllabus/Phase8.md","cd \"Obsidion_notes\"; Select-String -Path \"FDE\\syllabus\\Phase8.md\" -Pattern \"see \\[\\[FDE/Phase8/MLOps\\]\\]|see \\[\\[FDE/Phase8/LLMOps\\]\\]|see \\[\\[FDE/Phase8/GenAIOps\\]\\]|see \\[\\[FDE/Phase8/Agentic Workflows\\]\\]|and \\[\\[FDE/Phase13/DevSecOps\\]\\]\" | Where-Object { $_.LineNumber -ge 759 -and $_.LineNumber -le 945 } | ForEach-Object { \"{0}: {1}\" -f $_.LineNumber, $_.Line } (execute)"]} -->
+[Timestamp: 2026/12/19 14:23:30]
+
+**user**: yes
+<!-- copilot-message {"notes":["FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/19 14:27:37]
+
+**ai**: Applying Step 1 — the 5 duplicate-link fixes.Step 1 applied. Let me verify the fixes landed cleanly.Step 1 verified — all 5 duplicate inline links are gone. Now Step 2. I'll proceed with the **full 8.15 match** (headers `N.k` + sub-items `N.k.m`), as recommended. If you only wanted headers numbered, tell me before approving.
+
+**Change 2 — renumber UNIT 1 to 8.15 style** (first of five units; exact before/after):
+
+**Before:**
+```md
+### UNIT 1: AI SDLC Foundations & Lifecycle
+
+- **8.12.1** AI SDLC vs. classic SDLC — [[FDE/Phase8/AI SDLC and Evals|AI SDLC and Evals]]
+	- what changes: data as a dependency, probabilistic outputs, model upgrades as releases
+	- evals instead of unit tests; drift instead of bit-rot
+- **8.12.2** Lifecycle phases — [[FDE/Phase8/AI SDLC and Evals|AI SDLC and Evals]]
+	- discovery and intent → data → build → evaluate → release → operate → retire
+	- gates between phases and who signs each one
+- **8.12.3** Artifacts per phase — [[FDE/Phase8/AI SDLC and Evals|AI SDLC and Evals]]
+	- intent spec, data card, model card, ADR, eval report, runbook
+- **8.12.4** Eval-driven development — [[FDE/Phase8/AI SDLC and Evals|AI SDLC and Evals]]
+	- golden sets and regression gates; eval-gated CI/CD
+- **8.12.5** Release strategy — [[FDE/Phase8/AI SDLC and Evals|AI SDLC and Evals]]
+	- dev/staging/prod; shadow mode → canary → progressive rollout
+	- rollback plan for model and prompt changes
+- **8.12.6** Responsible AI gates — [[FDE/Phase8/AI SDLC and Evals|AI SDLC and Evals]]
+	- security review, PII handling, bias and fairness checks, governance sign-off
+- **8.12.7** Roles and RACI — [[FDE/Phase8/AI SDLC and Evals|AI SDLC and Evals]]
+	- FDE, ML engineer, data engineer, security, customer SME
+```
+
+**After:**
+```md
+### UNIT 1: AI SDLC Foundations & Lifecycle
+
+- **1.1 AI SDLC vs. classic SDLC** — [[FDE/Phase8/AI SDLC and Evals|AI SDLC and Evals]]
+	- 1.1.1 what changes: data as a dependency, probabilistic outputs, model upgrades as releases
+	- 1.1.2 evals instead of unit tests; drift instead of bit-rot
+- **1.2 Lifecycle phases** — [[FDE/Phase8/AI SDLC and Evals|AI SDLC and Evals]]
+	- 1.2.1 discovery and intent → data → build → evaluate → release → operate → retire
+	- 1.2.2 gates between phases and who signs each one
+- **1.3 Artifacts per phase** — [[FDE/Phase8/AI SDLC and Evals|AI SDLC and Evals]]
+	- 1.3.1 intent spec, data card, model card, ADR, eval report, runbook
+- **1.4 Eval-driven development** — [[FDE/Phase8/AI SDLC and Evals|AI SDLC and Evals]]
+	- 1.4.1 golden sets and regression gates; eval-gated CI/CD
+- **1.5 Release strategy** — [[FDE/Phase8/AI SDLC and Evals|AI SDLC and Evals]]
+	- 1.5.1 dev/staging/prod; shadow mode → canary → progressive rollout
+	- 1.5.2 rollback plan for model and prompt changes
+- **1.6 Responsible AI gates** — [[FDE/Phase8/AI SDLC and Evals|AI SDLC and Evals]]
+	- 1.6.1 security review, PII handling, bias and fairness checks, governance sign-off
+- **1.7 Roles and RACI** — [[FDE/Phase8/AI SDLC and Evals|AI SDLC and Evals]]
+	- 1.7.1 FDE, ML engineer, data engineer, security, customer SME
+```
+
+Note: cross-references elsewhere in 8.12 point to `8.12.6` (e.g. in 8.12.15 and 8.12.21); I'll update those to `1.6` in a later change so they don't go stale. Reply `yes` to apply Change 2, then I'll show Change 3 (UNIT 2).
+<!-- copilot-message {"tools":["edit (edit): FDE/syllabus/Phase8.md","cd \"Obsidion_notes\"; Select-String -Path \"FDE\\syllabus\\Phase8.md\" -Pattern \"see \\[\\[FDE/Phase8/MLOps\\]\\]|see \\[\\[FDE/Phase8/LLMOps\\]\\]|see \\[\\[FDE/Phase8/GenAIOps\\]\\]|see \\[\\[FDE/Phase8/Agentic Workflows\\]\\]|and \\[\\[FDE/Phase13/DevSecOps\\]\\]\" | Where-Object { $_.LineNumber -ge 759 -and $_.LineNumber -le 945 } | ForEach-Object { \"STILL PRESENT {0}: {1}\" -f $_.LineNumber, $_.Line }; echo \"---done---\" (execute)"]} -->
+[Timestamp: 2026/12/19 14:27:37]
+
+**user**: yes
+<!-- copilot-message {"notes":["FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/19 14:29:09]
+
+**ai**: Applying Change 2 — renumber UNIT 1.Change 2 applied. Let me read the current UNIT 2 block to prepare Change 3 exactly.Change 2 applied. Here is Change 3.
+
+**Change 3 — renumber UNIT 2 to 8.15 style**
+
+**Before:**
+```md
+- **8.12.8** Agentic SDLC — [[FDE/Phase8/AI Workflow|AI Workflow]]
+	- agents across the dev lifecycle: spec-driven development, AI IDEs, agent review loops
+	- enterprise AI tools in daily delivery: GitHub Copilot / Microsoft 365 Copilot / GenAI platforms for coding, code review, documentation, analysis, and productivity workflows
+	- guardrails: human review, secret/PII handling, license/IP checks, and prompt/log retention policies for AI-assisted work
+```
+
+**After:**
+```md
+- **2.1 Agentic SDLC** — [[FDE/Phase8/AI Workflow|AI Workflow]]
+	- 2.1.1 agents across the dev lifecycle: spec-driven development, AI IDEs, agent review loops
+	- 2.1.2 enterprise AI tools in daily delivery: GitHub Copilot / Microsoft 365 Copilot / GenAI platforms for coding, code review, documentation, analysis, and productivity workflows
+	- 2.1.3 guardrails: human review, secret/PII handling, license/IP checks, and prompt/log retention policies for AI-assisted work
+```
+
+Reply `yes` to apply Change 3, then I'll show Change 4 (UNIT 3 — the largest block, 8.12.9–8.12.18 → 3.1–3.10).
+<!-- copilot-message {"tools":["edit (edit): FDE/syllabus/Phase8.md","read (read): FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/19 14:29:09]
+
+**user**: yes
+<!-- copilot-message {"notes":["FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/19 14:29:42]
+
+**ai**: Change 3 applied. Let me read the full current UNIT 3 block to construct Change 4 precisely.Change 3 applied. UNIT 3 is large (10 topics, ~110 lines), so I'll split its renumbering into 4 smaller changes for safe verification, rather than one giant edit. I'll keep cross-references like `detailed in 8.12.10` untouched for now and fix all of them in a final dedicated change.
+
+**Decision for nested bullets:** 8.15 only numbers two levels (`N.k` header, `N.k.m` sub-item). So I'll number the topic header and its direct sub-items, and leave third-level children (e.g. `trajectory tracing,`) unnumbered, matching 8.15.
+
+**Change 4a — renumber 8.12.9 → 3.1** (first topic of UNIT 3)
+
+**Before:**
+```md
+- **8.12.9** The XOps landscape — [[FDE/Phase8/Data, AI and Specialized Domain Ops|Data, AI and Specialized Domain Ops]]
+	- DevOps: application delivery automation — detailed in 8.12.10
+	- MLOps and ModelOps: model lifecycle and governance — detailed in 8.12.11
+	- AIOps: operations intelligence for IT incidents — detailed in 8.12.12
+	- Agentic AIOps: autonomous detection-to-resolution — detailed in 8.12.13
+	- LLMOps: LLM application runtime operations — detailed in 8.12.14
+	- GenAIOps (FMOps): generative-AI governance and multimodal operations — detailed in 8.12.15
+	- AgentOps:
+		- trajectory tracing,
+		- tool-call telemetry,
+		- loop limits, memory state,
+		- HITL gates — detailed in 8.12.16
+	- DataOps:
+		- pipeline reliability,
+		- lineage and RAG chunking;
+	- AISecOps:
+		- prompt-injection defense,
+		- PII redaction,
+		- jailbreak guardrails,
+		- RBAC tool permissions;
+	- AI FinOps (TokenOps):
+		- token tracking,
+		- dynamic model routing,
+		- caching,
+		- quota limits,
+		- cost per resolved task
+	- framing: these are parallel problem spaces for different teams, not stages on one maturity curve — LogicMonitor, *Ops Explained: AIOps vs. DevOps vs. MLOps vs. Agentic AIOps*: https://www.logicmonitor.com/blog/aiops-devops-mlops-and-agentic-aiops
+```
+
+**After:**
+```md
+- **3.1 The XOps landscape** — [[FDE/Phase8/Data, AI and Specialized Domain Ops|Data, AI and Specialized Domain Ops]]
+	- 3.1.1 DevOps: application delivery automation — detailed in 8.12.10
+	- 3.1.2 MLOps and ModelOps: model lifecycle and governance — detailed in 8.12.11
+	- 3.1.3 AIOps: operations intelligence for IT incidents — detailed in 8.12.12
+	- 3.1.4 Agentic AIOps: autonomous detection-to-resolution — detailed in 8.12.13
+	- 3.1.5 LLMOps: LLM application runtime operations — detailed in 8.12.14
+	- 3.1.6 GenAIOps (FMOps): generative-AI governance and multimodal operations — detailed in 8.12.15
+	- 3.1.7 AgentOps:
+		- trajectory tracing,
+		- tool-call telemetry,
+		- loop limits, memory state,
+		- HITL gates — detailed in 8.12.16
+	- 3.1.8 DataOps:
+		- pipeline reliability,
+		- lineage and RAG chunking;
+	- 3.1.9 AISecOps:
+		- prompt-injection defense,
+		- PII redaction,
+		- jailbreak guardrails,
+		- RBAC tool permissions;
+	- 3.1.10 AI FinOps (TokenOps):
+		- token tracking,
+		- dynamic model routing,
+		- caching,
+		- quota limits,
+		- cost per resolved task
+	- 3.1.11 framing: these are parallel problem spaces for different teams, not stages on one maturity curve — LogicMonitor, *Ops Explained: AIOps vs. DevOps vs. MLOps vs. Agentic AIOps*: https://www.logicmonitor.com/blog/aiops-devops-mlops-and-agentic-aiops
+```
+
+Reply `yes` to apply Change 4a, then I'll show 4b (8.12.10–8.12.12 → 3.2–3.4).
+<!-- copilot-message {"tools":["edit (edit): FDE/syllabus/Phase8.md","read (read): FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/19 14:29:42]
+
+**user**: yes
+<!-- copilot-message {"notes":["FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/19 14:31:00]
+
+**ai**: Applying Change 4a — renumber the XOps landscape topic to 3.1.Let me verify Change 4a — I need to check the indentation of the AISecOps line.I spotted an indentation error I introduced — `3.1.9 AISecOps:` is indented one level too deep. Let me fix it to match 8.15 structure.Indentation fixed. Let me verify and read the next block (8.12.10–8.12.12) for Change 4b.Indentation is fixed. Here is Change 4b.
+
+**Change 4b — renumber 8.12.10–8.12.12 → 3.2–3.4**
+
+**Before:**
+```md
+- **8.12.10** DevOps — [[FDE/Phase13/DevOps|DevOps]]
+	- what it is: cultural and technical movement joining software development and operations to build, test and deploy code reliably; CI/CD, Infrastructure as Code (IaC) and container orchestration replaced slow manual release processes
+	- focus area: application delivery automation; primary users: developers and DevOps engineers; core purpose: automate and accelerate code releases
+	- key tools: Jenkins, GitLab CI/CD, Terraform, Kubernetes
+	- why it matters:
+		- automates the build-and-release cycle,
+		- reduces errors,
+		- accelerates deployments and lets teams ship with confidence and consistency
+	- interacts with other Ops:
+		- MLOps adapts DevOps principles (CI/CD, versioning) to model workflows;
+		- AIOps consumes the telemetry (metrics, events, logs, traces) that DevOps pipelines generate — but DevOps itself does not run ML workflows or manage IT incidents
+	- FDE lens: application-delivery automation is the baseline; AI work adds model and prompt artifacts on top of it, not a replacement for it
+- **8.12.11** MLOps — [[FDE/Phase8/MLOps|MLOps]]
+	- what it is: disciplined build/deploy/maintain loop for custom ML models trained on the customer's own data; focus area: ML lifecycle management; primary users: ML engineers and data scientists; core purpose: deploy, monitor and retrain models
+	- core use cases: fraud detection, recommendation engines, demand forecasting, computer-vision quality control
+	- workflow: define business objective → gather structured/unstructured data → clean and transform → feature engineering → select algorithm → train and tune → deploy → monitor and retrain → scale and automate
+	- key components: data versioning and lineage (DVC), experiment tracking (MLflow, Weights & Biases), feature stores for consistent transforms, model registry, A/B testing for gradual rollout, drift detection with retraining triggers; typical toolchain also includes Kubeflow, TFX and SageMaker
+	- why it matters: keeps models accurate, stable and useful over time by making a one-off ad hoc process governed, repeatable and production-ready
+	- interacts with other Ops: adapts DevOps principles such as pipeline automation and versioning; supplies trained models that AIOps uses for anomaly detection — but is neither an extension of DevOps nor a prerequisite for AIOps (LogicMonitor)
+	- when NOT to use: API-based or pretrained-LLM work needs no feature-engineering or training infrastructure — forcing MLOps there adds weeks of needless complexity
+	- implementation roadmap: data versioning → experiment tracking → reproducible training pipelines → registry and deployment automation → drift/performance monitoring
+	- FDE lens: use it for genuine trained-model work, not by default for prompting/RAG engagements
+- **8.12.12** AIOps — [[FDE/Phase16/AIOps|AIOps]]
+	- what it is: software platforms applying machine learning and analytics to IT operations data — focus area: IT operations and incident intelligence; primary users: IT operations, SREs and NOC teams; core purpose: reduce alert fatigue, detect anomalies and predict outages — see [[FDE/Phase8/Data, AI and Specialized Domain Ops|Ops landscape]]
+	- mindset shift: from "monitor everything" to "understand what matters"; surfaces the problem and accelerates root-cause analysis, but often stops short of action — a human still decides what to do
+	- primary applications: anomaly detection across distributed systems, predictive maintenance, automated root-cause analysis, intelligent alert correlation/noise reduction, capacity planning and resource optimisation
+	- pipeline: define scope → ingest logs/metrics → preprocess/clean/normalise → select algorithm → build models → anomaly detection and RCA → automate remediation → deploy and monitor → optimise continuously
+	- key capabilities: correlation engines, real-time telemetry stream processing, unsupervised learning for unknown failure patterns, time-series forecasting for capacity, natural-language incident summarisation, integration with existing monitoring stacks
+	- AI-system signals: logs, metrics and traces from LLM calls, tools, queues and serving infrastructure; tie latency/cost/error spikes to the release or prompt version that caused them
+	- interacts with other Ops: ingests telemetry from DevOps-managed environments but operates independently of DevOps workflows; may use built-in, third-party or homegrown ML models without requiring an internal MLOps process
+	- value: cuts alert fatigue and mean time to resolution (the Medium guide reports large MTTR and false-positive reductions); enable auto-remediation gradually with human oversight
+	- feed incidents back into eval gates and drift monitoring
+	- implementation roadmap: integrate with current monitoring → baseline normal behaviour → anomaly detection on critical metrics → alert correlation → gradual auto-remediation
+	- FDE lens: without AIOps the customer reports the AI incident before the delivery team sees it
+```
+
+**After:**
+```md
+- **3.2 DevOps** — [[FDE/Phase13/DevOps|DevOps]]
+	- 3.2.1 what it is: cultural and technical movement joining software development and operations to build, test and deploy code reliably; CI/CD, Infrastructure as Code (IaC) and container orchestration replaced slow manual release processes
+	- 3.2.2 focus area: application delivery automation; primary users: developers and DevOps engineers; core purpose: automate and accelerate code releases
+	- 3.2.3 key tools: Jenkins, GitLab CI/CD, Terraform, Kubernetes
+	- 3.2.4 why it matters:
+		- automates the build-and-release cycle,
+		- reduces errors,
+		- accelerates deployments and lets teams ship with confidence and consistency
+	- 3.2.5 interacts with other Ops:
+		- MLOps adapts DevOps principles (CI/CD, versioning) to model workflows;
+		- AIOps consumes the telemetry (metrics, events, logs, traces) that DevOps pipelines generate — but DevOps itself does not run ML workflows or manage IT incidents
+	- 3.2.6 FDE lens: application-delivery automation is the baseline; AI work adds model and prompt artifacts on top of it, not a replacement for it
+- **3.3 MLOps** — [[FDE/Phase8/MLOps|MLOps]]
+	- 3.3.1 what it is: disciplined build/deploy/maintain loop for custom ML models trained on the customer's own data; focus area: ML lifecycle management; primary users: ML engineers and data scientists; core purpose: deploy, monitor and retrain models
+	- 3.3.2 core use cases: fraud detection, recommendation engines, demand forecasting, computer-vision quality control
+	- 3.3.3 workflow: define business objective → gather structured/unstructured data → clean and transform → feature engineering → select algorithm → train and tune → deploy → monitor and retrain → scale and automate
+	- 3.3.4 key components: data versioning and lineage (DVC), experiment tracking (MLflow, Weights & Biases), feature stores for consistent transforms, model registry, A/B testing for gradual rollout, drift detection with retraining triggers; typical toolchain also includes Kubeflow, TFX and SageMaker
+	- 3.3.5 why it matters: keeps models accurate, stable and useful over time by making a one-off ad hoc process governed, repeatable and production-ready
+	- 3.3.6 interacts with other Ops: adapts DevOps principles such as pipeline automation and versioning; supplies trained models that AIOps uses for anomaly detection — but is neither an extension of DevOps nor a prerequisite for AIOps (LogicMonitor)
+	- 3.3.7 when NOT to use: API-based or pretrained-LLM work needs no feature-engineering or training infrastructure — forcing MLOps there adds weeks of needless complexity
+	- 3.3.8 implementation roadmap: data versioning → experiment tracking → reproducible training pipelines → registry and deployment automation → drift/performance monitoring
+	- 3.3.9 FDE lens: use it for genuine trained-model work, not by default for prompting/RAG engagements
+- **3.4 AIOps** — [[FDE/Phase16/AIOps|AIOps]]
+	- 3.4.1 what it is: software platforms applying machine learning and analytics to IT operations data — focus area: IT operations and incident intelligence; primary users: IT operations, SREs and NOC teams; core purpose: reduce alert fatigue, detect anomalies and predict outages — see [[FDE/Phase8/Data, AI and Specialized Domain Ops|Ops landscape]]
+	- 3.4.2 mindset shift: from "monitor everything" to "understand what matters"; surfaces the problem and accelerates root-cause analysis, but often stops short of action — a human still decides what to do
+	- 3.4.3 primary applications: anomaly detection across distributed systems, predictive maintenance, automated root-cause analysis, intelligent alert correlation/noise reduction, capacity planning and resource optimisation
+	- 3.4.4 pipeline: define scope → ingest logs/metrics → preprocess/clean/normalise → select algorithm → build models → anomaly detection and RCA → automate remediation → deploy and monitor → optimise continuously
+	- 3.4.5 key capabilities: correlation engines, real-time telemetry stream processing, unsupervised learning for unknown failure patterns, time-series forecasting for capacity, natural-language incident summarisation, integration with existing monitoring stacks
+	- 3.4.6 AI-system signals: logs, metrics and traces from LLM calls, tools, queues and serving infrastructure; tie latency/cost/error spikes to the release or prompt version that caused them
+	- 3.4.7 interacts with other Ops: ingests telemetry from DevOps-managed environments but operates independently of DevOps workflows; may use built-in, third-party or homegrown ML models without requiring an internal MLOps process
+	- 3.4.8 value: cuts alert fatigue and mean time to resolution (the Medium guide reports large MTTR and false-positive reductions); enable auto-remediation gradually with human oversight
+	- 3.4.9 feed incidents back into eval gates and drift monitoring
+	- 3.4.10 implementation roadmap: integrate with current monitoring → baseline normal behaviour → anomaly detection on critical metrics → alert correlation → gradual auto-remediation
+	- 3.4.11 FDE lens: without AIOps the customer reports the AI incident before the delivery team sees it
+```
+
+Reply `yes` to apply Change 4b, then I'll show 4c (8.12.13–8.12.16 → 3.5–3.8).
+<!-- copilot-message {"tools":["edit (edit): FDE/syllabus/Phase8.md","read (read): FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/19 14:31:00]
+
+**user**: yes
+<!-- copilot-message {"notes":["FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/19 14:32:14]
+
+**ai**: Applying Change 4b — renumber DevOps, MLOps, and AIOps to 3.2–3.4.Change 4b applied. Let me read the current block for 8.12.13–8.12.16 to prepare Change 4c exactly.Change 4b applied. Here is Change 4c.
+
+**Change 4c — renumber 8.12.13–8.12.16 → 3.5–3.8**
+
+**Before:**
+```md
+- **8.12.13** Agentic AIOps — [[FDE/Phase16/AIOps|AIOps]]
+	- what it is: the next evolution inside IT operations — context-aware, goal-driven AI agents that move from insight to autonomous action, closing the loop between detection and resolution rather than running rule-based scripts or rigid automations
+	- focus area: autonomous incident response; primary users: IT operations, platform teams, SREs and NOC; core purpose: automate real-time resolution and enable self-managing systems
+	- key capabilities: intelligent automation, safe autonomy and policy-driven guardrails
+	- example actions: scale resources during a traffic spike, isolate a failing microservice, rebalance workloads to optimise cost — before users notice an issue
+	- interacts with other Ops: extends AIOps by acting on its insights; operates on telemetry from DevOps-managed environments; may incorporate homegrown, third-party or built-in ML models — an extension of the AIOps category, not a convergence of DevOps, MLOps and AIOps
+	- distinct from AgentOps (8.12.16): Agentic AIOps automates operation of the customer's IT environment; AgentOps operates the autonomous AI product being delivered
+	- human role: removes repetitive low-value toil rather than replacing teams, so they spend less time firefighting and more time architecting, scaling and innovating
+	- FDE lens: propose guarded autonomy — scope, policy guardrails, approval gates and rollback — before letting agents act on production infrastructure
+- **8.12.14** LLMOps — [[FDE/Phase8/LLMOps|LLMOps]]
+	- what it is: practices and tools for deploying, monitoring and maintaining LLM-powered applications — the LLM application runtime: prompts, retrieval, tokens and feedback loops
+	- core concerns: prompt management and evaluation, RAG pipeline quality, latency/cost/token usage, hallucination and safety guardrails, observability and feedback loops
+	- use cases: domain chatbots, document analysis/extraction, code assistance, semantic search
+	- workflow: define task → choose hosted or open-weights model → prepare context documents → prompt engineering and optional fine-tuning → integrate RAG/tools → test accuracy and bias → deploy → monitor quality and cost → detect drift and response-quality issues → iterate
+	- essential components: prompt versioning and A/B tests, RAG pipelines, vector database management, hallucination/factuality checks, token and cost monitoring, response-quality metrics with human feedback
+	- cost dimension: costs accumulate per API call — a 2,000-token prompt can cost roughly four times a 500-token one; track token patterns, compress prompts and cache aggressively
+	- differentiators from MLOps: no training infrastructure, prompts replace feature engineering, evaluation is partly qualitative, latency and cost per request are first-class metrics, versioning covers prompts and context rather than weights
+	- implementation roadmap: prompt versioning/testing → cost and token monitoring → eval framework with test cases → RAG for domain knowledge → feedback loops
+	- relation to GenAIOps (8.12.15): LLMOps owns the LLM application runtime; GenAIOps adds the wider generative surface (multimodal outputs, content safety, governance and compliance)
+	- FDE lens: the unit of release is prompt + retrieval + model + tools, not just code; even "simple" chatbots need this discipline from day one
+- **8.12.15** GenAIOps (FMOps) — [[FDE/Phase8/GenAIOps|GenAIOps]]
+	- what it is: operating and governing generative-AI applications in production — the broader discipline around LLM and foundation-model applications, including multimodal output and the compliance surface
+	- focus areas: prompt and model versioning, evaluation and quality monitoring, safety/guardrails/compliance, cost and latency optimisation
+	- use cases: content-generation pipelines, multimodal generation (text, image, audio, video), enterprise generative assistants
+	- production concerns: multimodal serving, GPU orchestration, content-safety and moderation layers, output validation, license/IP and PII controls
+	- governance: quality gates before release, audit trails of prompts/models/context, regulatory and customer-policy sign-off — tied to responsible-AI gates (8.12.6) and AISecOps (8.12.9)
+	- differentiators from LLMOps (8.12.14): LLMOps centres on the LLM runtime and its feedback loops; GenAIOps centres on governing generative output at scale — moderation, provenance, multimodal serving and compliance
+	- implementation roadmap: eval framework with test cases → safety filters and output validation → quality monitoring → cost and latency optimisation → governance sign-off gates
+	- FDE lens: treat generative output as a governed artifact — version it, evaluate it, moderate it and prove compliance before release
+- **8.12.16** AgentOps — [[FDE/Phase8/Agentic Workflows|Agentic Workflows]]
+	- what it is: operating autonomous, multi-step AI systems that choose tools and actions at runtime
+	- emerging applications: research agents, DevOps remediation agents, sales qualification, data-analysis agents, multi-step personal assistants
+	- framework: define goal → design architecture → select tools and LLM → develop logic → prompt templates and function calls → test/debug → accuracy and bias gates → deploy → monitor execution traces → trace/log and evaluate results → iterate
+	- unique challenges: monitoring reasoning chains and decision paths, tool-usage and failure patterns, state across long interactions, evaluating complex tasks, debugging emergent behaviour, autonomy vs. human oversight
+	- observability gap: conventional monitoring shows what happened, not why — AgentOps needs full execution traces (tools considered, facts retrieved, strategy changes)
+	- reality check: most teams do not need AgentOps yet; it becomes necessary with dynamic tool selection, unscripted multi-step planning, self-correction/retries or ambiguous goals — otherwise LLMOps is enough
+	- implementation roadmap: clear task boundaries and success criteria → execution tracing → HITL approval workflows → agent-specific eval metrics → rollback and recovery procedures
+	- FDE lens: master LLMOps before adding agency; earn AgentOps complexity from the workflow
+```
+
+**After:**
+```md
+- **3.5 Agentic AIOps** — [[FDE/Phase16/AIOps|AIOps]]
+	- 3.5.1 what it is: the next evolution inside IT operations — context-aware, goal-driven AI agents that move from insight to autonomous action, closing the loop between detection and resolution rather than running rule-based scripts or rigid automations
+	- 3.5.2 focus area: autonomous incident response; primary users: IT operations, platform teams, SREs and NOC; core purpose: automate real-time resolution and enable self-managing systems
+	- 3.5.3 key capabilities: intelligent automation, safe autonomy and policy-driven guardrails
+	- 3.5.4 example actions: scale resources during a traffic spike, isolate a failing microservice, rebalance workloads to optimise cost — before users notice an issue
+	- 3.5.5 interacts with other Ops: extends AIOps by acting on its insights; operates on telemetry from DevOps-managed environments; may incorporate homegrown, third-party or built-in ML models — an extension of the AIOps category, not a convergence of DevOps, MLOps and AIOps
+	- 3.5.6 distinct from AgentOps (8.12.16): Agentic AIOps automates operation of the customer's IT environment; AgentOps operates the autonomous AI product being delivered
+	- 3.5.7 human role: removes repetitive low-value toil rather than replacing teams, so they spend less time firefighting and more time architecting, scaling and innovating
+	- 3.5.8 FDE lens: propose guarded autonomy — scope, policy guardrails, approval gates and rollback — before letting agents act on production infrastructure
+- **3.6 LLMOps** — [[FDE/Phase8/LLMOps|LLMOps]]
+	- 3.6.1 what it is: practices and tools for deploying, monitoring and maintaining LLM-powered applications — the LLM application runtime: prompts, retrieval, tokens and feedback loops
+	- 3.6.2 core concerns: prompt management and evaluation, RAG pipeline quality, latency/cost/token usage, hallucination and safety guardrails, observability and feedback loops
+	- 3.6.3 use cases: domain chatbots, document analysis/extraction, code assistance, semantic search
+	- 3.6.4 workflow: define task → choose hosted or open-weights model → prepare context documents → prompt engineering and optional fine-tuning → integrate RAG/tools → test accuracy and bias → deploy → monitor quality and cost → detect drift and response-quality issues → iterate
+	- 3.6.5 essential components: prompt versioning and A/B tests, RAG pipelines, vector database management, hallucination/factuality checks, token and cost monitoring, response-quality metrics with human feedback
+	- 3.6.6 cost dimension: costs accumulate per API call — a 2,000-token prompt can cost roughly four times a 500-token one; track token patterns, compress prompts and cache aggressively
+	- 3.6.7 differentiators from MLOps: no training infrastructure, prompts replace feature engineering, evaluation is partly qualitative, latency and cost per request are first-class metrics, versioning covers prompts and context rather than weights
+	- 3.6.8 implementation roadmap: prompt versioning/testing → cost and token monitoring → eval framework with test cases → RAG for domain knowledge → feedback loops
+	- 3.6.9 relation to GenAIOps (8.12.15): LLMOps owns the LLM application runtime; GenAIOps adds the wider generative surface (multimodal outputs, content safety, governance and compliance)
+	- 3.6.10 FDE lens: the unit of release is prompt + retrieval + model + tools, not just code; even "simple" chatbots need this discipline from day one
+- **3.7 GenAIOps (FMOps)** — [[FDE/Phase8/GenAIOps|GenAIOps]]
+	- 3.7.1 what it is: operating and governing generative-AI applications in production — the broader discipline around LLM and foundation-model applications, including multimodal output and the compliance surface
+	- 3.7.2 focus areas: prompt and model versioning, evaluation and quality monitoring, safety/guardrails/compliance, cost and latency optimisation
+	- 3.7.3 use cases: content-generation pipelines, multimodal generation (text, image, audio, video), enterprise generative assistants
+	- 3.7.4 production concerns: multimodal serving, GPU orchestration, content-safety and moderation layers, output validation, license/IP and PII controls
+	- 3.7.5 governance: quality gates before release, audit trails of prompts/models/context, regulatory and customer-policy sign-off — tied to responsible-AI gates (8.12.6) and AISecOps (8.12.9)
+	- 3.7.6 differentiators from LLMOps (8.12.14): LLMOps centres on the LLM runtime and its feedback loops; GenAIOps centres on governing generative output at scale — moderation, provenance, multimodal serving and compliance
+	- 3.7.7 implementation roadmap: eval framework with test cases → safety filters and output validation → quality monitoring → cost and latency optimisation → governance sign-off gates
+	- 3.7.8 FDE lens: treat generative output as a governed artifact — version it, evaluate it, moderate it and prove compliance before release
+- **3.8 AgentOps** — [[FDE/Phase8/Agentic Workflows|Agentic Workflows]]
+	- 3.8.1 what it is: operating autonomous, multi-step AI systems that choose tools and actions at runtime
+	- 3.8.2 emerging applications: research agents, DevOps remediation agents, sales qualification, data-analysis agents, multi-step personal assistants
+	- 3.8.3 framework: define goal → design architecture → select tools and LLM → develop logic → prompt templates and function calls → test/debug → accuracy and bias gates → deploy → monitor execution traces → trace/log and evaluate results → iterate
+	- 3.8.4 unique challenges: monitoring reasoning chains and decision paths, tool-usage and failure patterns, state across long interactions, evaluating complex tasks, debugging emergent behaviour, autonomy vs. human oversight
+	- 3.8.5 observability gap: conventional monitoring shows what happened, not why — AgentOps needs full execution traces (tools considered, facts retrieved, strategy changes)
+	- 3.8.6 reality check: most teams do not need AgentOps yet; it becomes necessary with dynamic tool selection, unscripted multi-step planning, self-correction/retries or ambiguous goals — otherwise LLMOps is enough
+	- 3.8.7 implementation roadmap: clear task boundaries and success criteria → execution tracing → HITL approval workflows → agent-specific eval metrics → rollback and recovery procedures
+	- 3.8.8 FDE lens: master LLMOps before adding agency; earn AgentOps complexity from the workflow
+```
+
+Reply `yes` to apply Change 4c, then I'll show 4d (8.12.17–8.12.18 → 3.9–3.10).
+<!-- copilot-message {"tools":["edit (edit): FDE/syllabus/Phase8.md","read (read): FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/19 14:32:14]
+
+**user**: yes
+<!-- copilot-message {"notes":["FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/19 14:33:25]
+
+**ai**: Applying Change 4c — renumber Agentic AIOps, LLMOps, GenAIOps, and AgentOps to 3.5–3.8.Change 4c applied. Let me read the current block for 8.12.17–8.12.18 to prepare Change 4d.Change 4c applied. Here is Change 4d — the last part of UNIT 3.
+
+**Change 4d — renumber 8.12.17–8.12.18 → 3.9–3.10**
+
+**Before:**
+```md
+- **8.12.17** Choosing the ops stack (decision framework) — [[FDE/Phase8/Data, AI and Specialized Domain Ops|Data, AI and Specialized Domain Ops]]
+	- decision tree: training a model from scratch on your own data → MLOps; using AI to manage infrastructure/operations → AIOps or Agentic AIOps if the goal is autonomous resolution; building on existing LLMs → LLMOps; governing generative/multimodal output at scale → GenAIOps; autonomous multi-step product behaviour → AgentOps
+	- common mismatches: applying MLOps to LLM projects (feature pipelines and training infra for API calls — weeks of waste); skipping LLMOps for "simple" chatbots (degraded answers, spiralling cost, unchecked hallucination); rushing to AgentOps before LLMOps maturity; treating the Ops areas as a maturity ladder to "graduate" through (LogicMonitor)
+	- evolution path: MLOps (custom prediction models) → LLMOps (LLM integration) → GenAIOps (generative governance) → AIOps (AI-managed infrastructure) → Agentic AIOps (autonomous resolution) → AgentOps (autonomous agents) — a useful investment sequence, but each area still solves a distinct problem for a distinct team
+	- questions to ask: what is the AI actually doing; is it training, adapting or calling a model; what are today's operational pain points; what capability is genuinely needed
+	- FDE lens: record the choice in the ADR and show why the simpler stack is insufficient before promoting
+- **8.12.18** How the disciplines stack — [[FDE/Phase8/Data, AI and Specialized Domain Ops|Data, AI and Specialized Domain Ops]]
+	- foundation layer: DevOps, DataOps and AIOps; agentic extension of that layer: Agentic AIOps
+	- model layer: MLOps, ModelOps, LLMOps and GenAIOps
+	- autonomy layer: AgentOps
+	- cross-cutting controls: AISecOps and AI FinOps
+	- caveat: this stack view is a teaching aid — in practice (LogicMonitor) these are parallel problem spaces for different teams, not layers to be climbed in order
+	- Phase 8 owns this map; Phases 12, 15 and 16 own the security, cost and observability deep-dives
+```
+
+**After:**
+```md
+- **3.9 Choosing the ops stack (decision framework)** — [[FDE/Phase8/Data, AI and Specialized Domain Ops|Data, AI and Specialized Domain Ops]]
+	- 3.9.1 decision tree: training a model from scratch on your own data → MLOps; using AI to manage infrastructure/operations → AIOps or Agentic AIOps if the goal is autonomous resolution; building on existing LLMs → LLMOps; governing generative/multimodal output at scale → GenAIOps; autonomous multi-step product behaviour → AgentOps
+	- 3.9.2 common mismatches: applying MLOps to LLM projects (feature pipelines and training infra for API calls — weeks of waste); skipping LLMOps for "simple" chatbots (degraded answers, spiralling cost, unchecked hallucination); rushing to AgentOps before LLMOps maturity; treating the Ops areas as a maturity ladder to "graduate" through (LogicMonitor)
+	- 3.9.3 evolution path: MLOps (custom prediction models) → LLMOps (LLM integration) → GenAIOps (generative governance) → AIOps (AI-managed infrastructure) → Agentic AIOps (autonomous resolution) → AgentOps (autonomous agents) — a useful investment sequence, but each area still solves a distinct problem for a distinct team
+	- 3.9.4 questions to ask: what is the AI actually doing; is it training, adapting or calling a model; what are today's operational pain points; what capability is genuinely needed
+	- 3.9.5 FDE lens: record the choice in the ADR and show why the simpler stack is insufficient before promoting
+- **3.10 How the disciplines stack** — [[FDE/Phase8/Data, AI and Specialized Domain Ops|Data, AI and Specialized Domain Ops]]
+	- 3.10.1 foundation layer: DevOps, DataOps and AIOps; agentic extension of that layer: Agentic AIOps
+	- 3.10.2 model layer: MLOps, ModelOps, LLMOps and GenAIOps
+	- 3.10.3 autonomy layer: AgentOps
+	- 3.10.4 cross-cutting controls: AISecOps and AI FinOps
+	- 3.10.5 caveat: this stack view is a teaching aid — in practice (LogicMonitor) these are parallel problem spaces for different teams, not layers to be climbed in order
+	- 3.10.6 Phase 8 owns this map; Phases 12, 15 and 16 own the security, cost and observability deep-dives
+```
+
+Reply `yes` to apply Change 4d, then I'll show Change 5 (UNIT 4: 8.12.19–8.12.21 → 4.1–4.3).
+<!-- copilot-message {"tools":["edit (edit): FDE/syllabus/Phase8.md","read (read): FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/19 14:33:25]
+
+**user**: yes
+<!-- copilot-message {"notes":["FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/19 14:34:51]
+
+**ai**: Applying Change 4d — renumber the last two UNIT 3 topics to 3.9–3.10.
+
+**Error:** Internal error: Free usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+more message: Internal error: Free usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+<!-- copilot-message {"tools":["edit (edit): FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/19 14:34:51]
+
+**user**: now fix the phase8 page and make it proper and same with other  content
+<!-- copilot-message {"notes":["FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/19 14:35:51]
+
+**ai**: **Error:** Internal error: Free usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+more message: Internal error: Free usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+[Timestamp: 2026/12/19 14:35:51]
+
+**user**: fix
+<!-- copilot-message {"notes":["FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/19 14:36:05]
+
+**ai**: Understood — I'll finish the remaining renumbering in one pass now: 8.12.18 → 3.10, UNIT 4 → 4.1–4.3, UNIT 5 → 5.1–5.2, and fix the stale cross-references. Let me read the current state first.
+
+Now applying the remaining changes.
+
+Now fixing the stale cross-references inside the renumbered text.
+
+Now verifying the final structure and leftover references.
+
+One spacing detail: UNIT 3's heading sits directly under the previous bullet. Let me check and normalize blank lines around headings.
+
+Done. The 8.12 section of [[FDE/syllabus/Phase8]] now matches 8.15's structure and numbering.
+
+**Final 8.12 structure:**
+
+| Unit | Heading | Topics |
+|---|---|---|
+| 1 | AI SDLC Foundations & Lifecycle | 1.1–1.7 |
+| 2 | Agentic SDLC & AI-Assisted Delivery | 2.1 |
+| 3 | XOps Landscape & Operating Models | 3.1–3.10 |
+| 4 | Deployment, Pipelines & DevSecOps | 4.1–4.3 |
+| 5 | Emerging Tech Evaluation & FDE Application | 5.1–5.2 |
+
+**What was fixed:**
+- Every topic header renumbered to the 8.15 pattern `- **N.k Title**` with sub-items as `N.k.m`.
+- All 23 topics 8.12.1–8.12.23 are now 1.1–5.2 with nothing lost.
+- Restored all note links from the removed table onto their topic headers (`[[FDE/Phase8/AI SDLC and Evals]]`, `[[FDE/Phase13/DevOps]]`, `[[FDE/Phase8/MLOps]]`, `[[FDE/Phase16/AIOps]]`, `[[FDE/Phase8/LLMOps]]`, `[[FDE/Phase8/GenAIOps]]`, `[[FDE/Phase8/Agentic Workflows]]`, `[[FDE/Phase8/Data, AI and Specialized Domain Ops]]`, `[[FDE/Phase8/AI Workflow]]`, `[[FDE/Phase13/DevSecOps]]`).
+- Removed the duplicate inline links that repeated the header link.
+- Updated every internal cross-reference (e.g. "detailed in 8.12.10" → "detailed in 3.2", "AgentOps (8.12.16)" → "(3.8)", "responsible-AI gates (8.12.6)" → "(1.6)", "AISecOps (8.12.9)" → "(3.1)") so no stale numbers remain.
+- Normalized blank lines around all five UNIT headings.
+- Verified: zero `8.12.x` references remain anywhere in the file.
+<!-- copilot-message {"tools":["read (read): FDE/syllabus/Phase8.md","edit (edit): FDE/syllabus/Phase8.md","cd \"Obsidion_notes\"; Select-String -Path \"FDE\\syllabus\\Phase8.md\" -Pattern \"8\\.12\\.[0-9]+\" | Where-Object { $_.LineNumber -ge 759 -and $_.LineNumber -le 950 } | ForEach-Object { \"{0}: {1}\" -f $_.LineNumber, $_.Line } (execute)","cd \"Obsidion_notes\"; echo \"--- leftover 8.12 refs ---\"; Select-String -Path \"FDE\\syllabus\\Phase8.md\" -Pattern \"8\\.12\\.[0-9]+\" | Where-Object { $_.LineNumber -ge 759 -and $_.LineNumber -le 950 } | ForEach-Object { \"{0}: {1}\" -f $_.LineNumber, $_.Line }; echo \"--- unit headings ---\"; Select-String -Path \"FDE\\syllabus\\Phase8.md\" -Pattern \"^### UNIT\" | Where-Object { $_.LineNumber -ge 759 -and $_.LineNumber -le 950 } | ForEach-Object { \"{0}: {1}\" -f $_.LineNumber, $_.Line }; echo \"--- top-level topics ---\"; Select-String -Path \"FDE\\syllabus\\Phase8.md\" -Pattern \"^- \\*\\*[0-9]+\\.[0-9]+ \" | Where-Object { $_.LineNumber -ge 759 -and $_.LineNumber -le 950 } | ForEach-Object { \"{0}: {1}\" -f $_.LineNumber, $_.Line.Substring(2, [Math]::Min(45, $_.Line.Length-2)) } (execute)","cd \"Obsidion_notes\"; $l = Get-Content \"FDE\\syllabus\\Phase8.md\"; foreach($n in 799,805,920,938){ \"--- around $n ---\"; for($i=$n-3;$i -le $n+1;$i++){ if($i -ge 1){ \"{0}: [{1}]\" -f $i, $l[$i-1] } } } (execute)","cd \"Obsidion_notes\"; $l = Get-Content \"FDE\\syllabus\\Phase8.md\"; $h = (Select-String -Path \"FDE\\syllabus\\Phase8.md\" -Pattern \"^### UNIT\" | Where-Object { $_.LineNumber -ge 760 -and $_.LineNumber -le 950 }).LineNumber; foreach($n in $h){ $prev = if($l[$n-2] -eq \"\"){\"blank\"}else{\"NOT blank\"}; $next = if($l[$n] -eq \"\"){\"blank\"}else{\"NOT blank\"}; \"line $n -\u003e before: $prev ; after: $next\" } (execute)","cd \"Obsidion_notes\"; Select-String -Path \"FDE\\syllabus\\Phase8.md\" -Pattern \"8\\.12\\.[0-9]+\" | ForEach-Object { \"{0}: {1}\" -f $_.LineNumber, $_.Line }; echo \"---done---\" (execute)"]} -->
+[Timestamp: 2026/12/19 14:36:05]
+
+**user**: AS FDE which topics are main as per the role
+<!-- copilot-message {"notes":["FDE/syllabus/Phase8.md"]} -->
+[Timestamp: 2026/12/19 14:44:25]
+
+**ai**: Let me ground this in the syllabus's own requirement markers rather than guessing.
+
+Here's the ranking **as the syllabus itself states it** (from each stage's "Why" line), not my own opinion:
+
+## Tier 1 — Required for every FDE (non-negotiable)
+These are the daily working set:
+
+| Stage | Why it's core |
+|---|---|
+| [[FDE/syllabus/Phase8#8.1 Stage 1 · AI Engineering Foundations (Week 21)\|8.1 Foundations]] | "Required for every FDE" — baseline setting, judging model claims, defending decisions |
+| [[FDE/syllabus/Phase8#8.3 Stage 3 · Data Ingestion and Cleaning (Week 23)\|8.3 Data Ingestion]] | "Required for every customer-facing AI build" — ingestion quality caps everything downstream |
+| [[FDE/syllabus/Phase8#8.4 Stage 4 · Data Labeling, Data Annotation & Active Learning (Week 24)\|8.4 Labeling & Active Learning]] | "Required for every FDE shipping measured AI" — golden sets make quality auditable |
+| [[FDE/syllabus/Phase8#8.12 Stage 12 · AI SDLC (Week 33)\|8.12 AI SDLC]] | "Required for every FDE" — evals as gates, model upgrades as releases |
+
+## Tier 2 — Required for almost every engagement
+| Stage | Why |
+|---|---|
+| [[FDE/syllabus/Phase8#8.5 Stage 5 · LM, LLM, RAG, LLM APIs, Prompting & Structured Outputs (Week 25)\|8.5 LLM APIs & Prompting]] | "Almost every FDE engagement" — validated structured output is the basic unit of feature work |
+| [[FDE/syllabus/Phase8#8.2 Stage 2 · Deep Learning and Transformers (Week 22)\|8.2 Deep Learning]] | "Any FDE working with LLMs" — architecture literacy, not pretraining |
+| [[FDE/syllabus/Phase8#8.6 Stage 6 · Building RAG systems\|8.6 Building RAG]] | "Any FDE building RAG" — retrieval is usually the ceiling |
+| [[FDE/syllabus/Phase8#8.7 Stage 7 · Tool Calling, MCP & Agent Workflows (Weeks 27-28)\|8.7 Tool Calling, MCP & Agents]] | "FDEs building action-taking AI" — safe, auditable actions |
+
+## Tier 3 — High-value, role-dependent
+- [[FDE/syllabus/Phase8#8.13 Stage 13 · AI Connectors, Plugins & Copilot Extensions (Week 34)|8.13 Connectors & Plugins]] — **"Highly required"**; a common deliverable.
+- [[FDE/syllabus/Phase8#8.10 Stage 10 · Agentic AI Concepts (Week 31)|8.10 Agentic Concepts]] — needed in design reviews and customer conversations.
+- [[FDE/syllabus/Phase8#8.11 Stage 11 · AI Agentic Workflows (Week 32)|8.11 Agentic Workflows]] — implementation layer for agentic features.
+- [[FDE/syllabus/Phase8#8.8 Stage 8 · AI Architecture (Week 29)|8.8 AI Architecture]] — required for **senior/lead** FDEs (ADRs defend choices in security reviews).
+- [[FDE/syllabus/Phase8#8.15 Stage 15 · Production RAG Systems Engineering (Capstone)|8.15 Production RAG Capstone]] — integrates everything end-to-end.
+
+## Conditional
+- [[FDE/syllabus/Phase8#8.9 Stage 9 · Model Customization (Week 30)|8.9 Model Customization]] — only when RAG plateaus; you must know *when to justify or reject* fine-tuning.
+- [[FDE/syllabus/Phase8#8.14 Stage 14 · Real-Time Multimodal & Voice AI (Week 37)|8.14 Multimodal & Voice]] — only on voice/vision engagements.
+
+**Short version:** if you only had time for five, do **8.1, 8.5, 8.3, 8.7, 8.12** (foundations → LLM API work → data → agents → AI SDLC); add **8.6** as soon as RAG is in scope and **8.8** when you move to lead-level architecture work. Want me to turn this into a short "FDE priority map" note in the vault?
+<!-- copilot-message {"tools":["cd \"Obsidion_notes\"; Select-String -Path \"FDE\\syllabus\\Phase8.md\" -Pattern \"^## 8\\.|^\u003e \\*\\*Why:\" | ForEach-Object { \"{0}: {1}\" -f $_.LineNumber, $_.Line } (execute)"]} -->
+[Timestamp: 2026/12/19 14:44:25]
