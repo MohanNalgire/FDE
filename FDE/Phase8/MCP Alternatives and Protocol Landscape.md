@@ -6,11 +6,23 @@
 
 MCP standardises how an agent discovers and calls tools, but it is not the only pattern for AI integration. A 2025 landscape analysis by Kord Campbell groups the alternatives into direct MCP replacements, lightweight HTTP-based architectures, and agent-to-agent protocols. Treat its numbers as **reported or claimed in 2025**, not as current measurements.
 
-## Two layers of "protocol"
+## Protocol layers (agentic AI protocol landscape)
 
-- **Tool / context layer** – how a model discovers and invokes a capability: JSON-schema function calling, MCP, UTCP, REST/URL-based tools, webhooks.
-- **Agent layer** – how agents delegate work to other agents: A2A, ACP.
-- MCP is agent-to-tool; A2A and ACP are agent-to-agent. They solve different problems and can coexist, which is why the analysis concludes the industry is moving toward a layered, multi-protocol future rather than one winner.
+- **Tool / context layer** (agent ↔ tools/data) - how a model discovers and invokes a capability: JSON-schema function calling, MCP, UTCP, REST/URL-based tools, webhooks.
+- **Agent-to-agent layer** (agent ↔ agent) - how agents delegate work to other agents: A2A, ACP (IBM, merged into A2A), ANP (open-web/decentralized discovery).
+- **Agent-to-UI layer** (agent ↔ user-facing app) - AG-UI (event stream: lifecycle/text/tool/state) and A2UI (declarative UI payload rendered by client).
+- **Payments/commerce layer** - AP2 (Agent Payments Protocol) and Agentic Commerce Protocol (ACP, commerce; different from IBM ACP).
+- **Identity/discovery** - Agent Cards (`/.well-known/agent-card.json`) for A2A; DID/`.well-known` agent descriptions for ANP; OAuth/scoped credentials for tool servers.
+
+MCP is agent-to-tool; A2A/ANP are agent-to-agent; AG-UI/A2UI are agent-to-UI. They solve different problems and can coexist (layered, multi-protocol stack).
+
+### ACP naming disambiguation
+
+| Name | Meaning | Status/note |
+|---|---|---|
+| IBM Agent Communication Protocol | Agent-to-agent REST protocol (BeeAI) | Merged into A2A under Linux Foundation (2025) |
+| Agent Client Protocol | Editor/IDE ↔ coding agent (JSON-RPC/stdio) | Different spec; not IBM ACP |
+| Agentic Commerce Protocol | Buyer/agent/business checkout flows (Stripe/OpenAI) | Different spec; commerce layer |
 
 ## Landscape at a glance
 

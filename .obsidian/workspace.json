@@ -10,6 +10,7 @@
           {
             "id": "1acd80080aaab0cc",
             "type": "tabs",
+            "dimension": 50,
             "children": [
               {
                 "id": "b06113d8a5ecd88e",
@@ -32,13 +33,15 @@
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "FDE/syllabus/Phase8.md",
+                    "file": "FDE/syllabus/Phase8b.md",
                     "mode": "source",
                     "source": false,
-                    "backlinks": false
+                    "backlinks": null,
+                    "propertiesDisplay": null,
+                    "inlineTitle": null
                   },
                   "icon": "lucide-file",
-                  "title": "Phase8"
+                  "title": "Phase8b"
                 }
               },
               {
@@ -57,14 +60,15 @@
                 }
               }
             ],
-            "currentTab": 1
+            "currentTab": 2
           },
           {
-            "id": "efceb5b2444b19b9",
+            "id": "8e0d5b2093a75716",
             "type": "tabs",
+            "dimension": 50,
             "children": [
               {
-                "id": "afe666a673b7490c",
+                "id": "f6e0999edd8d0d19",
                 "type": "leaf",
                 "pinned": true,
                 "state": {
@@ -171,7 +175,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200
   },
   "right": {
     "id": "4617cec542cb6dff",
@@ -253,8 +257,8 @@
             "state": {
               "type": "git-view",
               "state": {},
-              "icon": "git-pull-request",
-              "title": "Source Control"
+              "icon": "lucide-ghost",
+              "title": "git-view"
             }
           },
           {
@@ -263,8 +267,8 @@
             "state": {
               "type": "advanced-tables-toolbar",
               "state": {},
-              "icon": "spreadsheet",
-              "title": "Advanced Tables"
+              "icon": "lucide-ghost",
+              "title": "advanced-tables-toolbar"
             }
           }
         ],
@@ -272,7 +276,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 518.2999877929688
+    "width": 321.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -283,17 +287,35 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "obsidian-excalidraw-plugin:New drawing": false,
       "obsidian-git:Open Git source control": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
       "copilot:Open Copilot Chat": false,
       "table-editor-obsidian:Advanced Tables Toolbar": false,
       "publish-git:Publish Public Notes": false,
       "terminal:Open terminal": false
     }
   },
-  "active": "afe666a673b7490c",
+  "active": "f6e0999edd8d0d19",
   "lastOpenFiles": [
+    "FDE/Phase8/Knowledge Augmentation in Agentic AI system.md",
+    "book_references.md.md",
+    "phase8/book_references.md.md",
+    "phase8",
+    "FDE/syllabus/Phase8b.md",
+    "copilot/copilot-conversations/agent__find_the_links_or_urls_for_book_details_page_books@20261223_172423.md",
+    "FDE/Phase8/Agentic Orchestration.md",
+    "FDE/Phase8/Agent Orchestration.md",
+    "FDE/syllabus/_p8b_13_14_converted.tmp",
+    "FDE/syllabus/Phase8a.md",
+    "FDE/syllabus/_p8b_13_14.tmp",
+    "FDE/syllabus/_p8b_15.tmp",
+    "FDE/syllabus/_p8b_12.tmp",
+    "FDE/syllabus/_p8b_tail.tmp",
     "FDE/syllabus/Phase8.md",
+    "FDE/syllabus/_p8b_body.tmp",
+    "FDE/syllabus/_p8a_body.tmp",
+    "copilot/copilot-conversations/agent__i_want_to_create_2_file_of_phase8a_phase_8b@20261223_131147.md",
+    "FDE/syllabus/Phase7.md",
     "copilot/copilot-conversations/agent__we_are_using_the_phase8_file_in_this_file_update@20261219_194758.md",
     "FDE/Phase8/Why RAG, Benefits and Applications.md",
     "copilot/copilot-conversations/agent__use_the_internet_to_write_the_index_for_following_points@20261219_182545.md",
@@ -310,25 +332,7 @@
     "FDE/Phase8/Benefits of RAG.md",
     "FDE/Phase8/Why RAG.md",
     "FDE/Phase8/RAG Comparisons.md",
-    "FDE/Phase8/RAG Pipeline and Optimization.md",
-    "FDE/Phase8/RAG Paradigms.md",
-    "FDE/Phase8/What is RAG.md",
-    "FDE/Phase8/Types of RAG.md",
-    "FDE/Phase8/Knowledge Augmentation in Agentic AI system.md",
-    "FDE/Phase8/Generative UI.md",
-    "FDE/Phase8/Foundation Model Selection and Multi-LLM Routing.md",
-    "FDE/Phase8/Tokenization, Context Windows and Parameters.md",
-    "FDE/Phase8/Zero-Indexing and Web-Augmented Generation.md",
-    "FDE/Phase8/RAG Guardrails.md",
     "verify_phase8.ps1",
-    "FDE/Phase20",
-    "FDE/Phase19",
-    "FDE/Phase18",
-    "FDE/Phase17",
-    "FDE/Phase16",
-    "FDE/Phase15",
-    "FDE/Phase14",
-    "FDE/Phase13/Docker",
     "quartz/public/tags/index-og-image.webp",
     "quartz/public/syllabus/index-og-image.webp",
     "quartz/public/typescript/basictype/index-og-image.webp",
