@@ -2,7 +2,7 @@
 
 > [← FDE Index](../README.md) | [Phase 8 · AI Engineering](../syllabus/Phase8.md)
 
-> Companion note for [[FDE/syllabus/Phase8#8.14 Stage 14 · Real-Time Multimodal & Voice AI (Week 37)|Phase 8.14]].
+> Companion note for [Phase 8.14](Phase8c%20%28Hands%20On%20Practical%29.md#814-stage-14--real-time-multimodal--voice-ai-week-37).
 
 Real-time voice and vision are how AI reaches the phone call, the meeting and the camera - latency is the product.
 
@@ -34,8 +34,8 @@ Real-time voice and vision are how AI reaches the phone call, the meeting and th
 
 ## Related
 
-- [[FDE/Phase8/LLM|LLM]]
-- [[FDE/Phase8/Computer Vision|Computer Vision]]
-- [[FDE/Phase8/NLP|NLP]]
-- [[FDE/Phase8/Agentic Workflows|Agentic Workflows]]
-- [[FDE/syllabus/Phase8#8.14 Stage 14 · Real-Time Multimodal & Voice AI (Week 37)|Phase 8.14]]
+- [LLM](LLM.md)
+- [Computer Vision](Computer%20Vision.md)
+- [NLP](NLP.md)
+- [Agentic Workflows](Agentic%20Workflows.md)
+- [Phase 8.14](Phase8c%20%28Hands%20On%20Practical%29.md#814-stage-14--real-time-multimodal--voice-ai-week-37)

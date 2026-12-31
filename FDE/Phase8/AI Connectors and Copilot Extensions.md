@@ -2,7 +2,7 @@
 
 > [← FDE Index](../README.md) | [Phase 8 · AI Engineering](../syllabus/Phase8.md)
 
-> Companion note for [[FDE/syllabus/Phase8#8.13 Stage 13 · AI Connectors, Plugins & Copilot Extensions (Week 34)|Phase 8.13]].
+> Companion note for [Phase 8.13](Phase8c%20%28Hands%20On%20Practical%29.md#813-stage-13--ai-connectors-plugins--copilot-extensions-week-34).
 
 FDEs are often hired to ship AI connectors and reusable plugins/extensions that bring GenAI into enterprise tools developers already use.
 
@@ -31,7 +31,7 @@ FDEs are often hired to ship AI connectors and reusable plugins/extensions that 
 - OAuth 2.0/OIDC, scoped tokens, least privilege, secret rotation, workload identity.
 - Vault-backed secrets, no hardcoded keys, secret scanning.
 - Sandbox → pilot → rollout; versioned releases, deprecation, support runbook.
-- MCP server supply chain (vet, pin, scope credentials, audit tool calls): see [[FDE/Phase8/MCP Security and Limitations|MCP Security and Limitations]].
+- MCP server supply chain (vet, pin, scope credentials, audit tool calls): see [MCP Security and Limitations](MCP%20Security%20and%20Limitations.md).
 
 ## FDE framing
 
@@ -40,8 +40,8 @@ FDEs are often hired to ship AI connectors and reusable plugins/extensions that 
 
 ## Related
 
-- [[FDE/Phase8/Tool Calling and MCP|Tool Calling and MCP]]
-- [[FDE/Phase8/MCP Security and Limitations|MCP Security and Limitations]]
-- [[FDE/Phase8/AI Agents|AI Agents]]
-- [[FDE/Phase8/AI SDLC and Evals|AI SDLC and Evals]]
-- [[FDE/syllabus/Phase12|Phase 12 · Security and Governance]]
+- [Tool Calling and MCP](Tool%20Calling%20and%20MCP.md)
+- [MCP Security and Limitations](MCP%20Security%20and%20Limitations.md)
+- [AI Agents](AI%20Agents.md)
+- [AI SDLC and Evals](AI%20SDLC%20and%20Evals.md)
+- [Phase 12 · Security and Governance](../syllabus/Phase12.md)

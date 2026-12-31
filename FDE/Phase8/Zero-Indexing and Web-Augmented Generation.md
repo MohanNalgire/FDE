@@ -2,7 +2,7 @@
 
 > [← RAG](RAG.md) | [↑ FDE Index](../README.md) | [Phase 8 · AI Engineering](../syllabus/Phase8.md)
 
-> Companion note for [[FDE/syllabus/Phase8#8.5 Stage 5 · LM, LLM, RAG, LLM APIs, Prompting & Structured Outputs (Week 25)|Phase 8.5.18]].
+> Companion note for [Phase 8.5 · Unit 4 (4.4)](../syllabus/Phase8b.md#85-stage-5--language-model-llm-prompting--knowledge-augmentation-week-25).
 
 Zero-Indexing / Web-Augmented Generation retrieves live information at query time (from web search, APIs, or external systems) without building and maintaining a precomputed vector index over that content.
 
@@ -60,10 +60,10 @@ Zero-Indexing / Web-Augmented Generation retrieves live information at query tim
 
 ## Related
 
-- [[FDE/Phase8/RAG|RAG]]
-- [[FDE/Phase8/RAG Comparisons|RAG Comparisons]]
-- [[FDE/Phase8/RAG Guardrails|RAG Guardrails]]
-- [[FDE/Phase8/Tool Calling and MCP|Tool Calling and MCP]]
+- [RAG](RAG.md)
+- [RAG Comparisons](RAG%20Comparisons.md)
+- [RAG Guardrails](RAG%20Guardrails.md)
+- [Tool Calling and MCP](Tool%20Calling%20and%20MCP.md)
 
 ## Sources
 

@@ -2,7 +2,7 @@
 
 > [← RAG](RAG.md) | [↑ FDE Index](../README.md) | [Phase 8 · AI Engineering](../syllabus/Phase8.md)
 
-> Companion note for [[FDE/syllabus/Phase8#8.5 Stage 5 · LM, LLM, RAG, LLM APIs, Prompting & Structured Outputs (Week 25)|Phase 8.5.18]].
+> Companion note for [Phase 8.6](../syllabus/Phase8b.md#86-stage-6--rag-systems--vector-search-week-26).
 
 RAG indexing is the process of preparing and storing knowledge so it can be retrieved efficiently and accurately at query time. Indexing quality is a major driver of RAG quality.
 
@@ -49,10 +49,10 @@ RAG indexing is the process of preparing and storing knowledge so it can be retr
 
 ## Related
 
-- [[FDE/Phase8/RAG|RAG]]
-- [[FDE/Phase8/RAG Chunking Strategies|RAG Chunking Strategies]]
-- [[FDE/Phase8/Data Ingestion and Cleaning|Data Ingestion and Cleaning]]
-- [[FDE/Phase8/Vector Embeddings and Search|Vector Embeddings and Search]]
+- [RAG](RAG.md)
+- [RAG Chunking Strategies](RAG%20Chunking%20Strategies.md)
+- [Data Ingestion and Cleaning](Data%20Ingestion%20and%20Cleaning.md)
+- [Vector Embeddings and Search](Vector%20Embeddings%20and%20Search.md)
 
 ## Sources
 

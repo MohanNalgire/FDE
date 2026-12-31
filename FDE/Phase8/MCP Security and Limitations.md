@@ -2,9 +2,18 @@
 
 > [← FDE Index](../README.md) | [Phase 8 · AI Engineering](../syllabus/Phase8.md)
 
-> Companion note for [[FDE/syllabus/Phase8#8.7 Stage 7 · Tool Calling, MCP & Agent Workflows (Weeks 27–28)|Phase 8.7]], expanding 8.7.3.2.
+> Companion note for [Phase 8.7](../syllabus/Phase8b.md#87-stage-7--tool-calling-mcp--agent-workflows-weeks-2728), Unit 2 (2.7 MCP security and limitations).
 
 MCP is a powerful connector standard, but a production MCP deployment is a supply-chain and security decision, not just an integration choice. This note separates the reported 2025 findings from the mitigations an FDE should apply.
+
+## 2.7.1–2.7.4 Threat model at a glance
+
+| Syllabus item | Attack surface | Primary mitigation |
+| --- | --- | --- |
+| **2.7.1 Prompt injection** | Tool descriptions, [resources](MCP%20Resources.md), tool results and retrieved docs enter the model as untrusted text | Treat all server-supplied content as data, never policy; validate outputs and add injection cases to your golden-set evals |
+| **2.7.2 Tool poisoning** | Misleading descriptions, rug-pull catalog updates via `toolsListChanged`, or shadowing of trusted tool names across servers | Vet and pin servers, diff `tools/list` in CI with [MCP Inspector](MCP%20Inspector.md), allowlist server/tool names, require approval for writes |
+| **2.7.3 Confused deputy** | Host or server uses a broad credential to act beyond the signed-in user's intent; **user consent via elicitation is not authorization** | Per-user identity propagation, RBAC/RLS in the data layer, least-privilege downstream scopes — see [MCP Transports and Deployment](MCP%20Transports%20and%20Deployment.md) |
+| **2.7.4 Token handling** | Long-lived admin keys in client config files, plaintext secret caches, over-broad OAuth scopes | Scoped OAuth 2.1 + PKCE, vault-backed short-lived tokens with rotation, no admin keys in config/prompts/logs; avoid production credentials in Inspector |
 
 ## Reported limitations (2025)
 
@@ -57,8 +66,8 @@ MCP is a powerful connector standard, but a production MCP deployment is a suppl
 
 ## Related
 
-- [[FDE/Phase8/MCP Alternatives and Protocol Landscape|MCP Alternatives and Protocol Landscape]]
-- [[FDE/Phase8/Tool Calling and MCP|Tool Calling and MCP]]
-- [[FDE/Phase8/Tool Calling and MCP|Tool calling]] – safe read/write execution
-- [[FDE/Phase8/RAG Guardrails|RAG Guardrails]] – injection through retrieved content
-- [[FDE/Phase8/AI Connectors and Copilot Extensions|AI Connectors and Copilot Extensions]]
+- [MCP Alternatives and Protocol Landscape](MCP%20Alternatives%20and%20Protocol%20Landscape.md)
+- [Tool Calling and MCP](Tool%20Calling%20and%20MCP.md)
+- [Tool calling](Tool%20Calling%20and%20MCP.md) – safe read/write execution
+- [RAG Guardrails](RAG%20Guardrails.md) – injection through retrieved content
+- [AI Connectors and Copilot Extensions](AI%20Connectors%20and%20Copilot%20Extensions.md)

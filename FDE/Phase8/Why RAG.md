@@ -2,7 +2,7 @@
 
 > [← RAG](RAG.md) | [↑ FDE Index](../README.md) | [Phase 8 · AI Engineering](../syllabus/Phase8.md)
 
-> Companion note for [[FDE/syllabus/Phase8#8.5 Stage 5 · LM, LLM, RAG, LLM APIs, Prompting & Structured Outputs (Week 25)|Phase 8.5.19]].
+> Companion note for [Phase 8.6](../syllabus/Phase8b.md#86-stage-6--rag-systems--vector-search-week-26).
 
 ## Why RAG
 
@@ -23,8 +23,8 @@ Use RAG when an LLM needs knowledge that is private, changing, large, or must be
 
 ## When Not to Use RAG Alone
 
-- Stable knowledge and strict latency/cost needs may fit [[FDE/Phase8/RAG Comparisons|CAG]] better.
-- Relationship-heavy multi-hop reasoning may need [[FDE/Phase8/RAG Comparisons|KAG]] / GraphRAG.
+- Stable knowledge and strict latency/cost needs may fit [CAG](RAG%20Comparisons.md) better.
+- Relationship-heavy multi-hop reasoning may need [KAG](RAG%20Comparisons.md) / GraphRAG.
 - Tasks requiring new behavior/style may need fine-tuning (sometimes with RAG).
 
 ## Limitations / Challenges
@@ -37,14 +37,14 @@ Use RAG when an LLM needs knowledge that is private, changing, large, or must be
 
 ## Related
 
-- [[FDE/Phase8/What is RAG|What is RAG]]
-- [[FDE/Phase8/Benefits of RAG|Benefits of RAG]]
-- [[FDE/Phase8/Applications of RAG|Applications of RAG]]
-- [[FDE/Phase8/RAG|RAG]]
-- [[FDE/Phase8/RAG Comparisons|RAG Comparisons]]
+- [What is RAG](What%20is%20RAG.md)
+- [Benefits of RAG](Benefits%20of%20RAG.md)
+- [Applications of RAG](Applications%20of%20RAG.md)
+- [RAG](RAG.md)
+- [RAG Comparisons](RAG%20Comparisons.md)
 
 ## Sources
 
-- [[FDE/syllabus/Phase8|Phase 8 syllabus]]
+- [Phase 8 syllabus](../syllabus/Phase8.md)
 - [Meilisearch — RAG types](https://www.meilisearch.com/blog/rag-types)
 - [Jagadeesan Ganesh — A Comprehensive Guide to RAG (Medium)](https://medium.com/@jagadeesan.ganesh/a-comprehensive-guide-to-retrieval-augmented-generation-rag-what-it-is-and-how-to-use-it-ebd5a0ca8a83)

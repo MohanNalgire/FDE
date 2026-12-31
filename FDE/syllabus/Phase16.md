@@ -30,4 +30,4 @@
 - **16.1.13** MTTR tracking and service-restoration runbooks
 - **16.1.14** Deployment-failure, performance-bottleneck and environment-issue triage in production
 - **16.1.15** Feeding recurring incidents into Phase 14 stabilization and Phase 19 productization
-- **16.1.16** AI-decision monitoring: track fallback rate, override/specialty-override rate, confidence-calibration drift and safety-gate escalations alongside system SLIs; alert on deviations from the validated baseline (see [[FDE/syllabus/Phase20|Phase 20]])
+- **16.1.16** AI-decision monitoring: track fallback rate, override/specialty-override rate, confidence-calibration drift and safety-gate escalations alongside system SLIs; alert on deviations from the validated baseline (see [Phase 20](Phase20.md))

@@ -2,7 +2,7 @@
 
 > [← FDE Index](../README.md) | [Phase 8 · AI Engineering](../syllabus/Phase8.md)
 
-> Companion note for [[FDE/syllabus/Phase8#8.10 Stage 10 · Agentic AI Concepts (Week 31)|Phase 8.10]].
+> Companion note for [Phase 8.10](Phase8c%20%28Hands%20On%20Practical%29.md#810-stage-10--gen-ai-ai-agent--agentic-ai-architecture-and-sdlc-week-31), Units 3 (3.1–3.3) and 4.
 
 Design reviews and customer conversations demand precise vocabulary for what agents can and cannot do.
 
@@ -36,7 +36,7 @@ Design reviews and customer conversations demand precise vocabulary for what age
 
 - Value misalignment and specification gaming; interpretability, value learning, corrigibility.
 - Fairness, bias and transparency; oversight and governance of autonomous agents; technical risks and mitigation.
-- Domains: robotics, education, large-scale automation, autonomous vehicles; high-stakes domains (healthcare, finance) need deterministic rule gates that override probabilistic reasoning - e.g. red-flag detection with emergency routing (see [[FDE/syllabus/Phase20|Phase 20]]).
+- Domains: robotics, education, large-scale automation, autonomous vehicles; high-stakes domains (healthcare, finance) need deterministic rule gates that override probabilistic reasoning - e.g. red-flag detection with emergency routing (see [Phase 20](../syllabus/Phase20.md)).
 
 ## FDE framing
 
@@ -45,8 +45,8 @@ Design reviews and customer conversations demand precise vocabulary for what age
 
 ## Related
 
-- [[FDE/Phase8/Agentic AI|Agentic AI]]
-- [[FDE/Phase8/AI Agents|AI Agents]]
-- [[FDE/Phase8/Agentic Workflows|Agentic Workflows]]
-- [[FDE/Phase8/AI|AI]]
-- [[FDE/syllabus/Phase8#8.10 Stage 10 · Agentic AI Concepts (Week 31)|Phase 8.10]]
+- [Agentic AI](Agentic%20AI.md)
+- [AI Agents](AI%20Agents.md)
+- [Agentic Workflows](Agentic%20Workflows.md)
+- [AI](AI.md)
+- [Phase 8.10](Phase8c%20%28Hands%20On%20Practical%29.md#810-stage-10--gen-ai-ai-agent--agentic-ai-architecture-and-sdlc-week-31)

@@ -2,7 +2,7 @@
 
 > [← FDE Index](../README.md) | [Phase 8 · AI Engineering](../syllabus/Phase8.md)
 
-> Companion note for [[FDE/syllabus/Phase8#8.7 Stage 7 · Tool Calling, MCP & Agent Workflows (Weeks 27–28)|Phase 8.7]], subtopic of 8.7.3.1.
+> Companion note for [Phase 8.7](../syllabus/Phase8b.md#87-stage-7--tool-calling-mcp--agent-workflows-weeks-2728), subtopic of 8.7.3.1.
 
 The Universal Tool Calling Protocol (UTCP) is an open protocol for letting an agent call a tool **directly**, without an intermediate MCP server or proxy.
 
@@ -31,6 +31,6 @@ The Universal Tool Calling Protocol (UTCP) is an open protocol for letting an ag
 
 ## Related
 
-- [[FDE/Phase8/MCP Alternatives and Protocol Landscape|MCP Alternatives and Protocol Landscape]]
-- [[FDE/Phase8/Tool Calling and MCP|Tool Calling and MCP]]
-- [[FDE/Phase8/MCP Security and Limitations|MCP Security and Limitations]]
+- [MCP Alternatives and Protocol Landscape](MCP%20Alternatives%20and%20Protocol%20Landscape.md)
+- [Tool Calling and MCP](Tool%20Calling%20and%20MCP.md)
+- [MCP Security and Limitations](MCP%20Security%20and%20Limitations.md)

@@ -6,80 +6,80 @@ This folder is the knowledge base for the **Forward Deployed Engineer (FDE)** le
 
 ## Topics
 
-1. [[FDE/FDE|Forward Deployed Engineer (FDE)]]
-2. [[Foundation & learn languages]]
-	1. [[Python]] - Must
-	2. [[JavaScript]] - Must
-	3. [[TypeScript]] - Must
+1. [Forward Deployed Engineer (FDE)](FDE.md)
+2. [Foundation & learn languages](Phase1/Foundation%20%26%20learn%20languages.md)
+	1. [Python](Phase1/Python.md) - Must
+	2. [JavaScript](Phase1/JavaScript.md) - Must
+	3. [TypeScript](Phase1/TypeScript.md) - Must
 	4. Node.js - Must
-3. [[Data Structure]]
-4. [[System Design]]
-5. [[System architecture]]
-6. [[Algorithmic complexity]]
+3. [Data Structure](Phase1/Data%20Structure.md)
+4. [System Design](Phase6/System%20Design.md)
+5. [System architecture](Phase6/System%20architecture.md)
+6. [Algorithmic complexity](Phase1/Algorithmic%20complexity.md)
 7. 
-8. [[AI|Artificial Intelligence (AI)]]
-	1. [[Types of AI]]
-		1. [[Narrow AI]]
-		2. [[AGI|Artificial General Intelligence (AGI)]]
-		3. [[ASI|Artificial Superintelligence (ASI)]]
-		4. [[Reactive Machines]]
-		5. [[Limited Memory AI]]
-		6. [[Theory of Mind AI]]
-		7. [[Self-Aware AI]]
-		8. [[Generative AI]]
-		9. [[Predictive AI]]
-		10. [[Machine Learning|Machine Learning (ML)]]
-		11. [[Deep Learning|Deep Learning (DL)]]
-		12. [[NLP|Natural Language Processing (NLP)]]
-		13. [[Computer Vision|Computer Vision (CV)]]
-9. [[AI Agents|Artificial Intelligence Agents (AI Agents)]]
-10. [[Agentic AI]]
-11. [[Language Model|Language Model (LM)]]
-	1. [[LLM|Large Language Model (LLM)]]
-12. [[RAG|Retrieval-Augmented Generation (RAG)]]
-13. [[AI Chatbots|Artificial Intelligence Chatbots (AI Chatbots)]]
-14. [[Design Architecture]]
-15. [[Design Patterns]]
-16. [[Microservices]]
-17. [[Microservices Patterns]]
-18. [[Microservice Architectures]]
-19. [[API|Application Programming Interface (API)]]
-20. [[API Architectures|Application Programming Interface Architectures (API Architectures)]]
-21. [[API Types|Application Programming Interface Types (API Types)]]
-	1. [[REST|Representational State Transfer (REST)]]
-	2. [[GraphQL|Graph Query Language (GraphQL)]]
-	3. [[gRPC|Google Remote Procedure Call (gRPC)]]
-22. [[Cloud]]
-	1. [[Multi-Cloud]]
-	2. [[Cloud Providers]]
-		1. [[AWS|Amazon Web Services (AWS)]]
-		2. [[Azure|Microsoft Azure (Azure)]]
-		3. [[GCP|Google Cloud Platform (GCP)]]
-23. [[DevOps|Development and Operations (DevOps)]]
-	1. [[DevSecOps|Development, Security, and Operations (DevSecOps)]]
-	2. [[GitOps|Git-based Operations (GitOps)]]
-	3. [[SysOps|Systems Operations (SysOps)]]
-	4. [[NoOps|No Operations (NoOps)]]
-	5. [[CloudOps|Cloud Operations (CloudOps)]]
-	6. [[FinOps|Financial Operations (FinOps)]]
-		1. [[Pipeline]]
-24. [[Data, AI and Specialized Domain Ops|Data, Artificial Intelligence, and Specialized Domain Operations (Data, AI and Specialized Domain Ops)]]
-	1. [[DataOps|Data Operations (DataOps)]]
-	2. [[MLOps|Machine Learning Operations (MLOps)]]
-	3. [[AIOps|Artificial Intelligence for IT Operations (AIOps)]]
-	4. [[GenAIOps|Generative Artificial Intelligence Operations (GenAIOps)]]
-	5. [[LLMOps|Large Language Model Operations (LLMOps)]]
-	6. [[NetOps|Network Operations (NetOps)]]
-	7. [[BizOps|Business Operations (BizOps)]]
-25. [[Software Engineer]]
-26. [[Software Architecture]]
-27. [[Software Product Engineer]]
-28. [[Platform Engineer]]
-29. [[Solution Engineer]]
-30. [[SDLC|Software Development Life Cycle (SDLC)]]
-31. [[Enterprise Software Architecture]]
-32. [[AI Workflow|Artificial Intelligence Workflow (AI Workflow)]]
-33. [[Ways to interact with AI|Ways to Interact with Artificial Intelligence (AI)]]
-	1. [[Automation]]
-	2. [[Augmentation]]
-	3. [[Agency]]
+8. [Artificial Intelligence (AI)](Phase8/AI.md)
+	1. [Types of AI](Phase8/Types%20of%20AI.md)
+		1. [Narrow AI](Phase8/Narrow%20AI.md)
+		2. [Artificial General Intelligence (AGI)](Phase8/AGI.md)
+		3. [Artificial Superintelligence (ASI)](Phase8/ASI.md)
+		4. [Reactive Machines](Phase8/Reactive%20Machines.md)
+		5. [Limited Memory AI](Phase8/Limited%20Memory%20AI.md)
+		6. [Theory of Mind AI](Phase8/Theory%20of%20Mind%20AI.md)
+		7. [Self-Aware AI](Phase8/Self-Aware%20AI.md)
+		8. [Generative AI](Phase8/Generative%20AI.md)
+		9. [Predictive AI](Phase8/Predictive%20AI.md)
+		10. [Machine Learning (ML)](Phase8/Machine%20Learning.md)
+		11. [Deep Learning (DL)](Phase8/Deep%20Learning.md)
+		12. [Natural Language Processing (NLP)](Phase8/NLP.md)
+		13. [Computer Vision (CV)](Phase8/Computer%20Vision.md)
+9. [Artificial Intelligence Agents (AI Agents)](Phase8/AI%20Agents.md)
+10. [Agentic AI](Phase8/Agentic%20AI.md)
+11. [Language Model (LM)](Phase8/Language%20Model.md)
+	1. [Large Language Model (LLM)](Phase8/LLM.md)
+12. [Retrieval-Augmented Generation (RAG)](Phase8/RAG.md)
+13. [Artificial Intelligence Chatbots (AI Chatbots)](Phase8/AI%20Chatbots.md)
+14. [Design Architecture](Phase6/Design%20Architecture.md)
+15. [Design Patterns](Phase1/Design%20Patterns.md)
+16. [Microservices](Phase6/Microservices.md)
+17. [Microservices Patterns](Phase6/Microservices%20Patterns.md)
+18. [Microservice Architectures](Phase6/Microservice%20Architectures.md)
+19. [Application Programming Interface (API)](Phase3/API.md)
+20. [Application Programming Interface Architectures (API Architectures)](Phase3/API%20Architectures.md)
+21. [Application Programming Interface Types (API Types)](Phase3/API%20Types.md)
+	1. [Representational State Transfer (REST)](Phase3/REST.md)
+	2. [Graph Query Language (GraphQL)](Phase5/GraphQL.md)
+	3. [Google Remote Procedure Call (gRPC)](Phase5/gRPC.md)
+22. [Cloud](Phase7/Cloud.md)
+	1. [Multi-Cloud](Phase7/Multi-Cloud.md)
+	2. [Cloud Providers](Phase7/Cloud%20Providers.md)
+		1. [Amazon Web Services (AWS)](Phase7/AWS.md)
+		2. [Microsoft Azure (Azure)](Phase7/Azure.md)
+		3. [Google Cloud Platform (GCP)](Phase7/GCP.md)
+23. [Development and Operations (DevOps)](Phase13/DevOps.md)
+	1. [Development, Security, and Operations (DevSecOps)](Phase13/DevSecOps.md)
+	2. [Git-based Operations (GitOps)](Phase13/GitOps.md)
+	3. [Systems Operations (SysOps)](Phase13/SysOps.md)
+	4. [No Operations (NoOps)](Phase13/NoOps.md)
+	5. [Cloud Operations (CloudOps)](Phase13/CloudOps.md)
+	6. [Financial Operations (FinOps)](Phase15/FinOps.md)
+		1. [Pipeline](Phase13/Pipeline.md)
+24. [Data, Artificial Intelligence, and Specialized Domain Operations (Data, AI and Specialized Domain Ops)](Phase8/Data%2C%20AI%20and%20Specialized%20Domain%20Ops.md)
+	1. [Data Operations (DataOps)](Phase8/DataOps.md)
+	2. [Machine Learning Operations (MLOps)](Phase8/MLOps.md)
+	3. [Artificial Intelligence for IT Operations (AIOps)](Phase16/AIOps.md)
+	4. [Generative Artificial Intelligence Operations (GenAIOps)](Phase8/GenAIOps.md)
+	5. [Large Language Model Operations (LLMOps)](Phase8/LLMOps.md)
+	6. [Network Operations (NetOps)](Phase16/NetOps.md)
+	7. [Business Operations (BizOps)](Phase15/BizOps.md)
+25. [Software Engineer](Phase1/Software%20Engineer.md)
+26. [Software Architecture](Phase6/Software%20Architecture.md)
+27. [Software Product Engineer](Phase3/Software%20Product%20Engineer.md)
+28. [Platform Engineer](Phase13/Platform%20Engineer.md)
+29. [Solution Engineer](Phase17/Solution%20Engineer.md)
+30. [Software Development Life Cycle (SDLC)](Phase1/SDLC.md)
+31. [Enterprise Software Architecture](Phase7/Enterprise%20Software%20Architecture.md)
+32. [Artificial Intelligence Workflow (AI Workflow)](Phase8/AI%20Workflow.md)
+33. [Ways to Interact with Artificial Intelligence (AI)](Phase8/Ways%20to%20interact%20with%20AI.md)
+	1. [Automation](Phase8/Automation.md)
+	2. [Augmentation](Phase8/Augmentation.md)
+	3. [Agency](Phase8/Agency.md)

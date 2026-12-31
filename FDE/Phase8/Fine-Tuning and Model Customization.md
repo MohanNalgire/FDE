@@ -2,7 +2,7 @@
 
 > [← FDE Index](../README.md) | [Phase 8 · AI Engineering](../syllabus/Phase8.md)
 
-> Companion note for [[FDE/syllabus/Phase8#8.9 Stage 9 · Model Customization (Week 30)|Phase 8.9]].
+> Companion note for [Phase 8.9](../syllabus/Phase8b.md#89-stage-9--model-customization-week-30).
 
 When RAG plateaus you need a credible next rung; the capability ladder prevents premature fine-tuning.
 
@@ -27,8 +27,8 @@ When RAG plateaus you need a credible next rung; the capability ladder prevents 
 
 ## Related
 
-- [[FDE/Phase8/AI Architecture|AI Architecture]]
-- [[FDE/Phase8/LLM|LLM]]
-- [[FDE/Phase8/MLOps|MLOps]]
-- [[FDE/Phase8/Data Labeling and Active Learning|Data Labeling and Active Learning]]
-- [[FDE/syllabus/Phase8#8.9 Stage 9 · Model Customization (Week 30)|Phase 8.9]]
+- [AI Architecture](AI%20Architecture.md)
+- [LLM](LLM.md)
+- [MLOps](MLOps.md)
+- [Data Labeling and Active Learning](Data%20Labeling%20and%20Active%20Learning.md)
+- [Phase 8.9](../syllabus/Phase8b.md#89-stage-9--model-customization-week-30)

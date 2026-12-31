@@ -2,7 +2,7 @@
 
 > [← FDE Index](../README.md) | [Phase 8 · AI Engineering](../syllabus/Phase8.md)
 
-> Companion note for [[FDE/syllabus/Phase8#8.8 Stage 8 · AI Architecture (Week 29)|Phase 8.8]] (intent routing and Intent Resolver bullets).
+> Companion note for [Phase 8.8](../syllabus/Phase8b.md#88-stage-8--ai-architecture-week-29) (intent routing and Intent Resolver bullets).
 
 Intent routing is the defining hybrid-orchestration decision for an agentic platform: which capability should handle this request?
 
@@ -24,7 +24,7 @@ Intent routing is the defining hybrid-orchestration decision for an agentic plat
 - Embedding-based routing and semantic-similarity matching over a labeled intent set.
 - Extract typed entities into a structured JSON contract (e.g. provider names, specialties, product codes).
 - Small-LLM fallback for ambiguous queries; graceful degradation to a safe default; timeout handling.
-- Worked example: healthcare provider recommendation in [[FDE/syllabus/Phase20#20.6 Stage 6 · Healthcare: Intent, Reasoning & Safety in a Healthcare Agent (Week 58)|Phase 20.6]].
+- Worked example: healthcare provider recommendation in [Phase 20.6](../syllabus/Phase20.md#206-stage-6--healthcare-intent-reasoning--safety-in-a-healthcare-agent-week-58).
 
 ## Specialty/domain reasoning engine
 
@@ -39,7 +39,7 @@ Intent routing is the defining hybrid-orchestration decision for an agentic plat
 
 ## Related
 
-- [[FDE/Phase8/AI Architecture|AI Architecture]]
-- [[FDE/Phase8/RAG|RAG]]
-- [[FDE/Phase8/Tool Calling and MCP|Tool Calling and MCP]]
-- [[FDE/Phase8/Agentic Workflows|Agentic Workflows]]
+- [AI Architecture](AI%20Architecture.md)
+- [RAG](RAG.md)
+- [Tool Calling and MCP](Tool%20Calling%20and%20MCP.md)
+- [Agentic Workflows](Agentic%20Workflows.md)

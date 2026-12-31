@@ -2,7 +2,7 @@
 
 > [← FDE Index](../README.md) | [Phase 8 · AI Engineering](../syllabus/Phase8.md)
 
-> Companion note for [[FDE/syllabus/Phase8#8.8 Stage 8 · AI Architecture (Week 29)|Phase 8.8]].
+> Companion note for [Phase 8.8](../syllabus/Phase8b.md#88-stage-8--ai-architecture-week-29) and [Phase 8.10 · Unit 1 (1.2 Compound AI system architecture)](Phase8c%20%28Hands%20On%20Practical%29.md#810-stage-10--gen-ai-ai-agent--agentic-ai-architecture-and-sdlc-week-31).
 
 Architecture decisions get challenged in security reviews and renewals; ADRs are how FDEs defend them.
 
@@ -16,9 +16,15 @@ Architecture decisions get challenged in security reviews and renewals; ADRs are
 ## System topology
 
 - **Multi-agent supervisor/swarm topologies** and when a single agent is enough.
-- **GraphRAG and knowledge graphs:** entities, typed relationships, metadata, semantic modeling, property graph vs. RDF, construction/traversal, GraphRAG vs. vector RAG (see [[FDE/Phase8/KnowledgeGraph|Knowledge Graph]]).
+- **GraphRAG and knowledge graphs:** entities, typed relationships, metadata, semantic modeling, property graph vs. RDF, construction/traversal, GraphRAG vs. vector RAG (see [Knowledge Graph](KnowledgeGraph.md)).
 - **Memory hierarchies:** working, episodic, semantic, procedural; memory as retrieval.
 - **Model routing and cascading:** small-to-frontier routing, fallbacks, cost caps.
+
+## Generative AI reference architecture
+
+- **Compound AI system / modular microservices** rather than one monolith: data ingestion and processing (connect → clean → chunk → embed), retrieval/vector index, **AI gateway** (model abstraction, auth, key management, TPM/RPM quotas, load balancing, spillover/fallback, centralized prompt/response logging and cost tracking), orchestration service, guardrails/safety filters, frontend/backend, and feedback & logging service.
+- **Two-subsystem view:** *data ingestion* (upload → parse → chunk → embed → build/update index) and *serving* (query → query embedding → vector-similarity search → augmented prompt → LLM → Responsible AI safety filters → response).
+- **Asset promotion is architectural:** prompt versions + LLM version/hyperparameters + application code + eval datasets + IaC move together across dev, preproduction and production.
 
 ## Trade-offs
 
@@ -28,8 +34,16 @@ Architecture decisions get challenged in security reviews and renewals; ADRs are
 
 ## Related
 
-- [[FDE/Phase8/Intent Routing|Intent Routing]]
-- [[FDE/Phase8/RAG|RAG]]
-- [[FDE/Phase8/KnowledgeGraph|Knowledge Graph]]
-- [[FDE/Phase8/Fine-Tuning and Model Customization|Fine-Tuning and Model Customization]]
-- [[FDE/syllabus/Phase8#8.8 Stage 8 · AI Architecture (Week 29)|Phase 8.8]]
+- [Intent Routing](Intent%20Routing.md)
+- [RAG](RAG.md)
+- [Knowledge Graph](KnowledgeGraph.md)
+- [Fine-Tuning and Model Customization](Fine-Tuning%20and%20Model%20Customization.md)
+- [AI SDLC Evolution and Differences](AI%20SDLC%20Evolution%20and%20Differences.md)
+- [Phase 8.8](../syllabus/Phase8b.md#88-stage-8--ai-architecture-week-29) · [Phase 8.10](Phase8c%20%28Hands%20On%20Practical%29.md#810-stage-10--gen-ai-ai-agent--agentic-ai-architecture-and-sdlc-week-31)
+
+## References
+
+- BAIR (Berkeley AI Research), [The Shift from Models to Compound AI Systems](https://bair.berkeley.edu/blog/2024/02/18/compound-ai-systems/) — why production systems combine modular retrievers, routers, code executors and verifiers instead of one monolithic model; supports [8.10 §1.2.1](Phase8c%20%28Hands%20On%20Practical%29.md#810-stage-10--gen-ai-ai-agent--agentic-ai-architecture-and-sdlc-week-31).
+- AWS Prescriptive Guidance, [Architecting generative AI applications for production](https://docs.aws.amazon.com/prescriptive-guidance/latest/gen-ai-lifecycle-operational-excellence/preprod-architecting.html) — decomposing monoliths into compound AI microservices, AI gateway, asset promotion.
+- Google Cloud, [RAG infrastructure for generative AI using Agent Platform and Vector Search](https://docs.cloud.google.com/architecture/gen-ai-rag-vertex-ai-vector-search) — data ingestion and serving subsystems.
+- Google Cloud, [Well-Architected Framework — AI and ML perspective](https://docs.cloud.google.com/architecture/framework/perspectives/ai-ml) — automated MLOps platform, controlled releases, continuous monitoring.

@@ -2,7 +2,7 @@
 
 > [← RAG](RAG.md) | [↑ FDE Index](../README.md) | [Phase 8 · AI Engineering](../syllabus/Phase8.md)
 
-> Companion note for [[FDE/syllabus/Phase8#8.5 Stage 5 · LM, LLM, RAG, LLM APIs, Prompting & Structured Outputs (Week 25)|Phase 8.5.18]].
+> Companion note for [Phase 8.6](../syllabus/Phase8b.md#86-stage-6--rag-systems--vector-search-week-26).
 
 RAG evaluation measures whether the system retrieves the right evidence and generates a faithful, useful answer. Evaluate retrieval and generation separately.
 
@@ -46,14 +46,14 @@ RAG evaluation measures whether the system retrieves the right evidence and gene
 - Don't blame the LLM first; check retrieval misses/noise.
 - Use LLM-as-judge carefully with rubrics and spot-checks.
 - Include adversarial, ambiguous, and no-answer cases.
-- Gate releases on eval thresholds (see [[FDE/Phase8/AI SDLC and Evals|AI SDLC and Evals]]).
+- Gate releases on eval thresholds (see [AI SDLC and Evals](AI%20SDLC%20and%20Evals.md)).
 
 ## Related
 
-- [[FDE/Phase8/RAG|RAG]]
-- [[FDE/Phase8/RAG Guardrails|RAG Guardrails]]
-- [[FDE/Phase8/Vector Embeddings and Search|Vector Embeddings and Search]]
-- [[FDE/Phase8/AI Architecture|AI Architecture]]
+- [RAG](RAG.md)
+- [RAG Guardrails](RAG%20Guardrails.md)
+- [Vector Embeddings and Search](Vector%20Embeddings%20and%20Search.md)
+- [AI Architecture](AI%20Architecture.md)
 
 ## Sources
 

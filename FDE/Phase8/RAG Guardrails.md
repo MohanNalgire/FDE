@@ -2,7 +2,7 @@
 
 > [← RAG](RAG.md) | [↑ FDE Index](../README.md) | [Phase 8 · AI Engineering](../syllabus/Phase8.md)
 
-> Companion note for [[FDE/syllabus/Phase8#8.5 Stage 5 · LM, LLM, RAG, LLM APIs, Prompting & Structured Outputs (Week 25)|Phase 8.5.18]].
+> Companion note for [Phase 8.6](../syllabus/Phase8b.md#86-stage-6--rag-systems--vector-search-week-26).
 
 RAG guardrails are controls that keep retrieval-augmented systems safe, grounded, and reliable. RAG reduces hallucinations, but it does not eliminate them.
 
@@ -44,10 +44,10 @@ RAG guardrails are controls that keep retrieval-augmented systems safe, grounded
 
 ## Related
 
-- [[FDE/Phase8/RAG|RAG]]
-- [[FDE/Phase8/RAG Evaluation|RAG Evaluation]]
-- [[FDE/Phase8/AI Architecture|AI Architecture]]
-- [[FDE/Phase8/AI SDLC and Evals|AI SDLC and Evals]]
+- [RAG](RAG.md)
+- [RAG Evaluation](RAG%20Evaluation.md)
+- [AI Architecture](AI%20Architecture.md)
+- [AI SDLC and Evals](AI%20SDLC%20and%20Evals.md)
 
 ## Sources
 

@@ -2,7 +2,7 @@
 
 > [← RAG](RAG.md) | [↑ FDE Index](../README.md) | [Phase 8 · AI Engineering](../syllabus/Phase8.md)
 
-> Companion note for [[FDE/syllabus/Phase8#8.5 Stage 5 · LM, LLM, RAG, LLM APIs, Prompting & Structured Outputs (Week 25)|Phase 8.5.18]].
+> Companion note for [Phase 8.5 · Unit 4 (4.1)](../syllabus/Phase8b.md#85-stage-5--language-model-llm-prompting--knowledge-augmentation-week-25).
 
 Knowledge augmentation gives an LLM/agent access to information beyond its model weights: documents, APIs, databases, knowledge graphs, or live web results. In agentic systems, this is what makes answers grounded, current, and auditable.
 
@@ -18,13 +18,13 @@ Knowledge augmentation gives an LLM/agent access to information beyond its model
 
 | Pattern | How it works | Best for | Trade-off |
 |---|---|---|---|
-| [[FDE/Phase8/RAG\|RAG]] | Retrieve relevant chunks at query time and inject into prompt | Large/changing corpora, grounded Q&A | Retrieval/index quality becomes the ceiling |
-| [[FDE/Phase8/RAG Comparisons\|CAG (Cache-Augmented Generation)]] | Preload stable corpus into context/KV cache and reuse | Small, stable knowledge; low-latency repeated queries | Context limits; stale if knowledge changes |
-| [[FDE/Phase8/RAG Comparisons\|KAG (Knowledge-Augmented Generation)]] | Use structured knowledge (entities/relations/KG) + reasoning | Multi-hop, rule-heavy, traceable domain answers | Higher modeling/curation cost |
-| [[FDE/Phase8/KnowledgeGraph\|GraphRAG]] | Retrieve via entity/relationship graph, then synthesize | Thematic/multi-hop questions across linked facts | Graph build/maintenance complexity |
-| [[FDE/Phase8/Hybrid Search RAG\|Hybrid RAG]] | Combine keyword/BM25 + dense vector retrieval, fuse/rerank | Mixed queries (exact terms + semantics) | More retrieval components to tune |
-| [[FDE/Phase8/Types of RAG\|Agentic / Corrective RAG]] | Agent critiques evidence, rewrites query, retrieves again, uses tools | Ambiguous or high-stakes workflows | More latency/cost/control complexity |
-| [[FDE/Phase8/Zero-Indexing and Web-Augmented Generation\|Zero-Indexing / Web-Augmented Generation]] | Fetch live web/API results at query time (no prebuilt index) | Breaking news, external/unindexed sources | Variable latency, source noise, injection risk |
+| [RAG](RAG.md) | Retrieve relevant chunks at query time and inject into prompt | Large/changing corpora, grounded Q&A | Retrieval/index quality becomes the ceiling |
+| [CAG (Cache-Augmented Generation)](RAG%20Comparisons.md) | Preload stable corpus into context/KV cache and reuse | Small, stable knowledge; low-latency repeated queries | Context limits; stale if knowledge changes |
+| [KAG (Knowledge-Augmented Generation)](RAG%20Comparisons.md) | Use structured knowledge (entities/relations/KG) + reasoning | Multi-hop, rule-heavy, traceable domain answers | Higher modeling/curation cost |
+| [GraphRAG](KnowledgeGraph.md) | Retrieve via entity/relationship graph, then synthesize | Thematic/multi-hop questions across linked facts | Graph build/maintenance complexity |
+| [Hybrid RAG](Hybrid%20Search%20RAG.md) | Combine keyword/BM25 + dense vector retrieval, fuse/rerank | Mixed queries (exact terms + semantics) | More retrieval components to tune |
+| [Agentic / Corrective RAG](Types%20of%20RAG.md) | Agent critiques evidence, rewrites query, retrieves again, uses tools | Ambiguous or high-stakes workflows | More latency/cost/control complexity |
+| [Zero-Indexing / Web-Augmented Generation](Zero-Indexing%20and%20Web-Augmented%20Generation.md) | Fetch live web/API results at query time (no prebuilt index) | Breaking news, external/unindexed sources | Variable latency, source noise, injection risk |
 
 > Note: some sources use "CAG" to mean Context-Augmented Generation. In this syllabus, CAG here means Cache-Augmented Generation.
 
@@ -56,16 +56,17 @@ Knowledge augmentation gives an LLM/agent access to information beyond its model
 
 ## Related
 
-- [[FDE/Phase8/RAG|RAG]]
-- [[FDE/Phase8/Types of RAG|Types of RAG]]
-- [[FDE/Phase8/RAG Comparisons|RAG Comparisons]]
-- [[FDE/Phase8/Hybrid Search RAG|Hybrid Search RAG]]
-- [[FDE/Phase8/KnowledgeGraph|KnowledgeGraph]]
-- [[FDE/Phase8/Zero-Indexing and Web-Augmented Generation|Zero-Indexing and Web-Augmented Generation]]
-- [[FDE/Phase8/Agentic Workflows|Agentic Workflows]]
+- [Augmentation Surfaces](Augmentation%20Surfaces.md)
+- [RAG](RAG.md)
+- [Types of RAG](Types%20of%20RAG.md)
+- [RAG Comparisons](RAG%20Comparisons.md)
+- [Hybrid Search RAG](Hybrid%20Search%20RAG.md)
+- [KnowledgeGraph](KnowledgeGraph.md)
+- [Zero-Indexing and Web-Augmented Generation](Zero-Indexing%20and%20Web-Augmented%20Generation.md)
+- [Agentic Workflows](Agentic%20Workflows.md)
 
 ## Sources
 
 - [DEV.to — RAG, CAG, KAG and Jev: From RAG to Agentic AI Systems](https://dev.to/leolanese/rag-cag-kag-and-jev-from-rag-to-agentic-ai-systems-49bh)
 - [Meilisearch — RAG types](https://www.meilisearch.com/blog/rag-types)
-- [[FDE/syllabus/Phase8|Phase 8 syllabus]]
+- [Phase 8 syllabus](../syllabus/Phase8.md)

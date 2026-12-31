@@ -2,7 +2,7 @@
 
 > [← FDE Index](../README.md) | [Syllabus →](../syllabus/Phase20.md)
 
-> Companion note to [[FDE/syllabus/Phase20#20.5 Stage 5 · Healthcare: Domain, Provider Taxonomies & Clinical Workflows (Week 57)|Phase 20 · Healthcare stages]]. Holds the domain vocabulary a Senior Agentic AI Engineer needs so that agent design decisions are clinically safe and defensible.
+> Companion note to [Phase 20 · Healthcare stages](../syllabus/Phase20.md#205-stage-5--healthcare-domain-provider-taxonomies--clinical-workflows-week-57). Holds the domain vocabulary a Senior Agentic AI Engineer needs so that agent design decisions are clinically safe and defensible.
 
 ## Healthcare domain vocabulary
 
@@ -25,17 +25,17 @@
 
 - Minimize PHI/PII exposure: extract only needed fields, de-identify before prompts leave the private network, prefer private endpoints and zero-data-retention / no-training agreements with external LLM providers.
 - Comprehensive audit trails: what was sent to which model, what came back, which rule/model version decided, and who overrode it.
-- Consent, purpose limitation and retention under HIPAA/GDPR-style controls — see [[FDE/syllabus/Phase12|Phase 12: Security and Governance]].
+- Consent, purpose limitation and retention under HIPAA/GDPR-style controls — see [Phase 12: Security and Governance](../syllabus/Phase12.md).
 
 ## FDE framing
 
 - Map the client's real triage and escalation workflow before proposing an agent; the emergency path takes priority over booking convenience.
 - Never let probabilistic reasoning override a deterministic red-flag rule.
 - The deliverable is a safety case — rules, eval evidence, audit trail — not just a working demo.
-- Reusable patterns (intent resolver, safety gate, eval harness) productize across healthcare clients — see [[FDE/syllabus/Phase19|Phase 19]].
+- Reusable patterns (intent resolver, safety gate, eval harness) productize across healthcare clients — see [Phase 19](../syllabus/Phase19.md).
 
 ## See also
 
-- [[FDE/syllabus/Phase8#8.8 Stage 8 · AI Architecture (Week 29)|Phase 8 · Intent routing]]
-- [[FDE/syllabus/Phase10|Phase 10 · Verification]]
-- [[FDE/syllabus/Phase16|Phase 16 · Observability]]
+- [Phase 8 · Intent routing](../syllabus/Phase8b.md#88-stage-8--ai-architecture-week-29)
+- [Phase 10 · Verification](../syllabus/Phase10.md)
+- [Phase 16 · Observability](../syllabus/Phase16.md)

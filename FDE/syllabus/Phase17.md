@@ -26,8 +26,8 @@
 - **17.1.7** Technical discussions and solution demonstrations tied to client outcomes
 - **17.1.8** Architecture reviews: presenting alternatives, constraints, risks, and ADR sign-off
 - **17.1.9** Influencing business and technical decision-making across multiple teams
-- **17.1.10** Agile/hybrid delivery ceremonies adapted to client governance gates (see [[FDE/Phase1/SDLC|SDLC]])
+- **17.1.10** Agile/hybrid delivery ceremonies adapted to client governance gates (see [SDLC](../Phase1/SDLC.md))
 - **17.1.11** Technical assessments & code-quality evaluations: architecture/code audits, quality gates, maintainability and technical-debt reviews with remediation plans
-- **17.1.12** Application modernization & cloud-native transformation: assessing legacy estates, choosing rehost/refactor/replatform, sequencing migration waves, and aligning technical work to strategic business objectives (ties to [[FDE/syllabus/Phase5|Phase 5]], [[FDE/syllabus/Phase7|Phase 7]], [[FDE/syllabus/Phase13|Phase 13]])
-- **17.1.13** Domain-expert validation of AI decision rules: for regulated domains, validate classifications, mappings and safety rules with clinical/SME advisors and record their sign-off as a release gate (see [[FDE/syllabus/Phase20|Phase 20]])
+- **17.1.12** Application modernization & cloud-native transformation: assessing legacy estates, choosing rehost/refactor/replatform, sequencing migration waves, and aligning technical work to strategic business objectives (ties to [Phase 5](Phase5.md), [Phase 7](Phase7.md), [Phase 13](Phase13.md))
+- **17.1.13** Domain-expert validation of AI decision rules: for regulated domains, validate classifications, mappings and safety rules with clinical/SME advisors and record their sign-off as a release gate (see [Phase 20](Phase20.md))
 - **17.1.14** Expansion opportunities ("pull-through"): spot follow-on use cases and commercial openings from ground-level delivery insight, and raise them with the pod lead and account lead

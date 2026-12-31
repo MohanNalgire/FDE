@@ -2,7 +2,7 @@
 
 > [← Prompt Engineering and Structured Outputs](Prompt%20Engineering%20and%20Structured%20Outputs.md) | [↑ FDE Index](../README.md) | [Phase 8 · AI Engineering](../syllabus/Phase8.md)
 
-> Companion note for [[FDE/syllabus/Phase8#8.5 Stage 5 · LM, LLM, RAG, LLM APIs, Prompting & Structured Outputs (Week 25)|Phase 8.5.16]].
+> Companion note for [Phase 8.5 · Unit 3 (3.5)](../syllabus/Phase8b.md#85-stage-5--language-model-llm-prompting--knowledge-augmentation-week-25).
 
 Generative UI is a pattern where an LLM helps produce user interface content or UI structure dynamically (text, components, forms, cards, actions) based on user intent and context.
 
@@ -52,11 +52,11 @@ Generative UI is a pattern where an LLM helps produce user interface content or 
 
 ## Related
 
-- [[FDE/Phase8/Prompt Engineering and Structured Outputs|Prompt Engineering and Structured Outputs]]
-- [[FDE/Phase8/LLM|LLM]]
-- [[FDE/Phase8/Agentic Workflows|Agentic Workflows]]
-- [[FDE/Phase8/AI Workflow|AI Workflow]]
+- [Prompt Engineering and Structured Outputs](Prompt%20Engineering%20and%20Structured%20Outputs.md)
+- [LLM](LLM.md)
+- [Agentic Workflows](Agentic%20Workflows.md)
+- [AI Workflow](AI%20Workflow.md)
 
 ## Sources
 
-- [[FDE/syllabus/Phase8|Phase 8 syllabus]]
+- [Phase 8 syllabus](../syllabus/Phase8.md)

@@ -2,31 +2,34 @@
 
 > [← FDE Index](../README.md) | [Phase 8 · AI Engineering](../syllabus/Phase8.md)
 
-Topic index for [[FDE/syllabus/Phase8|Phase 8 · AI Engineering]]. Each stage of the syllabus maps to the notes below.
+Topic index for [Phase 8 · AI Engineering](../syllabus/Phase8.md). Each stage of the syllabus maps to the notes below.
+
+Syllabus parts: [Phase 8A (8.1–8.4)](../syllabus/Phase8a.md) · [Phase 8B (8.5–8.9)](../syllabus/Phase8b.md) · [Phase 8C (8.10–8.15)](../syllabus/Phase8c%20%28Hands%20On%20Practical%29.md)
 
 ## Stage map
 
 | Stage | Syllabus topic | Notes |
 |---|---|---|
-| 8.1 | AI Engineering Foundations | [[FDE/Phase8/AI Engineering Foundations|AI Engineering Foundations]], [[FDE/Phase8/Machine Learning|Machine Learning]], [[FDE/Phase8/Predictive AI|Predictive AI]] |
-| 8.2 | Deep Learning and Transformers | [[FDE/Phase8/Transformers|Transformers]], [[FDE/Phase8/Deep Learning|Deep Learning]] |
-| 8.3 | Data Ingestion and Cleaning | [[FDE/Phase8/Data Ingestion and Cleaning|Data Ingestion and Cleaning]], [[FDE/Phase8/DataOps|DataOps]] |
-| 8.4 | Data Labeling, Annotation & Active Learning | [[FDE/Phase8/Data Labeling and Active Learning|Data Labeling and Active Learning]] |
-| 8.5 | LLM APIs, Prompting & Structured Outputs | [[FDE/Phase8/Prompt Engineering and Structured Outputs|Prompt Engineering and Structured Outputs]], [[FDE/Phase8/LLM|LLM]] |
-| 8.6 | Vector Embeddings and Search | [[FDE/Phase8/Vector Embeddings and Search|Vector Embeddings and Search]], [[FDE/Phase8/RAG|RAG]] |
-| 8.7 | Tool Calling, MCP & Agent Workflows | [[FDE/Phase8/Tool Calling and MCP|Tool Calling and MCP]], [[FDE/Phase8/AI Agents|AI Agents]] |
-| 8.8 | AI Architecture | [[FDE/Phase8/AI Architecture|AI Architecture]], [[FDE/Phase8/Intent Routing|Intent Routing]], [[FDE/Phase8/KnowledgeGraph|Knowledge Graph]] |
-| 8.9 | Model Customization | [[FDE/Phase8/Fine-Tuning and Model Customization|Fine-Tuning and Model Customization]] |
-| 8.10 | Agentic AI Concepts | [[FDE/Phase8/Agentic AI Concepts|Agentic AI Concepts]], [[FDE/Phase8/Agentic AI|Agentic AI]] |
-| 8.11 | AI Agentic Workflows | [[FDE/Phase8/Agentic Workflows|Agentic Workflows]], [[FDE/Phase8/AI Workflow|AI Workflow]] |
-| 8.12 | AI SDLC | [[FDE/Phase8/AI SDLC and Evals|AI SDLC and Evals]], [[FDE/Phase8/MLOps|MLOps]], [[FDE/Phase8/LLMOps|LLMOps]], [[FDE/Phase8/GenAIOps|GenAIOps]] |
-| 8.13 | AI Connectors, Plugins & Copilot Extensions | [[FDE/Phase8/AI Connectors and Copilot Extensions|AI Connectors and Copilot Extensions]] |
-| 8.14 | Real-Time Multimodal & Voice AI | [[FDE/Phase8/Multimodal and Voice AI|Multimodal and Voice AI]], [[FDE/Phase8/Computer Vision|Computer Vision]], [[FDE/Phase8/NLP|NLP]] |
+| 8.1 | AI Engineering Foundations | [AI Engineering Foundations](AI%20Engineering%20Foundations.md), [Machine Learning](Machine%20Learning.md), [Predictive AI](Predictive%20AI.md) |
+| 8.2 | Deep Learning and Transformers | [Transformers](Transformers.md), [Deep Learning](Deep%20Learning.md) |
+| 8.3 | Data Ingestion and Cleaning | [Data Ingestion and Cleaning](Data%20Ingestion%20and%20Cleaning.md), [DataOps](DataOps.md) |
+| 8.4 | Data Labeling, Annotation & Active Learning | [Data Labeling and Active Learning](Data%20Labeling%20and%20Active%20Learning.md) |
+| 8.5 | Language Model, LLM, Prompting & Knowledge Augmentation | [Language Model](Language%20Model.md), [LLM](LLM.md), [AI Chatbots](AI%20Chatbots.md), [Tokenization, Context Windows and Parameters](Tokenization%2C%20Context%20Windows%20and%20Parameters.md), [Prompt Engineering and Structured Outputs](Prompt%20Engineering%20and%20Structured%20Outputs.md), [Generative UI](Generative%20UI.md), [Foundation Model Selection and Multi-LLM Routing](Foundation%20Model%20Selection%20and%20Multi-LLM%20Routing.md), [Knowledge Augmentation in Agentic AI system](Knowledge%20Augmentation%20in%20Agentic%20AI%20system.md), [RAG Comparisons](RAG%20Comparisons.md), [Zero-Indexing and Web-Augmented Generation](Zero-Indexing%20and%20Web-Augmented%20Generation.md) |
+| 8.6 | RAG Systems & Vector Search | [RAG](RAG.md), [What is RAG](What%20is%20RAG.md), [Why RAG](Why%20RAG.md), [Benefits of RAG](Benefits%20of%20RAG.md), [Limitations of RAG](Limitations%20of%20RAG.md), [Applications of RAG](Applications%20of%20RAG.md), [Why RAG, Benefits and Applications](Why%20RAG%2C%20Benefits%20and%20Applications.md), [Building RAG Systems](Building%20RAG%20Systems.md), [RAG Paradigms](RAG%20Paradigms.md), [Types of RAG](Types%20of%20RAG.md), [RAG Pipeline and Optimization](RAG%20Pipeline%20and%20Optimization.md), [RAG Chunking Strategies](RAG%20Chunking%20Strategies.md), [RAG Query Rewriting](RAG%20Query%20Rewriting.md), [RAG Reranking](RAG%20Reranking.md), [Hybrid Search RAG](Hybrid%20Search%20RAG.md), [RAG Indexing](RAG%20Indexing.md), [RAG Evaluation](RAG%20Evaluation.md), [RAG Guardrails](RAG%20Guardrails.md), [RAG Comparisons](RAG%20Comparisons.md), [Vector Embeddings and Search](Vector%20Embeddings%20and%20Search.md) |
+| 8.7 | Tool Calling, MCP & Agent Workflows | [Tool Calling and MCP](Tool%20Calling%20and%20MCP.md), [Model Context Protocol (MCP)](MCP.md), [MCP Host](MCP%20Host.md), [MCP Client](MCP%20Client.md), [MCP Server](MCP%20Server.md), [MCP Tools](MCP%20Tools.md), [MCP Resources](MCP%20Resources.md), [MCP Prompts](MCP%20Prompts.md), [Elicitation & Client Primitives](MCP%20Elicitation%20and%20Client%20Primitives.md), [Layers & JSON-RPC](MCP%20Layers%20and%20JSON-RPC.md), [Transports & Deployment](MCP%20Transports%20and%20Deployment.md), [MCP Data Layer](MCP%20Data%20Layer.md), [MCP Transport Layer](MCP%20Transport%20Layer.md), [MCP Statelessness & Discovery](MCP%20Statelessness%20and%20Discovery.md), [MCP Notifications & Subscriptions](MCP%20Notifications%20and%20Subscriptions.md), [MCP Data Layer Walkthrough](MCP%20Data%20Layer%20Walkthrough.md), [MCP SDK & Toolkit](MCP%20SDK%20and%20Development%20Toolkit.md), [MCP SDK v1](MCP%20SDK%20v1.md), [MCP SDK v2](MCP%20SDK%20v2.md), [MCP Inspector](MCP%20Inspector.md), [MCP Reference Servers](MCP%20Reference%20Servers.md), [MCP Server Design & Release](MCP%20Server%20Design%20and%20Release.md), [Agent2Agent Protocol](Agent2Agent%20Protocol.md), [Agent Communication Protocol](Agent%20Communication%20Protocol.md), [Universal Tool Calling Protocol](Universal%20Tool%20Calling%20Protocol.md), [Agent Identity and Delegated Authorization](Agent%20Identity%20and%20Delegated%20Authorization.md), [AI Agents](AI%20Agents.md) |
+| 8.8 | AI Architecture | [AI Architecture](AI%20Architecture.md), [Intent Routing](Intent%20Routing.md), [Knowledge Graph](KnowledgeGraph.md) |
+| 8.9 | Model Customization | [Fine-Tuning and Model Customization](Fine-Tuning%20and%20Model%20Customization.md) |
+| 8.10 | Gen AI, AI Agent & Agentic AI: Architecture and SDLC | [Unit 1 — Gen AI Architecture and SDLC References](Unit%201%20-%20Gen%20AI%20Architecture%20and%20SDLC%20References.md), [Generative AI](Generative%20AI.md), [AI Architecture](AI%20Architecture.md), [Asset Promotion as a Gate](Asset%20Promotion%20as%20a%20Gate.md), [AI Agent Harness](AI%20Agent%20Harness.md), [AI Agents](AI%20Agents.md), [Agentic AI Concepts](Agentic%20AI%20Concepts.md), [Agentic AI](Agentic%20AI.md), [Agent Orchestration](Agent%20Orchestration.md), [Agentic Orchestration](Agentic%20Orchestration.md), [Reasoning Models and Test-Time Compute](Reasoning%20Models%20and%20Test-Time%20Compute.md), [Autonomy Levels](Autonomy%20Levels.md), [Multi-Agent Failure Modes](Multi-Agent%20Failure%20Modes.md), [Agentic UX and Human Control](Agentic%20UX%20and%20Human%20Control.md), [AI SDLC Evolution and Differences](AI%20SDLC%20Evolution%20and%20Differences.md) |
+| 8.11 | AI Agentic Workflows | [Agentic Workflows](Agentic%20Workflows.md), [AI Workflow](AI%20Workflow.md), [Agentic Design Patterns](Agentic%20Design%20Patterns.md), [Agentic Evaluation Benchmarks](Agentic%20Evaluation%20Benchmarks.md), [Computer Use and Coding Agents](Computer%20Use%20and%20Coding%20Agents.md), [Agent Skills and Capability Packaging](Agent%20Skills%20and%20Capability%20Packaging.md) |
+| 8.12 | AI SDLC | [AI SDLC and Evals](AI%20SDLC%20and%20Evals.md), [AI SDLC Evolution and Differences](AI%20SDLC%20Evolution%20and%20Differences.md), [MLOps](MLOps.md), [LLMOps](LLMOps.md), [GenAIOps](GenAIOps.md), [Agent SLOs and Error Budgets](Agent%20SLOs%20and%20Error%20Budgets.md) |
+| 8.13 | AI Connectors, Plugins & Copilot Extensions | [AI Connectors and Copilot Extensions](AI%20Connectors%20and%20Copilot%20Extensions.md) |
+| 8.14 | Real-Time Multimodal & Voice AI | [Multimodal and Voice AI](Multimodal%20and%20Voice%20AI.md), [Computer Vision](Computer%20Vision.md), [NLP](NLP.md) |
+| 8.15 | Production RAG Systems Engineering (Capstone) | [Building RAG Systems](Building%20RAG%20Systems.md), [RAG Pipeline and Optimization](RAG%20Pipeline%20and%20Optimization.md), [Data Ingestion and Cleaning](Data%20Ingestion%20and%20Cleaning.md), [Vector Embeddings and Search](Vector%20Embeddings%20and%20Search.md), [LLMOps](LLMOps.md), [RAG Guardrails](RAG%20Guardrails.md), [Agentic Red-Teaming](Agentic%20Red-Teaming.md), [Agent Loop Budgets](Agent%20Loop%20Budgets.md) |
 
 ## Foundational AI notes
 
-[[FDE/Phase8/AI|AI]] · [[FDE/Phase8/Language Model|Language Model]] · [[FDE/Phase8/LLM|LLM]] · [[FDE/Phase8/RAG|RAG]] · [[FDE/Phase8/AI Agents|AI Agents]] · [[FDE/Phase8/Agentic AI|Agentic AI]] · [[FDE/Phase8/AI Chatbots|AI Chatbots]] · [[FDE/Phase8/Generative AI|Generative AI]] · [[FDE/Phase8/NLP|NLP]] · [[FDE/Phase8/Computer Vision|Computer Vision]] · [[FDE/Phase8/Types of AI|Types of AI]]
+[AI](AI.md) · [Language Model](Language%20Model.md) · [LLM](LLM.md) · [RAG](RAG.md) · [AI Agents](AI%20Agents.md) · [Agentic AI](Agentic%20AI.md) · [AI Chatbots](AI%20Chatbots.md) · [Generative AI](Generative%20AI.md) · [NLP](NLP.md) · [Computer Vision](Computer%20Vision.md) · [Types of AI](Types%20of%20AI.md)
 
 ## Ops notes
 
-[[FDE/Phase8/DataOps|DataOps]] · [[FDE/Phase8/MLOps|MLOps]] · [[FDE/Phase8/LLMOps|LLMOps]] · [[FDE/Phase8/GenAIOps|GenAIOps]] · [[FDE/Phase8/Data, AI and Specialized Domain Ops|Data, AI and Specialized Domain Ops]]
+[DataOps](DataOps.md) · [MLOps](MLOps.md) · [LLMOps](LLMOps.md) · [GenAIOps](GenAIOps.md) · [Data, AI and Specialized Domain Ops](Data%2C%20AI%20and%20Specialized%20Domain%20Ops.md)

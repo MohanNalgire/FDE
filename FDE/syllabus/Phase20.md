@@ -125,7 +125,7 @@
 - **20.5.3** Patient data handling and privacy
 	- PHI/PII minimization: extract only the fields the task needs; de-identify before prompts leave the private network
 	- minimize sensitive data exposure to external LLM providers (private endpoints, zero-data-retention / no-training agreements) and keep comprehensive audit trails: what was sent, what came back, which rule/model version decided
-	- consent, purpose limitation, retention and regulator evidence (HIPAA/GDPR-style controls; see [[FDE/syllabus/Phase12|Phase 12]])
+	- consent, purpose limitation, retention and regulator evidence (HIPAA/GDPR-style controls; see [Phase 12](Phase12.md))
 - **20.5.4** FDE application
 	- map the client's real triage/escalation workflow before proposing an agent; never let the agent book over an emergency path
 	- every specialty mapping and safety rule needs a clinical owner and a versioned evidence trail
@@ -140,7 +140,7 @@
 	- embedding-based routing and semantic similarity over intents (find a specialist / book / triage / emergency); extract provider names, specialties and relevant context into typed JSON
 	- calibrated confidence thresholds: map raw similarity scores to reliable confidence; abstain or clarify below threshold
 	- small-LLM fallback for ambiguous queries; timeout handling and graceful degradation to a safe default
-	- see the general pattern in [[FDE/syllabus/Phase8#8.8 Stage 8 · AI Architecture (Week 29)|Phase 8.8 intent routing]] and [[FDE/syllabus/Phase8#8.5 Stage 5 · LLM APIs, Prompting & Structured Outputs (Week 25)|8.5 structured outputs]]
+	- see the general pattern in [Phase 8.8 intent routing](Phase8b.md#88-stage-8--ai-architecture-week-29) and [8.5 structured outputs](Phase8b.md#85-stage-5--language-model-llm-prompting--knowledge-augmentation-week-25)
 - **20.6.2** Specialty reasoning engine
 	- deterministic symptom-to-specialty rules grounded in the healthcare taxonomy as the first, auditable layer
 	- LLM-based reasoning for ambiguous cases, constrained to the taxonomy and to retrieved clinical reference content (RAG)
@@ -149,7 +149,7 @@
 - **20.6.3** Safety mechanisms
 	- deterministic red-flag detection on **every** interaction (rule-based, not LLM-only), with emergency routing that bypasses appointment booking entirely
 	- safety override hierarchy: emergency path → deterministic rules → LLM reasoning → safe default/refusal; every override logged
-	- guardrails against unsafe advice, hallucinated providers and cross-patient data leakage (ties to [[FDE/syllabus/Phase12|Phase 12]] guardrails and red-teaming)
+	- guardrails against unsafe advice, hallucinated providers and cross-patient data leakage (ties to [Phase 12](Phase12.md) guardrails and red-teaming)
 - **20.6.4** Agent orchestration and Provider Agents
 	- LangGraph-based orchestration: a state machine over resolve → reason → safety check → clarify → act
 	- Provider Agents integrated through well-defined APIs and typed input/output contracts (tools: search providers, check availability, book, escalate)
@@ -157,14 +157,14 @@
 - **20.6.5** Evaluation framework
 	- labeled datasets with clinical-advisor ground truth; accuracy, precision, recall, F1 and calibration metrics
 	- regression testing on every rule/model/prompt change; red-flag recall is a blocking gate — never trade safety for throughput
-	- trajectory evals for routing and clarification paths, not only the final answer ([[FDE/syllabus/Phase10|Phase 10]])
+	- trajectory evals for routing and clarification paths, not only the final answer ([Phase 10](Phase10.md))
 - **20.6.6** Production monitoring & optimization
-	- monitor fallback rate, specialty override rate, red-flag escalations, calibration drift and production behavior against SLOs ([[FDE/syllabus/Phase16|Phase 16]])
+	- monitor fallback rate, specialty override rate, red-flag escalations, calibration drift and production behavior against SLOs ([Phase 16](Phase16.md))
 	- optimize latency, reliability, scalability and production readiness: model cascading, caching, small-to-frontier routing, workload isolation
-	- AWS managed AI/ML options: Bedrock for managed inference, SageMaker for training and deploying custom models ([[FDE/syllabus/Phase14#14.2 Stage 2 · Multi-Cloud AI Deployment Structures (Week 47)|Phase 14.2]])
+	- AWS managed AI/ML options: Bedrock for managed inference, SageMaker for training and deploying custom models ([Phase 14.2](Phase14.md#142-stage-2--multi-cloud-ai-deployment-structures-week-47))
 - **20.6.7** FDE application
 	- the safety case is the deliverable: show the client the rules, the eval evidence and the audit trail, not just a demo
-	- productize reusable patterns — intent resolver, safety gate, eval harness — across healthcare clients ([[FDE/syllabus/Phase19|Phase 19]])
+	- productize reusable patterns — intent resolver, safety gate, eval harness — across healthcare clients ([Phase 19](Phase19.md))
 
 ## 20.7 Stage 7 · Cross-Domain Playbook & Additional Verticals (Week 59)
 
@@ -190,4 +190,4 @@
 	- you do not need to be a domain expert to be trusted; you need a structured method and honest SME checkpoints
 	- map the domain before proposing architecture, and record assumptions and their owners
 
-> **See also:** [[FDE/Phase20/Banking|Banking domain note]], [[FDE/Phase20/Healthcare|Healthcare AI domain note]]
+> **See also:** [Banking domain note](../Phase20/Banking.md), [Healthcare AI domain note](../Phase20/Healthcare.md)

@@ -2,7 +2,7 @@
 
 > [← RAG](RAG.md) | [↑ FDE Index](../README.md) | [Phase 8 · AI Engineering](../syllabus/Phase8.md)
 
-> Companion note for [[FDE/syllabus/Phase8#8.5 Stage 5 · LM, LLM, RAG, LLM APIs, Prompting & Structured Outputs (Week 25)|Phase 8.5.19]].
+> Companion note for [Phase 8.6](../syllabus/Phase8b.md#86-stage-6--rag-systems--vector-search-week-26).
 
 A RAG pipeline is the end-to-end flow from raw data to grounded answers. Optimization focuses on retrieval quality, latency, cost, and safety.
 
@@ -10,25 +10,25 @@ A RAG pipeline is the end-to-end flow from raw data to grounded answers. Optimiz
 
 1. **Ingest:** load docs/data from sources.
 2. **Parse/clean:** extract text, remove noise, preserve structure/metadata.
-3. **Chunk:** split into retrieval units ([[FDE/Phase8/RAG Chunking Strategies|Chunking strategies]]).
+3. **Chunk:** split into retrieval units ([Chunking strategies](RAG%20Chunking%20Strategies.md)).
 4. **Embed:** convert chunks to vectors (for dense retrieval).
-5. **Index:** store vectors + metadata/keywords ([[FDE/Phase8/RAG Indexing|RAG indexing]]).
+5. **Index:** store vectors + metadata/keywords ([RAG indexing](RAG%20Indexing.md)).
 6. **Retrieve:** get candidates (dense/keyword/hybrid).
-7. **Rerank:** reorder candidates by relevance ([[FDE/Phase8/RAG Reranking|Reranking]]).
+7. **Rerank:** reorder candidates by relevance ([Reranking](RAG%20Reranking.md)).
 8. **Augment prompt:** assemble context + instructions + citations.
 9. **Generate:** LLM answers using retrieved evidence.
-10. **Evaluate/monitor:** measure quality and regressions ([[FDE/Phase8/RAG Evaluation|RAG evaluation]]).
+10. **Evaluate/monitor:** measure quality and regressions ([RAG evaluation](RAG%20Evaluation.md)).
 
 ## Optimization Levers
 
 | Stage | What to optimize |
 |---|---|
 | Chunking | Chunk size/overlap, structure-aware splitting, metadata |
-| Query | [[FDE/Phase8/RAG Query Rewriting|Query rewriting]], expansion, intent routing |
-| Retrieval | [[FDE/Phase8/Hybrid Search RAG|Hybrid search]], filters, top-k tuning |
-| Ranking | [[FDE/Phase8/RAG Reranking|Reranking]], dedupe, context compression |
+| Query | [Query rewriting](RAG%20Query%20Rewriting.md), expansion, intent routing |
+| Retrieval | [Hybrid search](Hybrid%20Search%20RAG.md), filters, top-k tuning |
+| Ranking | [Reranking](RAG%20Reranking.md), dedupe, context compression |
 | Prompting | Clear grounding instructions, citation format, "not found" fallback |
-| Safety | [[FDE/Phase8/RAG Guardrails|Guardrails]], access control, prompt-injection defenses |
+| Safety | [Guardrails](RAG%20Guardrails.md), access control, prompt-injection defenses |
 | Ops | Caching, latency budgets, token/cost tracking, observability |
 
 ## Practical Tuning Order
@@ -49,17 +49,17 @@ A RAG pipeline is the end-to-end flow from raw data to grounded answers. Optimiz
 
 ## Related
 
-- [[FDE/Phase8/RAG|RAG]]
-- [[FDE/Phase8/RAG Chunking Strategies|RAG Chunking Strategies]]
-- [[FDE/Phase8/RAG Query Rewriting|RAG Query Rewriting]]
-- [[FDE/Phase8/RAG Reranking|RAG Reranking]]
-- [[FDE/Phase8/Hybrid Search RAG|Hybrid Search RAG]]
-- [[FDE/Phase8/RAG Indexing|RAG Indexing]]
-- [[FDE/Phase8/RAG Evaluation|RAG Evaluation]]
-- [[FDE/Phase8/RAG Guardrails|RAG Guardrails]]
+- [RAG](RAG.md)
+- [RAG Chunking Strategies](RAG%20Chunking%20Strategies.md)
+- [RAG Query Rewriting](RAG%20Query%20Rewriting.md)
+- [RAG Reranking](RAG%20Reranking.md)
+- [Hybrid Search RAG](Hybrid%20Search%20RAG.md)
+- [RAG Indexing](RAG%20Indexing.md)
+- [RAG Evaluation](RAG%20Evaluation.md)
+- [RAG Guardrails](RAG%20Guardrails.md)
 
 ## Sources
 
-- [[FDE/syllabus/Phase8|Phase 8 syllabus]]
+- [Phase 8 syllabus](../syllabus/Phase8.md)
 - [Meilisearch — RAG types](https://www.meilisearch.com/blog/rag-types)
 - [Jagadeesan Ganesh — A Comprehensive Guide to RAG (Medium)](https://medium.com/@jagadeesan.ganesh/a-comprehensive-guide-to-retrieval-augmented-generation-rag-what-it-is-and-how-to-use-it-ebd5a0ca8a83)

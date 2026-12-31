@@ -2,7 +2,7 @@
 
 > [← LLM](LLM.md) | [↑ FDE Index](../README.md) | [AI Chatbots →](AI%20Chatbots.md)
 
-> Companion note for [[FDE/syllabus/Phase8#8.5 Stage 5 · LM, LLM, RAG, LLM APIs, Prompting & Structured Outputs (Week 25)|Phase 8.5.18]].
+> Companion note for [Phase 8.6](../syllabus/Phase8b.md#86-stage-6--rag-systems--vector-search-week-26).
 
 Retrieval-Augmented Generation (RAG) is a pattern where a model retrieves relevant information from external sources at query time and uses that retrieved context to generate a grounded response. Instead of relying only on parametric knowledge baked into model weights, RAG connects generation to a knowledge base (documents, databases, APIs, or search indexes).
 
@@ -10,7 +10,7 @@ Retrieval-Augmented Generation (RAG) is a pattern where a model retrieves releva
 
 - **Retrieve:** turn the user query into a search query (keyword, vector, or hybrid), then fetch the most relevant chunks from an external source.
 - **Augment:** add the retrieved evidence to the prompt/context window with instructions (for example, "answer only from context").
-- **Generate:** the [[FDE/Phase8/LLM|LLM]] produces the answer conditioned on the question plus retrieved context.
+- **Generate:** the [LLM](LLM.md) produces the answer conditioned on the question plus retrieved context.
 - **Optional post-steps:** cite sources, verify faithfulness, retry retrieval, or route to tools/workflows when retrieval is insufficient.
 
 RAG is an architecture pattern, not a single product. The retriever, index, reranker, prompt, and generator can all be swapped.
@@ -20,7 +20,7 @@ RAG is an architecture pattern, not a single product. The retriever, index, rera
 - **Knowledge cutoff / staleness:** base models do not know new or private data; RAG can retrieve current documents.
 - **Domain specificity:** customer policies, contracts, runbooks, and product docs live outside the model.
 - **Grounding:** answers can be tied to evidence, reducing unsupported claims.
-- **Cost and speed vs. retraining:** updating a corpus/index is usually cheaper and faster than [[FDE/Phase8/Fine-Tuning and Model Customization|fine-tuning]] for new facts.
+- **Cost and speed vs. retraining:** updating a corpus/index is usually cheaper and faster than [fine-tuning](Fine-Tuning%20and%20Model%20Customization.md) for new facts.
 - **Auditability:** retrieved chunks provide citations and a trace back to source documents.
 - **Access control:** retrieval can enforce per-tenant/per-document filters before context reaches the model.
 
@@ -28,8 +28,8 @@ RAG does **not** remove the need for evaluation. Bad retrieval, stale indexes, o
 
 ## How It Works
 
-1. **Ingest/index (offline):** load sources, clean them, chunk them, extract metadata, and store searchable representations (see [[FDE/Phase8/Data Ingestion and Cleaning|Data Ingestion and Cleaning]]).
-2. **Embed/index:** create dense vectors and/or lexical indexes for chunks (see [[FDE/Phase8/Vector Embeddings and Search|Vector Embeddings and Search]]).
+1. **Ingest/index (offline):** load sources, clean them, chunk them, extract metadata, and store searchable representations (see [Data Ingestion and Cleaning](Data%20Ingestion%20and%20Cleaning.md)).
+2. **Embed/index:** create dense vectors and/or lexical indexes for chunks (see [Vector Embeddings and Search](Vector%20Embeddings%20and%20Search.md)).
 3. **Query:** a user asks a question.
 4. **Retrieve:** find relevant chunks via semantic search, keyword search, or hybrid search.
 5. **Rerank/filter:** optionally rerank candidates and apply metadata/access-control filters.
@@ -76,7 +76,7 @@ The syllabus frames RAG maturity as three paradigms:
 | **Advanced RAG** | Adds pre-retrieval and post-retrieval optimizations: query rewriting, better chunking, hybrid search, reranking, context compression, citation/faithfulness checks. | Much better retrieval precision/recall; production-friendly. | More components and tuning; higher latency/cost than naive. |
 | **Modular RAG** | Composes RAG as configurable modules (router, retriever(s), reranker, memory, tools, evaluator, generator) that can be rearranged per task. | Flexible; supports agentic, multimodal, and domain-specific pipelines. | Highest design/ops complexity; needs clear interfaces and evals. |
 
-These paradigms are a useful maturity model. In practice, real systems also use specialized patterns (Self-RAG, Corrective RAG, Graph RAG, Agentic RAG, HyDE, etc.). See [[FDE/Phase8/Types of RAG|Types of RAG]] for a detailed catalogue.
+These paradigms are a useful maturity model. In practice, real systems also use specialized patterns (Self-RAG, Corrective RAG, Graph RAG, Agentic RAG, HyDE, etc.). See [Types of RAG](Types%20of%20RAG.md) for a detailed catalogue.
 
 ## Design Choices That Matter
 
@@ -103,7 +103,7 @@ These paradigms are a useful maturity model. In practice, real systems also use 
 - **RAG vs long-context LLMs:** long context can fit small corpora; RAG scales to large/changing knowledge and gives explicit retrieval control.
 - **RAG vs prompt engineering:** prompting shapes behavior; RAG supplies external evidence. Most production systems need both.
 - **RAG vs CAG (cache-augmented generation):** cache stable context for speed/cost; use RAG when knowledge is large, changing, or access-controlled.
-- **RAG vs MCP:** RAG retrieves knowledge; MCP connects models to tools/data sources/actions. They are complementary (see [[FDE/Phase8/Tool Calling and MCP|Tool Calling and MCP]]).
+- **RAG vs MCP:** RAG retrieves knowledge; MCP connects models to tools/data sources/actions. They are complementary (see [Tool Calling and MCP](Tool%20Calling%20and%20MCP.md)).
 - **GraphRAG vs Vector RAG:** vector RAG for semantic similarity over chunks; GraphRAG for entity/relationship-heavy multi-hop questions.
 - **Naive RAG vs Advanced RAG:** baseline single-pass vs optimized pipeline (query rewrite, hybrid retrieval, reranking, evals).
 
@@ -147,7 +147,7 @@ These paradigms are a useful maturity model. In practice, real systems also use 
 - **Citation theater:** answer cites chunks that do not actually support the claim.
 - **Security:** prompt injection in retrieved content; data leakage across tenants without filters.
 
-Mitigations include hybrid retrieval, reranking, metadata filters, strict grounding prompts, citation checks, and eval gates (see [[FDE/Phase8/AI Architecture|AI Architecture]] and [[FDE/Phase8/AI SDLC and Evals|AI SDLC and Evals]]).
+Mitigations include hybrid retrieval, reranking, metadata filters, strict grounding prompts, citation checks, and eval gates (see [AI Architecture](AI%20Architecture.md) and [AI SDLC and Evals](AI%20SDLC%20and%20Evals.md)).
 
 ## FDE Application
 
@@ -159,21 +159,23 @@ Mitigations include hybrid retrieval, reranking, metadata filters, strict ground
 
 ## Related
 
-- [[FDE/Phase8/Types of RAG|Types of RAG]]
-- [[FDE/Phase8/Vector Embeddings and Search|Vector Embeddings and Search]]
-- [[FDE/Phase8/Data Ingestion and Cleaning|Data Ingestion and Cleaning]]
-- [[FDE/Phase8/AI Architecture|AI Architecture]]
-- [[FDE/Phase8/Agentic Workflows|Agentic Workflows]]
-- [[FDE/Phase8/Prompt Engineering and Structured Outputs|Prompt Engineering and Structured Outputs]]
-- [[FDE/Phase8/LLM|LLM]]
-- [[FDE/Phase8/KnowledgeGraph|Knowledge Graph]]
+- [Types of RAG](Types%20of%20RAG.md)
+- [Vector Embeddings and Search](Vector%20Embeddings%20and%20Search.md)
+- [Data Ingestion and Cleaning](Data%20Ingestion%20and%20Cleaning.md)
+- [AI Architecture](AI%20Architecture.md)
+- [Agentic Workflows](Agentic%20Workflows.md)
+- [Prompt Engineering and Structured Outputs](Prompt%20Engineering%20and%20Structured%20Outputs.md)
+- [LLM](LLM.md)
+- [Knowledge Graph](KnowledgeGraph.md)
 
 ## Sources
 
+- OWASP GenAI Security Project, [Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/) ([2026 edition](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/)) — LLM01 Prompt Injection, LLM02 Sensitive Information Disclosure (PII leakage), LLM07 Misinformation, LLM09 Vector and Embedding Weaknesses; supports [8.10 §1.3.2](Phase8c%20%28Hands%20On%20Practical%29.md#810-stage-10--gen-ai-ai-agent--agentic-ai-architecture-and-sdlc-week-31).
+- Chip Huyen, [*AI Engineering*](https://www.oreilly.com/library/view/ai-engineering/9781098166298/), [Chapter 6: RAG and Agents](https://www.oreilly.com/library/view/ai-engineering/9781098166298/ch06.html) — RAG architecture, retrieval algorithms and retrieval optimization; supports [8.10 §1.3.1](Phase8c%20%28Hands%20On%20Practical%29.md#810-stage-10--gen-ai-ai-agent--agentic-ai-architecture-and-sdlc-week-31).
 - [Meilisearch - 14 types of RAG](https://www.meilisearch.com/blog/rag-types)
 - [DEV.to - RAG, CAG, KAG and Jev](https://dev.to/leolanese/rag-cag-kag-and-jev-from-rag-to-agentic-ai-systems-49bh)
 - [Jagadeesan Ganesh — A Comprehensive Guide to RAG (Medium)](https://medium.com/@jagadeesan.ganesh/a-comprehensive-guide-to-retrieval-augmented-generation-rag-what-it-is-and-how-to-use-it-ebd5a0ca8a83)
-- [[FDE/syllabus/Phase8|Phase 8 syllabus]]
+- [Phase 8 syllabus](../syllabus/Phase8.md)
 
 ---
 > [← LLM](LLM.md) | [↑ FDE Index](../README.md) | [AI Chatbots →](AI%20Chatbots.md)

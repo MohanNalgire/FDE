@@ -1,6 +1,6 @@
 # SDLC
 
-> [← Solution Engineer](../Phase17/Solution%20Engineer.html) | [↑ FDE Index](../README.md) | [Enterprise Software Architecture →](../Phase7/Enterprise%20Software%20Architecture.md)
+> [← Solution Engineer](../Phase17/Solution%20Engineer.md) | [↑ FDE Index](../README.md) | [Enterprise Software Architecture →](../Phase7/Enterprise%20Software%20Architecture.md)
 
 SDLC (Software Development Life Cycle) is the process used to plan, build, test, deploy, and maintain software.
 
@@ -20,9 +20,9 @@ SDLC (Software Development Life Cycle) is the process used to plan, build, test,
 
 ## Related
 - [DevOps](../Phase13/DevOps.md)
-- [Software Engineer](Software%20Engineer.html)
+- [Software Engineer](Software%20Engineer.md)
 - [Software Architecture](../Phase6/Software%20Architecture.md)
 
 ---
 
-> [← Solution Engineer](../Phase17/Solution%20Engineer.html) | [↑ FDE Index](../README.md) | [Enterprise Software Architecture →](../Phase7/Enterprise%20Software%20Architecture.md)
+> [← Solution Engineer](../Phase17/Solution%20Engineer.md) | [↑ FDE Index](../README.md) | [Enterprise Software Architecture →](../Phase7/Enterprise%20Software%20Architecture.md)

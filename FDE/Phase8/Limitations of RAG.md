@@ -2,7 +2,7 @@
 
 > [← RAG](RAG.md) | [↑ FDE Index](../README.md) | [Phase 8 · AI Engineering](../syllabus/Phase8.md)
 
-> Companion note for [[FDE/syllabus/Phase8#8.5 Stage 5 · LM, LLM, RAG, LLM APIs, Prompting & Structured Outputs (Week 25)|Phase 8.5.19]].
+> Companion note for [Phase 8.6](../syllabus/Phase8b.md#86-stage-6--rag-systems--vector-search-week-26).
 
 RAG improves grounding, but it does not guarantee correct answers. Quality depends on data, retrieval, and system design.
 
@@ -25,14 +25,14 @@ Use RAG when external knowledge is needed, but treat retrieval quality, evaluati
 
 ## Related
 
-- [[FDE/Phase8/Why RAG|Why RAG]]
-- [[FDE/Phase8/Benefits of RAG|Benefits of RAG]]
-- [[FDE/Phase8/RAG Evaluation|RAG Evaluation]]
-- [[FDE/Phase8/RAG Guardrails|RAG Guardrails]]
-- [[FDE/Phase8/RAG Pipeline and Optimization|RAG Pipeline and Optimization]]
-- [[FDE/Phase8/RAG|RAG]]
+- [Why RAG](Why%20RAG.md)
+- [Benefits of RAG](Benefits%20of%20RAG.md)
+- [RAG Evaluation](RAG%20Evaluation.md)
+- [RAG Guardrails](RAG%20Guardrails.md)
+- [RAG Pipeline and Optimization](RAG%20Pipeline%20and%20Optimization.md)
+- [RAG](RAG.md)
 
 ## Sources
 
-- [[FDE/syllabus/Phase8|Phase 8 syllabus]]
+- [Phase 8 syllabus](../syllabus/Phase8.md)
 - [Jagadeesan Ganesh — A Comprehensive Guide to RAG (Medium)](https://medium.com/@jagadeesan.ganesh/a-comprehensive-guide-to-retrieval-augmented-generation-rag-what-it-is-and-how-to-use-it-ebd5a0ca8a83)

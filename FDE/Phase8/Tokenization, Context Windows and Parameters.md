@@ -2,11 +2,11 @@
 
 > [← LLM](LLM.md) | [↑ FDE Index](../README.md) | [Phase 8 · AI Engineering](../syllabus/Phase8.md)
 
-> Companion note for [[FDE/syllabus/Phase8#8.5 Stage 5 · LM, LLM, RAG, LLM APIs, Prompting & Structured Outputs (Week 25)|Phase 8.5.6, 8.5.7, 8.5.8]].
+> Companion note for [Phase 8.5 · Unit 2 (2.4–2.6)](../syllabus/Phase8b.md#85-stage-5--language-model-llm-prompting--knowledge-augmentation-week-25).
 
 Tokenization, context windows, and decoding parameters determine what a model can see, how much it costs, and how it behaves.
 
-## Tokenization (8.5.6)
+## Tokenization (8.5 · Unit 2, 2.4)
 
 **Tokenization** converts text into tokens (subword units) that the model processes as integer IDs.
 
@@ -25,7 +25,7 @@ Tokenization, context windows, and decoding parameters determine what a model ca
 - Avoid unnecessary large context dumps.
 - Measure token usage during evals and production logging.
 
-## Context Windows (8.5.7)
+## Context Windows (8.5 · Unit 2, 2.5)
 
 The **context window** is the maximum amount of tokens a model can consider for a request (input + output, depending on provider/model).
 
@@ -35,11 +35,11 @@ The **context window** is the maximum amount of tokens a model can consider for 
 
 ### Design implications
 - Put critical instructions early and clearly.
-- Use retrieval ([[FDE/Phase8/RAG|RAG]]) to select relevant context instead of stuffing everything.
+- Use retrieval ([RAG](RAG.md)) to select relevant context instead of stuffing everything.
 - Reserve output budget (`max tokens`) for the response.
 - Track truncation and context-overflow errors.
 
-## Temperature and Generation Parameters (8.5.8)
+## Temperature and Generation Parameters (8.5 · Unit 2, 2.6)
 
 Decoding parameters control how the next token is selected.
 
@@ -65,11 +65,11 @@ Decoding parameters control how the next token is selected.
 
 ## Related
 
-- [[FDE/Phase8/LLM|LLM]]
-- [[FDE/Phase8/Prompt Engineering and Structured Outputs|Prompt Engineering and Structured Outputs]]
-- [[FDE/Phase8/RAG|RAG]]
-- [[FDE/Phase8/AI Architecture|AI Architecture]]
+- [LLM](LLM.md)
+- [Prompt Engineering and Structured Outputs](Prompt%20Engineering%20and%20Structured%20Outputs.md)
+- [RAG](RAG.md)
+- [AI Architecture](AI%20Architecture.md)
 
 ## Sources
 
-- [[FDE/syllabus/Phase8|Phase 8 syllabus]]
+- [Phase 8 syllabus](../syllabus/Phase8.md)

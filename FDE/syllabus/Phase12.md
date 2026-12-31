@@ -14,7 +14,7 @@
 - **12.1.4** Zero-Data-Retention (ZDR)
 - **12.1.5** Sensitive-domain data handling (e.g. healthcare PHI)
 	- minimize fields sent to external LLM providers; de-identify before prompts leave the private network; prefer private endpoints and ZDR / no-training agreements
-	- comprehensive audit trails for AI decisions: what was sent, what came back, which rule/model version decided, and who overrode it (see [[FDE/syllabus/Phase20|Phase 20]] and [[FDE/syllabus/Phase8#8.13 Stage 13 · AI Connectors, Plugins & Copilot Extensions (Week 34)|8.13 lifecycle]])
+	- comprehensive audit trails for AI decisions: what was sent, what came back, which rule/model version decided, and who overrode it (see [Phase 20](Phase20.md) and [8.13 lifecycle](Phase8c%20%28Hands%20On%20Practical%29.md#813-stage-13--ai-connectors-plugins--copilot-extensions-week-34))
 
 ## 12.2 Stage 2 · Authentication, RBAC & Credentials (Week 41)
 

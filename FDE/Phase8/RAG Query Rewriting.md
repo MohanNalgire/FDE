@@ -2,7 +2,7 @@
 
 > [← RAG](RAG.md) | [↑ FDE Index](../README.md) | [Phase 8 · AI Engineering](../syllabus/Phase8.md)
 
-> Companion note for [[FDE/syllabus/Phase8#8.5 Stage 5 · LM, LLM, RAG, LLM APIs, Prompting & Structured Outputs (Week 25)|Phase 8.5.18]].
+> Companion note for [Phase 8.6](../syllabus/Phase8b.md#86-stage-6--rag-systems--vector-search-week-26).
 
 Query rewriting transforms a user's raw question into a retrieval-friendly query. It improves retrieval when the original query is vague, short, conversational, or missing keywords.
 
@@ -46,10 +46,10 @@ Query rewriting transforms a user's raw question into a retrieval-friendly query
 
 ## Related
 
-- [[FDE/Phase8/RAG|RAG]]
-- [[FDE/Phase8/RAG Reranking|RAG Reranking]]
-- [[FDE/Phase8/Types of RAG|Types of RAG]]
-- [[FDE/Phase8/Prompt Engineering and Structured Outputs|Prompt Engineering and Structured Outputs]]
+- [RAG](RAG.md)
+- [RAG Reranking](RAG%20Reranking.md)
+- [Types of RAG](Types%20of%20RAG.md)
+- [Prompt Engineering and Structured Outputs](Prompt%20Engineering%20and%20Structured%20Outputs.md)
 
 ## Sources
 

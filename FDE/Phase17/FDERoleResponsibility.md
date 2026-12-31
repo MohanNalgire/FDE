@@ -56,12 +56,12 @@ A **Forward Deployed Engineer (FDE)** owns the technical outcome of a customer e
 
 ## Key Skills
 
-- Software engineering: [[SDLC]], system design, testing
-- Architecture: [[Software Architecture]], [[Enterprise Software Architecture]]
-- Integration: [[API]], [[API Architectures]], microservices, SOA
-- Data: SQL, data engineering, business analytics, [[DataOps]]
-- Cloud and ops: [[Cloud]], [[DevOps]], containers, CI/CD, IaC/scripting, observability and incident management
-- AI: [[AI]], [[LLM]], [[RAG]], AI agents
+- Software engineering: [SDLC](../Phase1/SDLC.md), system design, testing
+- Architecture: [Software Architecture](../Phase6/Software%20Architecture.md), [Enterprise Software Architecture](../Phase7/Enterprise%20Software%20Architecture.md)
+- Integration: [API](../Phase3/API.md), [API Architectures](../Phase3/API%20Architectures.md), microservices, SOA
+- Data: SQL, data engineering, business analytics, [DataOps](../Phase8/DataOps.md)
+- Cloud and ops: [Cloud](../Phase7/Cloud.md), [DevOps](../Phase13/DevOps.md), containers, CI/CD, IaC/scripting, observability and incident management
+- AI: [AI](../Phase8/AI.md), [LLM](../Phase8/LLM.md), [RAG](../Phase8/RAG.md), AI agents
 - Communication: solution design, demos, executive storytelling ([Solution Engineer](Solution%20Engineer.md))
 - Security: auth, RBAC, data governance
 - Domain: banking domain depth (payments, cash/liquidity, treasury, trade finance) for regulated-industry roles

@@ -13,7 +13,7 @@ A software engineer designs, builds, tests, and maintains software systems.
 ## Related
 - [Software Architecture](../Phase6/Software%20Architecture.md)
 - [SDLC](SDLC.md)
-- [Software Product Engineer](../Phase3/Software%20Product%20Engineer.html)
+- [Software Product Engineer](../Phase3/Software%20Product%20Engineer.md)
 
 ---
 

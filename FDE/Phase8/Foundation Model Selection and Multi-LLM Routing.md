@@ -2,11 +2,11 @@
 
 > [← Prompt Engineering and Structured Outputs](Prompt%20Engineering%20and%20Structured%20Outputs.md) | [↑ FDE Index](../README.md) | [Phase 8 · AI Engineering](../syllabus/Phase8.md)
 
-> Companion note for [[FDE/syllabus/Phase8#8.5 Stage 5 · LM, LLM, RAG, LLM APIs, Prompting & Structured Outputs (Week 25)|Phase 8.5.10, 8.5.12]].
+> Companion note for [Phase 8.5 · Unit 3 (3.7, 3.8)](../syllabus/Phase8b.md#85-stage-5--language-model-llm-prompting--knowledge-augmentation-week-25).
 
 Model choice is a product decision: balance quality, latency, cost, and compliance. Routing keeps that decision reversible.
 
-## Foundation Model Selection (8.5.12)
+## Foundation Model Selection (8.5 · Unit 3, 3.8)
 
 A **foundation model** is a broadly pretrained model (LLM or multimodal model) that can be adapted to many tasks via prompting, RAG, tool use, or fine-tuning.
 
@@ -31,7 +31,7 @@ A **foundation model** is a broadly pretrained model (LLM or multimodal model) t
 5. Choose default + fallback + routing rules.
 6. Re-evaluate when model versions/pricing change.
 
-## Strategy Pattern for Multi-LLM Routing (8.5.10)
+## Strategy Pattern for Multi-LLM Routing (8.5 · Unit 3, 3.7)
 
 Use a **Strategy pattern** so the application depends on a common LLM interface, not a vendor SDK.
 
@@ -64,11 +64,11 @@ Each provider adapter implements the same contract (OpenAI, Anthropic, Gemini, l
 
 ## Related
 
-- [[FDE/Phase8/LLM|LLM]]
-- [[FDE/Phase8/Prompt Engineering and Structured Outputs|Prompt Engineering and Structured Outputs]]
-- [[FDE/Phase8/Tokenization, Context Windows and Parameters|Tokenization, Context Windows and Parameters]]
-- [[FDE/Phase8/AI Architecture|AI Architecture]]
+- [LLM](LLM.md)
+- [Prompt Engineering and Structured Outputs](Prompt%20Engineering%20and%20Structured%20Outputs.md)
+- [Tokenization, Context Windows and Parameters](Tokenization%2C%20Context%20Windows%20and%20Parameters.md)
+- [AI Architecture](AI%20Architecture.md)
 
 ## Sources
 
-- [[FDE/syllabus/Phase8|Phase 8 syllabus]]
+- [Phase 8 syllabus](../syllabus/Phase8.md)

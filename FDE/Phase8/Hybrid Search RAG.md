@@ -2,7 +2,7 @@
 
 > [← RAG](RAG.md) | [↑ FDE Index](../README.md) | [Phase 8 · AI Engineering](../syllabus/Phase8.md)
 
-> Companion note for [[FDE/syllabus/Phase8#8.5 Stage 5 · LM, LLM, RAG, LLM APIs, Prompting & Structured Outputs (Week 25)|Phase 8.5.18]].
+> Companion note for [Phase 8.6](../syllabus/Phase8b.md#86-stage-6--rag-systems--vector-search-week-26).
 
 Hybrid search RAG combines lexical retrieval (keyword/BM25/full-text) and semantic retrieval (dense vectors) so the system can match both exact terms and meaning.
 
@@ -46,10 +46,10 @@ Hybrid search RAG combines lexical retrieval (keyword/BM25/full-text) and semant
 
 ## Related
 
-- [[FDE/Phase8/RAG|RAG]]
-- [[FDE/Phase8/Vector Embeddings and Search|Vector Embeddings and Search]]
-- [[FDE/Phase8/RAG Reranking|RAG Reranking]]
-- [[FDE/Phase8/KnowledgeGraph|Knowledge Graph]]
+- [RAG](RAG.md)
+- [Vector Embeddings and Search](Vector%20Embeddings%20and%20Search.md)
+- [RAG Reranking](RAG%20Reranking.md)
+- [Knowledge Graph](KnowledgeGraph.md)
 
 ## Sources
 

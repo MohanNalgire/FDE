@@ -2,7 +2,7 @@
 
 > [← FDE Index](../README.md) | [Phase 8 · AI Engineering](../syllabus/Phase8.md)
 
-> Companion note for [[FDE/syllabus/Phase8#8.7 Stage 7 · Tool Calling, MCP & Agent Workflows (Weeks 27–28)|Phase 8.7]], subtopic of 8.7.3.1.
+> Companion note for [Phase 8.7](../syllabus/Phase8b.md#87-stage-7--tool-calling-mcp--agent-workflows-weeks-2728), subtopic of 8.7.3.1.
 
 The Agent2Agent (A2A) protocol is an open standard for communication and interoperability between **independent agentic applications**. Google announced it in April 2025 with a large partner ecosystem, and Microsoft added support in Azure AI Foundry.
 
@@ -33,8 +33,8 @@ The Agent2Agent (A2A) protocol is an open standard for communication and interop
 
 ## Related
 
-- [[FDE/Phase8/MCP Alternatives and Protocol Landscape|MCP Alternatives and Protocol Landscape]]
-- [[FDE/Phase8/Agent Communication Protocol|Agent Communication Protocol]]
-- [[FDE/Phase8/Agentic AI|Agentic AI]]
-- [[FDE/Phase8/Agentic Workflows|Agentic Workflows]]
-- [[FDE/Phase8/Tool Calling and MCP|Tool Calling and MCP]]
+- [MCP Alternatives and Protocol Landscape](MCP%20Alternatives%20and%20Protocol%20Landscape.md)
+- [Agent Communication Protocol](Agent%20Communication%20Protocol.md)
+- [Agentic AI](Agentic%20AI.md)
+- [Agentic Workflows](Agentic%20Workflows.md)
+- [Tool Calling and MCP](Tool%20Calling%20and%20MCP.md)

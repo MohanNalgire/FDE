@@ -2,7 +2,7 @@
 
 > [← RAG](RAG.md) | [↑ FDE Index](../README.md) | [Phase 8 · AI Engineering](../syllabus/Phase8.md)
 
-> Companion note for [[FDE/syllabus/Phase8#8.5 Stage 5 · LM, LLM, RAG, LLM APIs, Prompting & Structured Outputs (Week 25)|Phase 8.5.19]].
+> Companion note for [Phase 8.6](../syllabus/Phase8b.md#86-stage-6--rag-systems--vector-search-week-26).
 
 **RAG (Retrieval-Augmented Generation)** is an AI pattern where a system retrieves relevant external information at query time and gives it to an LLM as context before generating a response.
 
@@ -37,14 +37,14 @@ LLMs are strong at language but can hallucinate, be outdated, or lack private/do
 
 ## Related
 
-- [[FDE/Phase8/RAG|RAG]]
-- [[FDE/Phase8/Why RAG, Benefits and Applications|Why RAG, Benefits and Applications]]
-- [[FDE/Phase8/RAG Paradigms|RAG Paradigms]]
-- [[FDE/Phase8/RAG Pipeline and Optimization|RAG Pipeline and Optimization]]
-- [[FDE/Phase8/Types of RAG|Types of RAG]]
+- [RAG](RAG.md)
+- [Why RAG, Benefits and Applications](Why%20RAG%2C%20Benefits%20and%20Applications.md)
+- [RAG Paradigms](RAG%20Paradigms.md)
+- [RAG Pipeline and Optimization](RAG%20Pipeline%20and%20Optimization.md)
+- [Types of RAG](Types%20of%20RAG.md)
 
 ## Sources
 
-- [[FDE/syllabus/Phase8|Phase 8 syllabus]]
+- [Phase 8 syllabus](../syllabus/Phase8.md)
 - [Meilisearch — RAG types](https://www.meilisearch.com/blog/rag-types)
 - [Jagadeesan Ganesh — A Comprehensive Guide to RAG (Medium)](https://medium.com/@jagadeesan.ganesh/a-comprehensive-guide-to-retrieval-augmented-generation-rag-what-it-is-and-how-to-use-it-ebd5a0ca8a83)

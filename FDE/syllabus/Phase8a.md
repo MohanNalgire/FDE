@@ -1,6 +1,6 @@
 # Phase 8A: AI Foundations & Data Pipeline
 
-> [← Phase 7](Phase7.md) | [↑ FDE Index](../../README.md) | [Phase 8B →](Phase8b.md)
+> [← Phase 7](Phase7.md) | [↑ Phase 8](Phase8.md) | [↑ FDE Index](../../README.md) | [Phase 8B →](Phase8b.md)
 
 - Part A of [Phase 8: AI Engineering](Phase8.md) (coverage map).
 - Stages 8.1–8.4: foundations, deep learning, data ingestion/cleaning, and labeling.
@@ -32,22 +32,22 @@
 ### UNIT 1: AI Landscape & Core Concepts
 
 - **1.1 AI, ML, DL and generative AI landscape**
-	- 1.1.1 What is AI — [AI](../Phase8/AI.md), [Types of AI](../Phase8/Types of AI.md)
-	- 1.1.2 What is ML — [Machine Learning](../Phase8/Machine Learning.md)
-	- 1.1.3 What is DL — [Deep Learning](../Phase8/Deep Learning.md)
-	- 1.1.4 What is generative AI / foundation models — [Generative AI](../Phase8/Generative AI.md)
+	- 1.1.1 What is AI — [AI](../Phase8/AI.md), [Types of AI](../Phase8/Types%20of%20AI.md)
+	- 1.1.2 What is ML — [Machine Learning](../Phase8/Machine%20Learning.md)
+	- 1.1.3 What is DL — [Deep Learning](../Phase8/Deep%20Learning.md)
+	- 1.1.4 What is generative AI / foundation models — [Generative AI](../Phase8/Generative%20AI.md)
 	- 1.1.5 Where LLMs sit — [LLM](../Phase8/LLM.md)
-- **1.2 AI models: algorithms vs. models** — [AI Models](../Phase8/AI Models.md)
-- **1.3 Math for AI** — [Math for AI](../Phase8/Math for AI.md)
+- **1.2 AI models: algorithms vs. models** — [AI Models](../Phase8/AI%20Engineering%20Foundations.md)
+- **1.3 Math for AI** — [Math for AI](../Phase8/AI%20Engineering%20Foundations.md)
 
 ### UNIT 2: ML Workflow & Evaluation
 
-- **2.1 Data manipulation** — [Data Manipulation](../Phase8/Data Manipulation.md)
-- **2.2 ML problem framing** — [Machine Learning](../Phase8/Machine Learning.md)
-- **2.3 Generative vs. discriminative models** — [Generative AI](../Phase8/Generative AI.md), [Predictive AI](../Phase8/Predictive AI.md)
-- **2.4 Classical ML with scikit-learn** — [Machine Learning](../Phase8/Machine Learning.md)
-- **2.5 Model evaluation, validation and metrics** — [AI SDLC and Evals](../Phase8/AI SDLC and Evals.md), [Machine Learning](../Phase8/Machine Learning.md)
-- **2.6 FDE application** — [AI Engineering Foundations](../Phase8/AI Engineering Foundations.md)
+- **2.1 Data manipulation** — [Data Manipulation](../Phase8/AI%20Engineering%20Foundations.md)
+- **2.2 ML problem framing** — [Machine Learning](../Phase8/Machine%20Learning.md)
+- **2.3 Generative vs. discriminative models** — [Generative AI](../Phase8/Generative%20AI.md), [Predictive AI](../Phase8/Predictive%20AI.md)
+- **2.4 Classical ML with scikit-learn** — [Machine Learning](../Phase8/Machine%20Learning.md)
+- **2.5 Model evaluation, validation and metrics** — [AI SDLC and Evals](../Phase8/AI%20SDLC%20and%20Evals.md), [Machine Learning](../Phase8/Machine%20Learning.md)
+- **2.6 FDE application** — [AI Engineering Foundations](../Phase8/AI%20Engineering%20Foundations.md)
 
 ## 8.2 Stage 2 · Deep Learning and Transformers (Week 22)
 
@@ -103,7 +103,7 @@
 
 ### UNIT 3: Model Training Workflow & FDE Use
 
-- **3.1 Model training** — [Deep Learning](../Phase8/Deep Learning.md)
+- **3.1 Model training** — [Deep Learning](../Phase8/Deep%20Learning.md)
 	- 3.1.1 What is model training?
 	- 3.1.2 Pretrained models and model hubs
 - **3.2 Pretrained model workflows**
@@ -145,7 +145,7 @@
 
 ### UNIT 1: Sources, Parsing & Entity/PII Handling
 
-- **1.1 Data sources and formats for AI** — [Data Ingestion and Cleaning](../Phase8/Data Ingestion and Cleaning.md)
+- **1.1 Data sources and formats for AI** — [Data Ingestion and Cleaning](../Phase8/Data%20Ingestion%20and%20Cleaning.md)
 	- 1.1.1 Structured, semi-structured, unstructured formats
 	- 1.1.2 Enterprise sources (document stores, warehouses, CRM/ERP, queues, object storage)
 	- 1.1.3 AI ingestion vs classic ETL (layout/metadata preserved for retrieval)
@@ -205,7 +205,7 @@
 
 ### UNIT 1: Labeling & Annotation Workflow
 
-- **1.1 Data labeling and annotation** — [Data Labeling and Active Learning](../Phase8/Data Labeling and Active Learning.md)
+- **1.1 Data labeling and annotation** — [Data Labeling and Active Learning](../Phase8/Data%20Labeling%20and%20Active%20Learning.md)
 	- 1.1.1 Data annotations and annotation guidelines
 	- 1.1.2 Annotation types (image, video, text, audio, sensor, segmentation, 3D point cloud, intent, sentiment)
 	- 1.1.3 Common challenges (sensitive data, subjective/bias interpretation, class overlap)

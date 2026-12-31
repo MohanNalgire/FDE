@@ -2,7 +2,7 @@
 
 > [← RAG](RAG.md) | [↑ FDE Index](../README.md) | [Phase 8 · AI Engineering](../syllabus/Phase8.md)
 
-> Companion note for [[FDE/syllabus/Phase8#8.5 Stage 5 · LM, LLM, RAG, LLM APIs, Prompting & Structured Outputs (Week 25)|Phase 8.5.19]].
+> Companion note for [Phase 8.6](../syllabus/Phase8b.md#86-stage-6--rag-systems--vector-search-week-26).
 
 RAG paradigms describe how mature the retrieval-generation workflow is: from a simple retrieve-then-generate pipeline to advanced and modular systems.
 
@@ -67,12 +67,12 @@ Builds RAG as composable modules (retrieve, route, rerank, tools, memory, genera
 
 ## Related
 
-- [[FDE/Phase8/What is RAG|What is RAG]]
-- [[FDE/Phase8/RAG Pipeline and Optimization|RAG Pipeline and Optimization]]
-- [[FDE/Phase8/Types of RAG|Types of RAG]]
-- [[FDE/Phase8/RAG|RAG]]
+- [What is RAG](What%20is%20RAG.md)
+- [RAG Pipeline and Optimization](RAG%20Pipeline%20and%20Optimization.md)
+- [Types of RAG](Types%20of%20RAG.md)
+- [RAG](RAG.md)
 
 ## Sources
 
-- [[FDE/syllabus/Phase8|Phase 8 syllabus]]
+- [Phase 8 syllabus](../syllabus/Phase8.md)
 - [Meilisearch — RAG types](https://www.meilisearch.com/blog/rag-types)

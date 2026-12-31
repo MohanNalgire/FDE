@@ -2,7 +2,7 @@
 
 > [← FDE Index](../README.md) | [Phase 8 · AI Engineering](../syllabus/Phase8.md)
 
-> Companion note for [[FDE/syllabus/Phase8#8.2 Stage 2 · Deep Learning and Transformers (Week 22)|Phase 8.2]].
+> Companion note for [Phase 8.2](../syllabus/Phase8a.md#82-stage-2--deep-learning-and-transformers-week-22).
 
 The transformer is the architecture underneath every LLM API. You don't need to train one from scratch, but you do need to debug, defend and price a model choice you understand underneath the API.
 
@@ -23,9 +23,9 @@ The transformer is the architecture underneath every LLM API. You don't need to 
 
 ## Related
 
-- [[FDE/Phase8/Deep Learning|Deep Learning]]
-- [[FDE/Phase8/LLM|LLM]]
-- [[FDE/Phase8/Language Model|Language Model]]
-- [[FDE/Phase8/NLP|NLP]]
-- [[FDE/Phase8/Computer Vision|Computer Vision]]
-- [[FDE/Phase8/AI Engineering Foundations|AI Engineering Foundations]]
+- [Deep Learning](Deep%20Learning.md)
+- [LLM](LLM.md)
+- [Language Model](Language%20Model.md)
+- [NLP](NLP.md)
+- [Computer Vision](Computer%20Vision.md)
+- [AI Engineering Foundations](AI%20Engineering%20Foundations.md)

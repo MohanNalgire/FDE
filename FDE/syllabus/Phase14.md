@@ -28,5 +28,5 @@
 - **14.2.3** AI Gateways
 - **14.2.4** Hybrid/Air-Gapped
 - **14.2.5** Managed AWS AI/ML options for LLM apps: Bedrock for managed model inference, SageMaker for training and deploying custom models; choose based on control, data residency and ops ownership
-- **14.2.6** Managed GCP agent deployment: Vertex AI Agent Engine / Gemini Enterprise Agent Runtime with persistent sessions and Memory Bank, Cloud Run/GKE alternatives, and A2A-exposed agents; see [[FDE/Phase7/GCP|GCP cloud note]]
+- **14.2.6** Managed GCP agent deployment: Vertex AI Agent Engine / Gemini Enterprise Agent Runtime with persistent sessions and Memory Bank, Cloud Run/GKE alternatives, and A2A-exposed agents; see [GCP cloud note](../Phase7/GCP.md)
 - **14.2.7** Managed Microsoft AI/ML options: Azure ML Studio for training/deploying models, Azure Cognitive Services (Vision/Language/Speech) for prebuilt AI capabilities, and DataRobot/AutoML platforms; choose managed service vs. custom build per client estate

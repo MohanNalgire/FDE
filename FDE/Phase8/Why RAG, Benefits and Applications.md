@@ -2,22 +2,22 @@
 
 > [← RAG](RAG.md) | [↑ FDE Index](../README.md) | [Phase 8 · AI Engineering](../syllabus/Phase8.md)
 
-> Companion note for [[FDE/syllabus/Phase8#8.5 Stage 5 · LM, LLM, RAG, LLM APIs, Prompting & Structured Outputs (Week 25)|Phase 8.5.19]].
+> Companion note for [Phase 8.6](../syllabus/Phase8b.md#86-stage-6--rag-systems--vector-search-week-26).
 
 This topic is split into separate notes:
 
-- [[FDE/Phase8/Why RAG|Why RAG]]
-- [[FDE/Phase8/Benefits of RAG|Benefits of RAG]]
-- [[FDE/Phase8/Applications of RAG|Applications of RAG]]
+- [Why RAG](Why%20RAG.md)
+- [Benefits of RAG](Benefits%20of%20RAG.md)
+- [Applications of RAG](Applications%20of%20RAG.md)
 
 ## Related
 
-- [[FDE/Phase8/What is RAG|What is RAG]]
-- [[FDE/Phase8/RAG|RAG]]
-- [[FDE/Phase8/RAG Comparisons|RAG Comparisons]]
-- [[FDE/Phase8/Types of RAG|Types of RAG]]
+- [What is RAG](What%20is%20RAG.md)
+- [RAG](RAG.md)
+- [RAG Comparisons](RAG%20Comparisons.md)
+- [Types of RAG](Types%20of%20RAG.md)
 
 ## Sources
 
-- [[FDE/syllabus/Phase8|Phase 8 syllabus]]
+- [Phase 8 syllabus](../syllabus/Phase8.md)
 - [Meilisearch — RAG types](https://www.meilisearch.com/blog/rag-types)

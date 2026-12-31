@@ -2,7 +2,7 @@
 
 > [← FDE Index](../README.md) | [Phase 8 · AI Engineering](../syllabus/Phase8.md)
 
-> Companion note for [[FDE/syllabus/Phase8#8.1 Stage 1 · AI Engineering Foundations (Week 21)|Phase 8.1]].
+> Companion note for [Phase 8.1](../syllabus/Phase8a.md#81-stage-1--ai-engineering-foundations-week-21).
 
 The foundations stage builds honest ML literacy before any LLM work: you cannot debug, defend or price a model you cannot measure.
 
@@ -20,8 +20,8 @@ The foundations stage builds honest ML literacy before any LLM work: you cannot 
 
 ## Related
 
-- [[FDE/Phase8/Machine Learning|Machine Learning]]
-- [[FDE/Phase8/Deep Learning|Deep Learning]]
-- [[FDE/Phase8/Predictive AI|Predictive AI]]
-- [[FDE/Phase8/Transformers|Transformers]]
-- [[FDE/syllabus/Phase8|Phase 8 · AI Engineering]]
+- [Machine Learning](Machine%20Learning.md)
+- [Deep Learning](Deep%20Learning.md)
+- [Predictive AI](Predictive%20AI.md)
+- [Transformers](Transformers.md)
+- [Phase 8 · AI Engineering](../syllabus/Phase8.md)

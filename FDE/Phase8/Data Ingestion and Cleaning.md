@@ -2,7 +2,7 @@
 
 > [← FDE Index](../README.md) | [Phase 8 · AI Engineering](../syllabus/Phase8.md)
 
-> Companion note for [[FDE/syllabus/Phase8#8.3 Stage 3 · Data Ingestion and Cleaning (Week 23)|Phase 8.3]].
+> Companion note for [Phase 8.3](../syllabus/Phase8a.md#83-stage-3--data-ingestion-and-cleaning-week-23).
 
 Customer data arrives dirty, in legacy formats, through channels you don't control - everything downstream inherits its quality.
 
@@ -28,8 +28,8 @@ Customer data arrives dirty, in legacy formats, through channels you don't contr
 
 ## Related
 
-- [[FDE/Phase8/DataOps|DataOps]]
-- [[FDE/Phase8/RAG|RAG]]
-- [[FDE/Phase8/Vector Embeddings and Search|Vector Embeddings and Search]]
-- [[FDE/Phase21/Data Engineering|Data Engineering]]
-- [[FDE/syllabus/Phase21|Phase 21 · Data Engineering & Business Analytics]]
+- [DataOps](DataOps.md)
+- [RAG](RAG.md)
+- [Vector Embeddings and Search](Vector%20Embeddings%20and%20Search.md)
+- [Data Engineering](../Phase21/Data%20Engineering.md)
+- [Phase 21 · Data Engineering & Business Analytics](../syllabus/Phase21.md)

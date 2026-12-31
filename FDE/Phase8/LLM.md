@@ -2,9 +2,9 @@
 
 > [← Language Model](Language%20Model.md) | [↑ FDE Index](../README.md) | [RAG →](RAG.md)
 
-> Companion note for [[FDE/syllabus/Phase8#8.5 Stage 5 · LM, LLM, RAG, LLM APIs, Prompting & Structured Outputs (Week 25)|Phase 8.5.2, 8.5.4, 8.5.5]].
+> Companion note for [Phase 8.5 · Unit 2 (2.1–2.3)](../syllabus/Phase8b.md#85-stage-5--language-model-llm-prompting--knowledge-augmentation-week-25).
 
-A Large Language Model (LLM) is a large neural [[FDE/Phase8/Language Model|language model]] trained on massive text/code corpora to predict the next token. With scale, it can perform many language tasks (summarization, Q&A, extraction, coding, reasoning-like patterns) through prompting.
+A Large Language Model (LLM) is a large neural [language model](Language%20Model.md) trained on massive text/code corpora to predict the next token. With scale, it can perform many language tasks (summarization, Q&A, extraction, coding, reasoning-like patterns) through prompting.
 
 ## What Is an LLM
 
@@ -46,7 +46,7 @@ Most modern LLMs are transformer-based (often decoder-only for chat/generation m
 
 ## Important Runtime Concepts
 
-- **Tokens:** billing and context units (see [[FDE/Phase8/Tokenization, Context Windows and Parameters|Tokenization, Context Windows and Parameters]]).
+- **Tokens:** billing and context units (see [Tokenization, Context Windows and Parameters](Tokenization%2C%20Context%20Windows%20and%20Parameters.md)).
 - **Context window:** max input+output context the model can attend to.
 - **Prompt/system instructions:** steer behavior, format, and constraints.
 - **Latency/cost:** driven by model size, prompt/output tokens, and provider settings.
@@ -64,7 +64,7 @@ Most modern LLMs are transformer-based (often decoder-only for chat/generation m
 - Context-window limits.
 - Sensitive to prompt ambiguity.
 
-Mitigations: retrieval ([[FDE/Phase8/RAG|RAG]]), tool use, structured outputs, evals, and guardrails.
+Mitigations: retrieval ([RAG](RAG.md)), tool use, structured outputs, evals, and guardrails.
 
 ## FDE Application
 
@@ -74,12 +74,13 @@ Mitigations: retrieval ([[FDE/Phase8/RAG|RAG]]), tool use, structured outputs, e
 
 ## Related
 
-- [[FDE/Phase8/Language Model|Language Model]]
-- [[FDE/Phase8/Tokenization, Context Windows and Parameters|Tokenization, Context Windows and Parameters]]
-- [[FDE/Phase8/Prompt Engineering and Structured Outputs|Prompt Engineering and Structured Outputs]]
-- [[FDE/Phase8/RAG|RAG]]
-- [[FDE/Phase8/AI Chatbots|AI Chatbots]]
-- [[FDE/Phase8/LLMOps|LLMOps]]
+- [LLM Architecture](LLM%20Architecture.md)
+- [Language Model](Language%20Model.md)
+- [Tokenization, Context Windows and Parameters](Tokenization%2C%20Context%20Windows%20and%20Parameters.md)
+- [Prompt Engineering and Structured Outputs](Prompt%20Engineering%20and%20Structured%20Outputs.md)
+- [RAG](RAG.md)
+- [AI Chatbots](AI%20Chatbots.md)
+- [LLMOps](LLMOps.md)
 
 ---
 > [← Language Model](Language%20Model.md) | [↑ FDE Index](../README.md) | [RAG →](RAG.md)

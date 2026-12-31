@@ -2,7 +2,7 @@
 
 > [← RAG](RAG.md) | [↑ FDE Index](../README.md) | [Phase 8 · AI Engineering](../syllabus/Phase8.md)
 
-> Companion note for [[FDE/syllabus/Phase8#8.5 Stage 5 · LM, LLM, RAG, LLM APIs, Prompting & Structured Outputs (Week 25)|Phase 8.5.18]] (RAG paradigms) and practical RAG architecture choices.
+> Companion note for [Phase 8.6](../syllabus/Phase8b.md#86-stage-6--rag-systems--vector-search-week-26) (RAG paradigms) and practical RAG architecture choices.
 
 This note catalogues common RAG architectures. The three syllabus paradigms are **Naive RAG**, **Advanced RAG**, and **Modular RAG**; the remaining patterns are specialized designs that usually build on one of those paradigms.
 
@@ -130,7 +130,7 @@ Sources:
 - Graph quality and freshness become critical dependencies.
 - Slower and more operationally complex than basic vector RAG.
 
-See also: [[FDE/Phase8/KnowledgeGraph|Knowledge Graph]].
+See also: [Knowledge Graph](KnowledgeGraph.md).
 
 ## 5. Self-RAG
 
@@ -424,12 +424,12 @@ See also: [[FDE/Phase8/KnowledgeGraph|Knowledge Graph]].
 
 ## Related
 
-- [[FDE/Phase8/RAG|RAG]]
-- [[FDE/Phase8/Vector Embeddings and Search|Vector Embeddings and Search]]
-- [[FDE/Phase8/AI Architecture|AI Architecture]]
-- [[FDE/Phase8/Agentic Workflows|Agentic Workflows]]
-- [[FDE/Phase8/KnowledgeGraph|Knowledge Graph]]
-- [[FDE/Phase8/AI SDLC and Evals|AI SDLC and Evals]]
+- [RAG](RAG.md)
+- [Vector Embeddings and Search](Vector%20Embeddings%20and%20Search.md)
+- [AI Architecture](AI%20Architecture.md)
+- [Agentic Workflows](Agentic%20Workflows.md)
+- [Knowledge Graph](KnowledgeGraph.md)
+- [AI SDLC and Evals](AI%20SDLC%20and%20Evals.md)
 
 ---
 > [← RAG](RAG.md) | [↑ FDE Index](../README.md) | [Phase 8 · AI Engineering](../syllabus/Phase8.md)

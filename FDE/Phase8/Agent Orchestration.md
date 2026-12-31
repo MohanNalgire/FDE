@@ -89,4 +89,4 @@ This separates concerns: agent teams build capability; platform teams enforce sa
 
 - IBM — What is AI agent orchestration?: https://www.ibm.com/think/topics/ai-agent-orchestration
 - Kestra — Agentic Orchestration vs Orchestrating Agents: What's the Difference?: https://kestra.io/resources/ai/agentic-orchestration-vs-orchestrating-agents
-- Related notes: [AI Agents](AI Agents.md), [Agentic AI](Agentic AI.md), [Agentic Workflows](Agentic Workflows.md), [Tool Calling and MCP](Tool Calling and MCP.md)
+- Related notes: [AI Agents](AI%20Agents.md), [Agentic AI](Agentic%20AI.md), [Agentic Workflows](Agentic%20Workflows.md), [Tool Calling and MCP](Tool%20Calling%20and%20MCP.md)

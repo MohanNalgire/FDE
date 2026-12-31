@@ -2,9 +2,9 @@
 
 > [← FDE Index](../README.md) | [Phase 8 · AI Engineering](../syllabus/Phase8.md)
 
-> Companion note for [[FDE/syllabus/Phase8#8.7 Stage 7 · Tool Calling, MCP & Agent Workflows (Weeks 27–28)|Phase 8.7]], subtopic of 8.7.3.1.
+> Companion note for [Phase 8.7](../syllabus/Phase8b.md#87-stage-7--tool-calling-mcp--agent-workflows-weeks-2728), subtopic of 8.7.3.1.
 
-The Agent Communication Protocol (ACP) is IBM's open protocol for communication between agents. It is an **agent-to-agent** protocol, like [[FDE/Phase8/Agent2Agent Protocol|A2A]], not a tool-calling protocol like [[FDE/Phase8/Tool Calling and MCP|MCP]].
+The Agent Communication Protocol (ACP) is IBM's open protocol for communication between agents. It is an **agent-to-agent** protocol, like [A2A](Agent2Agent%20Protocol.md), not a tool-calling protocol like [MCP](Tool%20Calling%20and%20MCP.md).
 
 ## Design characteristics
 
@@ -28,7 +28,7 @@ The Agent Communication Protocol (ACP) is IBM's open protocol for communication 
 
 ## Related
 
-- [[FDE/Phase8/MCP Alternatives and Protocol Landscape|MCP Alternatives and Protocol Landscape]]
-- [[FDE/Phase8/Agent2Agent Protocol|Agent2Agent Protocol]]
-- [[FDE/Phase8/Agentic AI|Agentic AI]]
-- [[FDE/Phase8/Tool Calling and MCP|Tool Calling and MCP]]
+- [MCP Alternatives and Protocol Landscape](MCP%20Alternatives%20and%20Protocol%20Landscape.md)
+- [Agent2Agent Protocol](Agent2Agent%20Protocol.md)
+- [Agentic AI](Agentic%20AI.md)
+- [Tool Calling and MCP](Tool%20Calling%20and%20MCP.md)

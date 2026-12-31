@@ -2,11 +2,11 @@
 
 > [← FDE Index](../README.md) | [Phase 8 · AI Engineering](../syllabus/Phase8.md)
 
-> Companion note for [[FDE/syllabus/Phase8#8.5 Stage 5 · LM, LLM, RAG, LLM APIs, Prompting & Structured Outputs (Week 25)|Phase 8.5.9, 8.5.11, 8.5.13–8.5.15, 8.5.17]].
+> Companion note for [Phase 8.5 · Unit 3 (3.1–3.4, 3.6)](../syllabus/Phase8b.md#85-stage-5--language-model-llm-prompting--knowledge-augmentation-week-25).
 
 Most FDE LLM work is: design a clear prompt contract, get reliable structured output, and operate it safely under latency/cost/rate-limit constraints.
 
-## System Prompts (8.5.9)
+## System Prompts (8.5 · Unit 3, 3.1)
 
 A **system prompt** defines the model's role, boundaries, and output contract.
 
@@ -23,7 +23,7 @@ A **system prompt** defines the model's role, boundaries, and output contract.
 - Separate policy/instructions from user content.
 - For RAG, instruct: "answer only from context; cite sources; say when unknown."
 
-## Prompt Engineering (8.5.13)
+## Prompt Engineering (8.5 · Unit 3, 3.2)
 
 Prompt engineering is the practice of designing prompts that produce consistent, testable outputs.
 
@@ -41,7 +41,7 @@ Prompt engineering is the practice of designing prompts that produce consistent,
 - Avoid hidden prompt changes in UI only.
 - Test against edge cases and adversarial inputs.
 
-## JSON Outputs (8.5.11)
+## JSON Outputs (8.5 · Unit 3, 3.3)
 
 JSON output makes LLM responses machine-readable.
 
@@ -50,7 +50,7 @@ JSON output makes LLM responses machine-readable.
 - Keep field names stable; version the schema when changing.
 - Prefer enums and constrained fields over free-text where possible.
 
-## Structured Output Reliability (8.5.14)
+## Structured Output Reliability (8.5 · Unit 3, 3.3)
 
 Structured output is only useful when it is valid.
 
@@ -67,7 +67,7 @@ Structured output is only useful when it is valid.
 - Wrong types/nulls.
 - Hallucinated enum values.
 
-## Streaming (8.5.15)
+## Streaming (8.5 · Unit 3, 3.4)
 
 **Streaming** returns model output incrementally (often via SSE) to reduce perceived latency.
 
@@ -76,7 +76,7 @@ Structured output is only useful when it is valid.
 - Handle cancellation, timeouts, and partial-response logging.
 - Do not mark a response "success" until final validation passes.
 
-## Operational Concerns (8.5.17)
+## Operational Concerns (8.5 · Unit 3, 3.6)
 
 | Concern | What to do |
 |---|---|
@@ -97,13 +97,13 @@ Structured output is only useful when it is valid.
 
 ## Related
 
-- [[FDE/Phase8/LLM|LLM]]
-- [[FDE/Phase8/Tokenization, Context Windows and Parameters|Tokenization, Context Windows and Parameters]]
-- [[FDE/Phase8/Foundation Model Selection and Multi-LLM Routing|Foundation Model Selection and Multi-LLM Routing]]
-- [[FDE/Phase8/RAG|RAG]]
-- [[FDE/Phase8/Agentic Workflows|Agentic Workflows]]
-- [[FDE/Phase8/AI Workflow|AI Workflow]]
+- [LLM](LLM.md)
+- [Tokenization, Context Windows and Parameters](Tokenization%2C%20Context%20Windows%20and%20Parameters.md)
+- [Foundation Model Selection and Multi-LLM Routing](Foundation%20Model%20Selection%20and%20Multi-LLM%20Routing.md)
+- [RAG](RAG.md)
+- [Agentic Workflows](Agentic%20Workflows.md)
+- [AI Workflow](AI%20Workflow.md)
 
 ## Sources
 
-- [[FDE/syllabus/Phase8|Phase 8 syllabus]]
+- [Phase 8 syllabus](../syllabus/Phase8.md)

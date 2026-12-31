@@ -2,7 +2,7 @@
 
 > [← FDE Index](../README.md) | [Phase 8 · AI Engineering](../syllabus/Phase8.md)
 
-> Companion note for [[FDE/syllabus/Phase8#8.4 Stage 4 · Data Labeling, Annotation & Active Learning (Week 24)|Phase 8.4]].
+> Companion note for [Phase 8.4](../syllabus/Phase8a.md#84-stage-4--data-labeling-data-annotation--active-learning-week-24).
 
 Golden datasets and SME corrections are the only reliable way to measure AI quality. This stage builds the human feedback loop into versioned data.
 
@@ -23,11 +23,11 @@ Golden datasets and SME corrections are the only reliable way to measure AI qual
 
 - The customer's domain experts are the labelers; respect their time.
 - Edge-case corrections become a versioned data flywheel, not one-off fixes.
-- This dataset feeds fine-tuning ([[FDE/syllabus/Phase8#8.9 Stage 9 · Model Customization (Week 30)|Phase 8.9]]) and evals ([[FDE/syllabus/Phase8#8.12 Stage 12 · AI SDLC (Week 33)|Phase 8.12]]).
+- This dataset feeds fine-tuning ([Phase 8.9](../syllabus/Phase8b.md#89-stage-9--model-customization-week-30)) and evals ([Phase 8.12](Phase8c%20%28Hands%20On%20Practical%29.md#812-stage-12--ai-sdlc-week-33)).
 
 ## Related
 
-- [[FDE/Phase8/Machine Learning|Machine Learning]]
-- [[FDE/Phase8/AI SDLC and Evals|AI SDLC and Evals]]
-- [[FDE/Phase8/Fine-Tuning and Model Customization|Fine-Tuning and Model Customization]]
-- [[FDE/Phase8/Data Ingestion and Cleaning|Data Ingestion and Cleaning]]
+- [Machine Learning](Machine%20Learning.md)
+- [AI SDLC and Evals](AI%20SDLC%20and%20Evals.md)
+- [Fine-Tuning and Model Customization](Fine-Tuning%20and%20Model%20Customization.md)
+- [Data Ingestion and Cleaning](Data%20Ingestion%20and%20Cleaning.md)

@@ -1,6 +1,6 @@
 # Software Product Engineer
 
-> [← Software Architecture](../Phase6/Software%20Architecture.md) | [↑ FDE Index](../README.md) | [Platform Engineer →](../Phase13/Platform%20Engineer.html)
+> [← Software Architecture](../Phase6/Software%20Architecture.md) | [↑ FDE Index](../README.md) | [Platform Engineer →](../Phase13/Platform%20Engineer.md)
 
 A software product engineer builds software with strong focus on product outcomes, user needs, and business impact.
 
@@ -11,9 +11,9 @@ A software product engineer builds software with strong focus on product outcome
 - Shipping and iterating based on feedback
 
 ## Related
-- [Software Engineer](../Phase1/Software%20Engineer.html)
+- [Software Engineer](../Phase1/Software%20Engineer.md)
 - [SDLC](../Phase1/SDLC.md)
 
 ---
 
-> [← Software Architecture](../Phase6/Software%20Architecture.md) | [↑ FDE Index](../README.md) | [Platform Engineer →](../Phase13/Platform%20Engineer.html)
+> [← Software Architecture](../Phase6/Software%20Architecture.md) | [↑ FDE Index](../README.md) | [Platform Engineer →](../Phase13/Platform%20Engineer.md)

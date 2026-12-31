@@ -2,7 +2,7 @@
 
 > [← FDE Index](../README.md) | [Phase 8 · AI Engineering](../syllabus/Phase8.md)
 
-> Companion note for [[FDE/syllabus/Phase8#8.11 Stage 11 · AI Agentic Workflows (Week 32)|Phase 8.11]].
+> Companion note for [Phase 8.11](Phase8c%20%28Hands%20On%20Practical%29.md#811-stage-11--agentic-workflows-week-32).
 
 The implementation layer that turns agent concepts into shipped, evaluated workflows.
 
@@ -42,8 +42,8 @@ Understand the problem → execute steps → adaptive tool use → iterate on re
 
 ## Related
 
-- [[FDE/Phase8/Agentic AI Concepts|Agentic AI Concepts]]
-- [[FDE/Phase8/AI Workflow|AI Workflow]]
-- [[FDE/Phase8/AI Agents|AI Agents]]
-- [[FDE/Phase8/Tool Calling and MCP|Tool Calling and MCP]]
-- [[FDE/Phase8/AI SDLC and Evals|AI SDLC and Evals]]
+- [Agentic AI Concepts](Agentic%20AI%20Concepts.md)
+- [AI Workflow](AI%20Workflow.md)
+- [AI Agents](AI%20Agents.md)
+- [Tool Calling and MCP](Tool%20Calling%20and%20MCP.md)
+- [AI SDLC and Evals](AI%20SDLC%20and%20Evals.md)

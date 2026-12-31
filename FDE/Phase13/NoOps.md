@@ -12,7 +12,7 @@ NoOps is an approach where infrastructure operations are highly automated, reduc
 ## Related
 - [DevOps](DevOps.md)
 - [Cloud](../Phase7/Cloud.md)
-- [Platform Engineer](Platform%20Engineer.html)
+- [Platform Engineer](Platform%20Engineer.md)
 
 ---
 
