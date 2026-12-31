@@ -60,7 +60,7 @@
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "README.md",
+                    "file": "FDE/syllabus/Phase8.md",
                     "mode": "source",
                     "source": false,
                     "backlinks": null,
@@ -68,7 +68,7 @@
                     "inlineTitle": null
                   },
                   "icon": "lucide-file",
-                  "title": "README"
+                  "title": "Phase8"
                 }
               }
             ],
@@ -230,7 +230,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "README.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -284,11 +283,12 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 449.5,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -309,6 +309,9 @@
   },
   "active": "df6061b4057ef842",
   "lastOpenFiles": [
+    "FDE/syllabus/Phase8.md",
+    "FDE/syllabus/Phase8a.md",
+    "copilot/copilot-conversations/agent__refer_this_If_you're_using_Quartz_+_Obsidian_+_GitHub@20261231_224754.md",
     "README.md",
     "copilot/copilot-conversations/agent__keep_the_table_columns_same_and_same_formatting_for_all@20261231_222521.md",
     "FDE/syllabus/Phase8c (Hands On Practical).md",
@@ -316,7 +319,6 @@
     "phase8c.md.bak",
     "copilot/copilot-conversations/agent__from_this_remove_the_unwanted_spaces_and_new_lines@20261231_221308.md",
     "audit_final2.ps1",
-    "FDE/syllabus/Phase8a.md",
     "FDE/syllabus/Phase8b.md",
     "mirror_diff.ps1",
     "audit_phase8.ps1",
@@ -324,7 +326,6 @@
     "fix_phase8c_links.ps1",
     "check_links2.ps1",
     "verify_dedupe.ps1",
-    "FDE/syllabus/Phase8.md",
     "verify_phase8_final.ps1",
     "fix_811_anchors.ps1",
     "FDE/Phase8/Unit 1 - Gen AI Architecture and SDLC References.md",
@@ -344,7 +345,6 @@
     "FDE/Phase8/LLM.md",
     "copilot/copilot-conversations/agent__check_phase8_and_phase8a_phase8b_files_and_link_them_properly@20261231_165852.md",
     "FDE/syllabus/Phase12.md",
-    "FDE/syllabus/Phase11.md",
     "copilot/copilot-conversations/attachments/copilot-image-cb0290aceb4bd831bbfdbae646d0ea8a3fa46f5b621ef9fa48235bf390abeb95.png",
     "quartz/public/tags/index-og-image.webp",
     "quartz/public/syllabus/index-og-image.webp",
