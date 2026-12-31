@@ -63,7 +63,7 @@ Zero-Indexing / Web-Augmented Generation retrieves live information at query tim
 - [RAG](RAG.md)
 - [RAG Comparisons](RAG%20Comparisons.md)
 - [RAG Guardrails](RAG%20Guardrails.md)
-- [Tool Calling and MCP](Tool%20Calling%20and%20MCP.md)
+- [Tool Calling](Tool%20Calling.md)
 
 ## Sources
 

@@ -13,7 +13,7 @@ A working catalogue of agentic patterns for FDE design reviews. Each pattern has
 | 1 | Prompt chaining | Fixed sequence of LLM steps with known order | Error propagation; no recovery between steps | Sequential nodes, typed Pydantic handoffs |
 | 2 | Routing | Unclear which path/knowledge source applies | Misclassification; silent wrong-handler answers | Cheap classifier/embedding router + confidence threshold + fallback |
 | 3 | Parallelization | Independent sub-tasks or multiple candidate answers | Fan-out cost; inconsistent aggregation | Sectioning (split) or voting (consensus) nodes |
-| 4 | Tool-using ReAct loop | Dynamic tool choice over multiple steps | Loops, tool misuse, injection via tool output | ReAct loop + [MCP](Tool%20Calling%20and%20MCP.md) tools + [budgets](Agent%20Loop%20Budgets.md) |
+| 4 | Tool-using ReAct loop | Dynamic tool choice over multiple steps | Loops, tool misuse, injection via tool output | ReAct loop + [MCP](Tool%20Calling.md) tools + [budgets](Agent%20Loop%20Budgets.md) |
 | 5 | Planner–executor | Complex task needs an explicit plan before acting | Stale plan after tool results change reality | Plan node → executor nodes → replan on mismatch |
 | 6 | Reflection / generator–critic | Quality needs self-check against explicit criteria | Self-affirmation bias; unbounded retries | Critic node with rubric + bounded revision count |
 | 7 | Supervisor–worker | Distinct specialist roles with one coordinator | Supervisor bottleneck; context copying overhead | [LangGraph](Agentic%20Workflows.md) supervisor + specialist subgraphs |

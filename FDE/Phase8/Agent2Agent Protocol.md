@@ -37,4 +37,4 @@ The Agent2Agent (A2A) protocol is an open standard for communication and interop
 - [Agent Communication Protocol](Agent%20Communication%20Protocol.md)
 - [Agentic AI](Agentic%20AI.md)
 - [Agentic Workflows](Agentic%20Workflows.md)
-- [Tool Calling and MCP](Tool%20Calling%20and%20MCP.md)
+- [Tool Calling](Tool%20Calling.md)

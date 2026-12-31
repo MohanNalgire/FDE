@@ -42,7 +42,7 @@ Anthropic's architectural distinction: **workflows** orchestrate LLMs and tools 
 - [AI Agents](AI%20Agents.md) · [Agentic AI](Agentic%20AI.md)
 - [Agent Infrastructure](Agent%20Infrastructure.md) · [Agent Observability](Agent%20Observability.md) · [Agent Deployment](Agent%20Deployment.md)
 - [Agent Skills and Capability Packaging](Agent%20Skills%20and%20Capability%20Packaging.md) · [Agent Loop Budgets](Agent%20Loop%20Budgets.md)
-- [Agentic Design Patterns](Agentic%20Design%20Patterns.md) · [Tool Calling and MCP](Tool%20Calling%20and%20MCP.md)
+- [Agentic Design Patterns](Agentic%20Design%20Patterns.md) · [Tool Calling](Tool%20Calling.md)
 - [AI SDLC Evolution and Differences](AI%20SDLC%20Evolution%20and%20Differences.md)
 - [Phase 8.10 syllabus](Phase8c%20%28Hands%20On%20Practical%29.md#810-stage-10--gen-ai-ai-agent--agentic-ai-architecture-and-sdlc-week-31)
 

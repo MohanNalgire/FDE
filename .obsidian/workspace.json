@@ -4,63 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "e49e4992afef0ee8",
+        "id": "fe0bb56ee3ba99bc",
         "type": "split",
         "children": [
           {
-            "id": "8488177ee11065d2",
+            "id": "7d99936347085e5f",
             "type": "tabs",
             "children": [
               {
-                "id": "befb4cfb97060a76",
-                "type": "leaf",
-                "pinned": true,
-                "state": {
-                  "type": "terminal:terminal",
-                  "state": {
-                    "terminal:terminal": {
-                      "cwd": "D:\\Obsidion_notes",
-                      "focus": false,
-                      "profile": {
-                        "args": [],
-                        "environment": [],
-                        "executable": "C:\\Windows\\System32\\cmd.exe",
-                        "followTheme": true,
-                        "name": "",
-                        "platforms": {
-                          "win32": true
-                        },
-                        "pythonExecutable": "",
-                        "restoreHistory": false,
-                        "rightClickAction": "copyPaste",
-                        "successExitCodes": [
-                          "0",
-                          "SIGINT",
-                          "SIGTERM"
-                        ],
-                        "terminalOptions": {
-                          "documentOverride": null
-                        },
-                        "type": "integrated",
-                        "win32Backend": "conpty"
-                      },
-                      "profileSourceId": "win32IntegratedDefault",
-                      "serial": null,
-                      "userTitle": ""
-                    }
-                  },
-                  "pinned": true,
-                  "icon": "terminal:tab-bezel",
-                  "title": "C:\\Windows\\System32\\cmd.exe"
-                }
-              },
-              {
-                "id": "cecdf8f252559238",
+                "id": "7df66736db4b3ace",
                 "type": "leaf",
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "FDE/syllabus/Phase8.md",
+                    "file": "FDE/syllabus/phase8c.md",
                     "mode": "source",
                     "source": false,
                     "backlinks": null,
@@ -68,18 +25,17 @@
                     "inlineTitle": null
                   },
                   "icon": "lucide-file",
-                  "title": "Phase8"
+                  "title": "phase8c"
                 }
               }
-            ],
-            "currentTab": 1
+            ]
           },
           {
-            "id": "71a87fa5bc2055aa",
+            "id": "d36015209dd75eb5",
             "type": "tabs",
             "children": [
               {
-                "id": "df6061b4057ef842",
+                "id": "2997cce20b17a38a",
                 "type": "leaf",
                 "pinned": true,
                 "state": {
@@ -283,12 +239,11 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 449.5,
-    "collapsed": true
+    "width": 449.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -307,19 +262,26 @@
       "terminal:Open terminal": false
     }
   },
-  "active": "df6061b4057ef842",
+  "active": "2997cce20b17a38a",
   "lastOpenFiles": [
-    "FDE/syllabus/Phase8.md",
+    "FDE/syllabus/phase8c.md",
     "FDE/syllabus/Phase8a.md",
+    "FDE/syllabus/Phase8b.md",
+    "FDE/Phase8/MCP SDK v1.md",
+    "FDE/Phase8/MCP Primitives.md",
+    "FDE/Phase8/MCP Transport Layer.md",
+    "FDE/Phase8/Tool Calling.md",
+    "FDE/Phase8/Tool Calling and MCP.md",
+    "FDE/syllabus/Phase8.md",
+    "copilot/copilot-conversations/agent__refer_this_web_document_and_write_proper_notes_httpswww.codersarts.comglos@20270101_002437.md",
+    "FDE/Phase8/RAG Comparisons.md",
     "copilot/copilot-conversations/agent__refer_this_If_you're_using_Quartz_+_Obsidian_+_GitHub@20261231_224754.md",
     "README.md",
     "copilot/copilot-conversations/agent__keep_the_table_columns_same_and_same_formatting_for_all@20261231_222521.md",
     "FDE/syllabus/Phase8c (Hands On Practical).md",
-    "FDE/syllabus/phase8c.md",
     "phase8c.md.bak",
     "copilot/copilot-conversations/agent__from_this_remove_the_unwanted_spaces_and_new_lines@20261231_221308.md",
     "audit_final2.ps1",
-    "FDE/syllabus/Phase8b.md",
     "mirror_diff.ps1",
     "audit_phase8.ps1",
     "verify_final.ps1",
@@ -335,16 +297,9 @@
     "FDE/Phase8/Agent Deployment.md",
     "FDE/Phase8/Agent Observability.md",
     "FDE/Phase8/Agent Infrastructure.md",
-    "FDE/Phase8/RAG Comparisons.md",
     "FDE/Phase8/RAG Paradigms.md",
     "FDE/Phase8/Types of RAG.md",
     "FDE/Phase8/LLM Architecture.md",
-    "FDE/Phase8/Augmentation Surfaces.md",
-    "FDE/Phase8/Zero-Indexing and Web-Augmented Generation.md",
-    "FDE/Phase8/RAG Pipeline and Optimization.md",
-    "FDE/Phase8/LLM.md",
-    "copilot/copilot-conversations/agent__check_phase8_and_phase8a_phase8b_files_and_link_them_properly@20261231_165852.md",
-    "FDE/syllabus/Phase12.md",
     "copilot/copilot-conversations/attachments/copilot-image-cb0290aceb4bd831bbfdbae646d0ea8a3fa46f5b621ef9fa48235bf390abeb95.png",
     "quartz/public/tags/index-og-image.webp",
     "quartz/public/syllabus/index-og-image.webp",

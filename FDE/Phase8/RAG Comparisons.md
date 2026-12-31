@@ -139,7 +139,7 @@ Record the choice in an ADR with cost, latency, freshness, residency, and evalua
 - [Types of RAG](Types%20of%20RAG.md)
 - [AI Architecture](AI%20Architecture.md)
 - [Fine-Tuning and Model Customization](Fine-Tuning%20and%20Model%20Customization.md)
-- [Tool Calling and MCP](Tool%20Calling%20and%20MCP.md)
+- [Tool Calling](Tool%20Calling.md)
 - [Knowledge Graph](KnowledgeGraph.md)
 
 ## Sources

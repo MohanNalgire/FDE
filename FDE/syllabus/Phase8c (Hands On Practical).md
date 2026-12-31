@@ -3,9 +3,11 @@
 > [← Phase 8B](Phase8b.md) | [↑ Phase 8](Phase8.md) | [↑ FDE Index](../../README.md) | [Phase 9 →](Phase9.md)
 
 - Part C of [Phase 8: AI Engineering](Phase8.md) (coverage map).
-- Stages 8.10–8.15: Gen AI / AI Agent / Agentic AI architecture and SDLC, agentic workflows, AI SDLC, connectors & copilot extensions, real-time multimodal & voice AI, and production RAG systems engineering capstone.
+- Stages 8.11–8.16: Gen AI / AI Agent / Agentic AI architecture and SDLC, agentic workflows, AI SDLC, connectors & copilot extensions, real-time multimodal & voice AI, and production RAG systems engineering capstone.
 
-## 8.10 Stage 10 · Gen AI, AI Agent & Agentic AI: Architecture and SDLC (Week 31)
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+## 8.11 Stage 11 · Gen AI, AI Agent & Agentic AI: Architecture and SDLC (Week 31)
 
 ![[Four Concepts - Architecture and SDLC.excalidraw]]
 
@@ -35,6 +37,7 @@
 >
 > **Book reference:** Jay Alammar & Maarten Grootendorst, *An Illustrated Guide to AI Agents* - reasoning models, memory, planning, multi-agent systems; AIMA (Russell & Norvig) - intelligent agents, search, planning, uncertainty, multi-agent foundations; Chip Huyen, *AI Engineering* - compound AI systems, evaluation, inference.
 
+------------------------------------------------------------------------
 ### UNIT 1: Generative AI Architecture & SDLC
 
 > Reference map with canonical sources for §1.1–1.5: [Unit 1 — Gen AI Architecture and SDLC References](../Phase8/Unit%201%20-%20Gen%20AI%20Architecture%20and%20SDLC%20References.md)
@@ -89,6 +92,7 @@
 		- production traces and user/HITL feedback feeding back into Development eval sets
 	- 1.5.3 Reference: [AWS Prescriptive Guidance — Understanding the GLOE Framework](https://docs.aws.amazon.com/prescriptive-guidance/latest/gen-ai-lifecycle-operational-excellence/understanding-gloe.html)
 
+------------------------------------------------------------------------
 ### UNIT 2: AI Agent Architecture & SDLC
 
 - **2.1 AI agent definition, taxonomy and agency** — [AI Agents](../Phase8/AI%20Agents.md), [Agency](../Phase8/Agency.md); builds on the chatbot→agent boundary in [8.5 §1.2.3](Phase8b.md#85-stage-5--language-model-llm-prompting--knowledge-augmentation-week-25) and tool use in [8.7 §1.1](Phase8b.md#87-stage-7--tool-calling-mcp--agent-workflows-weeks-2728)
@@ -111,6 +115,7 @@
 	- 2.5.4 Monitor: full execution traces + feedback attached to runs; production failures become eval cases
 	- 2.5.5 Ref: https://www.langchain.com/blog/the-agent-development-lifecycle
 
+------------------------------------------------------------------------
 ### UNIT 3: Agentic AI Fundamentals & Architectures
 
 - **3.1 What makes a system agentic** — [Agentic AI](../Phase8/Agentic%20AI.md), [Agentic AI Concepts](../Phase8/Agentic%20AI%20Concepts.md)
@@ -138,6 +143,7 @@
 	- 3.5.2 Game-theoretic framing of agent interaction
 	- 3.5.3 Role drift, duplicated work, handoff/context loss, looping/deadlock, cascading tool errors, emergent behaviour; containment via step budgets, supervisor veto, tracing
 
+------------------------------------------------------------------------
 ### UNIT 4: Agentic AI Governance, Assurance & SDLC
 
 - **4.1 Safety, governance and oversight** — responsible-AI gates and security automation are defined in [8.12 §1.6, §4.3](#812-stage-12--ai-sdlc-week-33); here the agent-specific control plane:
@@ -159,6 +165,7 @@
 	- 4.4.3 High-stakes rule: deterministic rule gates override probabilistic reasoning; sensitive data, approvals, human oversight
 	- 4.4.4 Refs: https://arxiv.org/html/2604.19818, https://arxiv.org/html/2603.18096, https://doi.org/10.20944/preprints202611.1115.v1
 
+------------------------------------------------------------------------
 ### UNIT 5: Agentic UX and Human Control
 
 - **5.1 Agentic UX and human control** — [Agentic UX and Human Control](../Phase8/Agentic%20UX%20and%20Human%20Control.md)
@@ -168,6 +175,7 @@
 	- 5.1.4 Approval-UX design
 	- 5.1.5 "What the agent did" summaries
 
+------------------------------------------------------------------------
 ### UNIT 6: FDE Application
 
 - **6.1 FDE application** — [AI SDLC Evolution and Differences](../Phase8/AI%20SDLC%20Evolution%20and%20Differences.md)
@@ -175,7 +183,9 @@
 	- 6.1.2 Write the one-page design brief: topology, eval gates, approval hooks, ops stack, ADR with rejected alternatives
 	- 6.1.3 Map safety/oversight topics to customer risk review and the handover runbook
 
-## 8.11 Stage 11 · Agentic Workflows (Week 32)
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+## 8.12 Stage 12 · Agentic Workflows (Week 32)
 
 > **Why:** Required for FDEs who ship agentic features - this is the implementation layer that turns concepts into working, evaluated workflows; depth needed per project, not exhaustive mastery of every pattern.
 >
@@ -199,6 +209,7 @@
 >
 > **Book reference:** Jay Alammar & Maarten Grootendorst, *An Illustrated Guide to AI Agents* - end-to-end agent patterns, memory, MCP, multi-agent, coding agents; Chip Huyen, *AI Engineering* - agent evaluation and production considerations.
 
+------------------------------------------------------------------------
 ### UNIT 1: Agentic Workflow Fundamentals & Core Loop
 
 > **Builds on:** [8.7 §3.1, §5.1–5.2](Phase8b.md#87-stage-7--tool-calling-mcp--agent-workflows-weeks-2728) and [8.10 §2.2–2.3](#810-stage-10--gen-ai-ai-agent--agentic-ai-architecture-and-sdlc-week-31). The core agent loop, tool calling and workflow-vs-agent choice are defined there; this stage turns them into implementable patterns.
@@ -206,6 +217,7 @@
 - **1.1 Agentic workflows vs. traditional automation** — [Agentic Workflows](../Phase8/Agentic%20Workflows.md) (RPA/rule-based vs. agentic, AOT vs. JIT, when a deterministic pipeline wins; see also [8.10 §3.3.3](#810-stage-10--gen-ai-ai-agent--agentic-ai-architecture-and-sdlc-week-31)).
 - **1.2 The agentic workflow loop (core agent loop)** — covered in [8.7 §5.1](Phase8b.md#87-stage-7--tool-calling-mcp--agent-workflows-weeks-2728) and [8.10 §2.2.2](#810-stage-10--gen-ai-ai-agent--agentic-ai-architecture-and-sdlc-week-31); here applied as the implementation loop with bounded iterations, timeout/cost budget, HITL gate and a worked multi-step IT-troubleshooting example.
 
+------------------------------------------------------------------------
 ### UNIT 2: Components, Patterns & Context/Memory
 
 - **2.1 Components of agentic workflows** — tools/tool calling in [8.7 §1.1–1.2](Phase8b.md#87-stage-7--tool-calling-mcp--agent-workflows-weeks-2728); memory/context in [8.8 §1.4](Phase8b.md#88-stage-8--ai-architecture-week-29) and [8.10 §2.2.3–2.2.4](#810-stage-10--gen-ai-ai-agent--agentic-ai-architecture-and-sdlc-week-31); multi-agent frameworks and orchestration in [8.8 §1.2](Phase8b.md#88-stage-8--ai-architecture-week-29) and [8.10 §3.4](#810-stage-10--gen-ai-ai-agent--agentic-ai-architecture-and-sdlc-week-31).
@@ -226,6 +238,7 @@
 - **2.4 When not to use an agent** — 2.4.1 Cost, latency and reliability arguments against agency (see [8.10 §3.1.1](#810-stage-10--gen-ai-ai-agent--agentic-ai-architecture-and-sdlc-week-31)).
 - **2.5 Context engineering for agents** — covered in [8.10 §2.2.3](#810-stage-10--gen-ai-ai-agent--agentic-ai-architecture-and-sdlc-week-31) (compaction, tool-output offloading, progressive disclosure, context rot).
 
+------------------------------------------------------------------------
 ### UNIT 3: AI Agent Harness, Agentic RAG & Evaluation
 
 - **3.1 Simple → advanced agentic systems and the agent harness** — [AI Agent Harness](../Phase8/AI%20Agent%20Harness.md); harness definition and responsibilities (§3.1.1–3.1.2) are covered in [8.10 §2.2](#810-stage-10--gen-ai-ai-agent--agentic-ai-architecture-and-sdlc-week-31); here: the progression and long-running harness pattern
@@ -238,6 +251,7 @@
 	- 3.3.2 Agentic eval benchmarks and sandboxed test environments — [Agentic Evaluation Benchmarks](../Phase8/Agentic%20Evaluation%20Benchmarks.md): τ-bench, SWE-bench, GAIA, WebArena/OSWorld; replayed tool sandboxes; task success, steps/resolution, cost/task, pass^k; contamination checks
 	- 3.3.3 Trajectory safety evals — [Agentic Evaluation Benchmarks](../Phase8/Agentic%20Evaluation%20Benchmarks.md): prompt-injection-triggered tool calls, unauthorized calls, loop/stop adherence, HITL escalation accuracy; see [Phase 12.3](Phase12.md#123-stage-3--ai-red-teaming--adversarial-security-week-42)
 
+------------------------------------------------------------------------
 ### UNIT 4: [Agent Infrastructure](../Phase8/Agent%20Infrastructure.md)
 
 - **4.1 [Agent infrastructure runtime](../Phase8/Agent%20Infrastructure.md)** — in build order: governed access → isolated runtime → durable state → platform choice
@@ -246,6 +260,7 @@
 	- 4.1.3 Job queues, background workers, durable checkpoints and state/memory (one run per conversation, follow-up policy, short-term history + governed long-term memory)
 	- 4.1.4 Scaling and platform choice: managed agent platform vs self-hosted orchestration; agent/tool registry and fleet-wide policy
 
+------------------------------------------------------------------------
 ### UNIT 5: [Agent Observability](../Phase8/Agent%20Observability.md)
 
 - **5.1 [Agent observability](../Phase8/Agent%20Observability.md)** — explain one run, then aggregate many runs
@@ -253,6 +268,7 @@
 	- 5.1.2 Token, cost and latency telemetry (TTFT/TPOT, p95/p99, cost per task); avoid span double-counting; alerts for runaway loops and cost anomalies
 	- 5.1.3 Drift and quality monitoring: tool-selection accuracy, task completion, guardrail block rate, grounding/citation drift; online evals feeding trajectory evals and regression suites
 
+------------------------------------------------------------------------
 ### UNIT 6: [Agent Deployment](../Phase8/Agent%20Deployment.md)
 
 - **6.1 [Agent deployment and release](../Phase8/Agent%20Deployment.md)** — version → eval gate → progressive rollout → rollback
@@ -260,12 +276,14 @@
 	- 6.1.2 Production smoke test → shadow mode → limited/HITL pilot → canary → progressive rollout, reviewed on traces, cost and per-slice evals (see 8.12 §1.5)
 	- 6.1.3 Rollback, kill switches and version retirement: capability-level disable without code deploy, pre-agreed triggers, incidents fed back into the eval suite
 
+------------------------------------------------------------------------
 ### UNIT 7: FDE Application
 
 - **7.1 FDE application**
 	- 7.1.1 Use pattern catalogue to justify architecture choices in ADRs
 	- 7.1.2 Validate patterns against implementation and evals
 
+------------------------------------------------------------------------
 ### UNIT 8: Agentic Application Archetypes
 
 - **8.1 Agentic application archetypes** — [Computer Use and Coding Agents](../Phase8/Computer%20Use%20and%20Coding%20Agents.md)
@@ -273,7 +291,9 @@
 	- 8.1.2 Coding agents: worktree/container isolation, test-and-diff verification, PR approval gates
 	- 8.1.3 When fixed automation beats both
 
-## 8.12 Stage 12 · AI SDLC (Week 33)
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+## 8.13 Stage 13 · AI SDLC (Week 33)
 
 > **Why:** Required for every FDE — the AI lifecycle changes the SDLC (data as dependency, evals as gates, model upgrades as releases) and FDEs must speak both languages to customers.
 >
@@ -299,6 +319,7 @@
 >
 > **Book reference:** Chip Huyen, *AI Engineering* — evaluation methodology, AI-as-judge, inference optimization, observability, feedback loops, and AI system design.
 
+------------------------------------------------------------------------
 ### UNIT 1: AI SDLC Foundations & Lifecycle
 
 > **Builds on:** [8.10 §1.4–1.5, §2.5, §4.1–4.2](#810-stage-10--gen-ai-ai-agent--agentic-ai-architecture-and-sdlc-week-31) and [8.11 §3.3, §5–6](#811-stage-11--agentic-workflows-week-32). GLOE, asset promotion, operating planes and agent rollout are defined there; this stage consolidates them into one delivery packet.
@@ -312,6 +333,7 @@
 - **1.7 Roles and RACI** — [AI SDLC and Evals](../Phase8/AI%20SDLC%20and%20Evals.md): 1.7.1 FDE, ML engineer, data engineer, security, customer SME.
 - **1.8 Four evolving SDLCs compared** — covered in [8.10 §1.4 + §2.5 + §4.2](#810-stage-10--gen-ai-ai-agent--agentic-ai-architecture-and-sdlc-week-31) and [AI SDLC Evolution and Differences](../Phase8/AI%20SDLC%20Evolution%20and%20Differences.md): AI/ML (data + training pipelines) → GenAI (prompts + grounding) → AI Agent (harness + trajectory evals) → Agentic AI (coordination + safety boundaries); pick the lightest gate set that fits the shipped artifact.
 
+------------------------------------------------------------------------
 ### UNIT 2: Agentic SDLC & AI-Assisted Delivery
 
 - **2.1 Agentic SDLC** — [AI Workflow](../Phase8/AI%20Workflow.md)
@@ -324,6 +346,7 @@
 	- 2.2.3 continuous evals in CI on configuration changes (prompts, skills, hooks, `CLAUDE.md`); hooks as approval gates; humans accountable at judgment gates
 	- 2.2.4 Ref: https://claude.com/resources/articles/the-ai-native-sdlc-playbook
 
+------------------------------------------------------------------------
 ### UNIT 3: XOps Landscape & Operating Models
 
 - **3.1 The XOps landscape** — [Data, AI and Specialized Domain Ops](../Phase8/Data%2C%20AI%20and%20Specialized%20Domain%20Ops.md)
@@ -433,6 +456,7 @@
 	- 3.10.5 caveat: this stack view is a teaching aid — in practice (LogicMonitor) these are parallel problem spaces for different teams, not layers to be climbed in order
 	- 3.10.6 Phase 8 owns this map; Phases 12, 15 and 16 own the security, cost and observability deep-dives
 
+------------------------------------------------------------------------
 ### UNIT 4: Deployment, Pipelines & DevSecOps
 
 - **4.1 Model deployment & MLOps pipeline (hands-on)** — [MLOps](../Phase8/MLOps.md); eval-gated promotion and the 6-asset immutable release bundle are defined in [8.10 §1.4.4](#810-stage-10--gen-ai-ai-agent--agentic-ai-architecture-and-sdlc-week-31) and [Asset Promotion as a Gate](../Phase8/Asset%20Promotion%20as%20a%20Gate.md)
@@ -450,6 +474,7 @@
 	- 4.3.3 compliance-driven development: evidence and approvals as pipeline gates, linked to the responsible-AI gates (1.6) and AISecOps (3.1) — see [Phase 12](Phase12.md)
 	- 4.3.4 no promotion without security, license/IP and governance sign-off
 
+------------------------------------------------------------------------
 ### UNIT 5: Emerging Tech Evaluation
 
 - **5.1 Emerging-technology evaluation** — [AI SDLC and Evals](../Phase8/AI%20SDLC%20and%20Evals.md)
@@ -457,6 +482,7 @@
 	- 5.1.2 run time-boxed evaluations with explicit success criteria and a publish/decide step; avoid novelty-driven adoption
 	- 5.1.3 agentic tech-radar "assess" items (out of scope for core FDE delivery): agentic RL / self-training agents, full A2A / AG-UI / AP2 protocol implementation specs, academic AGI taxonomy — revisit only when a customer engagement justifies them
 
+------------------------------------------------------------------------
 ### UNIT 6: FDE Application
 
 - **6.1 FDE application** — [AI SDLC and Evals](../Phase8/AI%20SDLC%20and%20Evals.md)
@@ -465,7 +491,9 @@
 	- 6.1.3 measure AI-adoption impact (cycle time, defect rate, PR lead time) and publish a developer enablement playbook for the customer team
 	- 6.1.4 mentor teams on AI-assisted development tools, coding copilots, automated testing and intelligent workflow automation
 
-## 8.13 Stage 13 · AI Connectors, Plugins & Copilot Extensions (Week 34)
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+## 8.14 Stage 14 · AI Connectors, Plugins & Copilot Extensions (Week 34)
 
 > **Why:** Highly required for FDEs - connectors/plugins are a common deliverable, bringing GenAI into the enterprise tools developers already use; depth needed is secure contract, auth and lifecycle, not every platform's marketplace steps.
 >
@@ -491,6 +519,7 @@
 >
 > **Book reference:** Chip Huyen, *AI Engineering* - tool use and agent interfaces; Jay Alammar & Maarten Grootendorst, *An Illustrated Guide to AI Agents* - MCP and tool-use patterns.
 
+------------------------------------------------------------------------
 ### UNIT 1: Connector Fundamentals & Platform Integrations
 
 - **1.1 Connector and extension concepts**
@@ -514,6 +543,7 @@
 	- 1.4.6 Snowflake as AI data platform (roles/role-transfer, semantic layer, query-backed tools, grounding, caching/cost governance) — see [Phase 21](Phase21.md)
 	- 1.4.7 Agent Skills / tool bundles — [Agent Skills and Capability Packaging](../Phase8/Agent%20Skills%20and%20Capability%20Packaging.md): versioned capability packages, explicit invocation contracts, least-privilege defaults, reuse across clients (see 8.11 §3.1.5)
 
+------------------------------------------------------------------------
 ### UNIT 2: Security & Lifecycle
 
 - **2.1 Security and credential management**
@@ -524,13 +554,16 @@
 - **2.2 Integration lifecycle management**
 	- 2.2.1 Sandbox → pilot → rollout, versioned releases, deprecation, support/runbook
 
+------------------------------------------------------------------------
 ### UNIT 3: FDE Application
 
 - **3.1 FDE application**
 	- 3.1.1 Package field-built integrations as reusable core connectors, not one-off scripts
 	- 3.1.2 Provide docs, sample prompts, troubleshooting, and enablement sessions for dev teams
 
-## 8.14 Stage 14 · Real-Time Multimodal & Voice AI (Week 37)
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+## 8.15 Stage 15 · Real-Time Multimodal & Voice AI (Week 37)
 
 > **Why:** Conditionally required for FDEs on multimodal/voice engagements - low-latency voice/vision is the product there; depth needed is streaming integration, not model training.
 >
@@ -554,6 +587,7 @@
 >
 > **Book reference:** Chip Huyen, *AI Engineering* - multimodal and production latency considerations; Jurafsky & Martin, *SLP3* - speech, ASR/TTS, dialogue systems.
 
+------------------------------------------------------------------------
 ### UNIT 1: Multimodal & Voice Fundamentals
 
 - **1.1 Multimodal AI fundamentals**
@@ -571,6 +605,7 @@
 - **1.5 Barge-in interruption**
 	- 1.5.1 Detect user speech during playback, cancel in-flight TTS, re-plan the turn
 
+------------------------------------------------------------------------
 ### UNIT 2: Vision & Agentic Video
 
 - **2.1 Vision parsing**
@@ -582,13 +617,16 @@
 	- 2.2.3 Latency, bandwidth and privacy trade-offs; blur/redact by default; log only what needed
 	- 2.2.4 Use cases (live monitoring, visual QA, remote assistance) and when a fixed rule beats an agent
 
+------------------------------------------------------------------------
 ### UNIT 3: FDE Application
 
 - **3.1 FDE application**
 	- 3.1.1 Integrate provider STT/TTS; measure end-to-end latency
 	- 3.1.2 Handle interruption safely; ground answers in enterprise data
 
-## 8.15 Stage 15 · Production RAG Systems Engineering (Capstone)
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+## 8.16 Stage 16 · Production RAG Systems Engineering (Capstone)
 
 > **Why:** End-to-end production RAG requires combining ingestion, retrieval, generation, evaluation, security, and deployment into one reliable system.
 >
@@ -596,6 +634,7 @@
 >
 > **See also:** [Building RAG Systems](../Phase8/Building%20RAG%20Systems.md), [RAG Pipeline and Optimization](../Phase8/RAG%20Pipeline%20and%20Optimization.md), [Data Ingestion and Cleaning](../Phase8/Data%20Ingestion%20and%20Cleaning.md), [Vector Embeddings and Search](../Phase8/Vector%20Embeddings%20and%20Search.md), [LLMOps](../Phase8/LLMOps.md), [RAG Guardrails](../Phase8/RAG%20Guardrails.md)
 
+------------------------------------------------------------------------
 ### UNIT 1: Foundations of Retrieval-Augmented Generation & Data Ingestion
 
 > **Builds on:** [8.3 §1–2](Phase8a.md#83-stage-3--data-ingestion-and-cleaning-week-23), [8.5 §4](Phase8b.md#85-stage-5--language-model-llm-prompting--knowledge-augmentation-week-25), [8.6 §1–2](Phase8b.md#86-stage-6--rag-systems--vector-search-week-26), [8.8 §1.1](Phase8b.md#88-stage-8--ai-architecture-week-29). Only capstone-only depth and the integration labs are listed here.
@@ -606,6 +645,7 @@
 - **1.4 Metadata Engineering** — covered in [8.3 §2.2](Phase8a.md#83-stage-3--data-ingestion-and-cleaning-week-23) and [8.6 §3.6](Phase8b.md#86-stage-6--rag-systems--vector-search-week-26); capstone depth: LLM-generated summaries, keywords and entity extraction as retrieval metadata.
 - **1.5 Practical Lab 1:** Building a Multi-Format Document Ingestion & Metadata Tagging Pipeline
 
+------------------------------------------------------------------------
 ### UNIT 2: Vector Representations, Embeddings & Vector Databases
 
 > **Builds on:** [8.6 §2–4](Phase8b.md#86-stage-6--rag-systems--vector-search-week-26).
@@ -615,6 +655,7 @@
 - **2.3 Vector Storage Systems** — store selection covered in [8.6 §4.1](Phase8b.md#86-stage-6--rag-systems--vector-search-week-26); capstone depth: pre-filtering vs. post-filtering mechanics across dedicated (Qdrant, Pinecone, Weaviate, Milvus), relational/hybrid (pgvector, MongoDB Atlas, Elasticsearch/OpenSearch) and embedded stores (ChromaDB, FAISS, LanceDB).
 - **2.4 Practical Lab 2:** Deploying a Vector Store with HNSW Indexing & Metadata Pre-Filtering
 
+------------------------------------------------------------------------
 ### UNIT 3: Advanced Retrieval & Query Optimization
 
 > **Builds on:** [8.6 §3.1, §3.4–3.5](Phase8b.md#86-stage-6--rag-systems--vector-search-week-26), [8.8 §1.3, §2.4–2.5](Phase8b.md#88-stage-8--ai-architecture-week-29).
@@ -625,6 +666,7 @@
 - **3.4 GraphRAG (Knowledge Graph + Vector Retrieval)** — covered in [8.8 §1.3](Phase8b.md#88-stage-8--ai-architecture-week-29), [8.5 §4.3](Phase8b.md#85-stage-5--language-model-llm-prompting--knowledge-augmentation-week-25) and [8.3 §1.5.3](Phase8a.md#83-stage-3--data-ingestion-and-cleaning-week-23); capstone depth: entity-relationship extraction and graph construction (Neo4j, Microsoft GraphRAG), multi-hop reasoning over subgraphs + vector chunks.
 - **3.5 Practical Lab 3:** Implementing Hybrid Search (BM25 + Dense) with Cross-Encoder Reranking
 
+------------------------------------------------------------------------
 ### UNIT 4: RAG Orchestration Frameworks, Generation & Agentic RAG
 
 > **Builds on:** [8.5 §3.1–3.3](Phase8b.md#85-stage-5--language-model-llm-prompting--knowledge-augmentation-week-25), [8.7 §3.1, §4.1](Phase8b.md#87-stage-7--tool-calling-mcp--agent-workflows-weeks-2728), [8.8 §1.4, §2.3](Phase8b.md#88-stage-8--ai-architecture-week-29), [8.11 §2.2.9, §3.1–3.2](#811-stage-11--agentic-workflows-week-32).
@@ -635,6 +677,7 @@
 - **4.4 Agentic RAG Patterns** — covered in [8.11 §2.2.9, §3.2](#811-stage-11--agentic-workflows-week-32); capstone depth: tool-calling retrievers and multi-source federation, Self-RAG and Corrective RAG (CRAG), HITL verification workflows.
 - **4.5 Practical Lab 4:** Building a Stateful, Citation-Backed Agentic RAG Pipeline with Corrective Fallback
 
+------------------------------------------------------------------------
 ### UNIT 5: Evaluation, Benchmarking & LLMOps Observability
 
 > **Builds on:** [8.4 §2.4](Phase8a.md#84-stage-4--data-labeling-data-annotation--active-learning-week-24), [8.6 §3.7](Phase8b.md#86-stage-6--rag-systems--vector-search-week-26), [8.11 §5](#811-stage-11--agentic-workflows-week-32), [8.12 §1.4, §3.6](#812-stage-12--ai-sdlc-week-33).
@@ -644,6 +687,7 @@
 - **5.3 Production Tracing & Observability** — covered in [8.11 §5](#811-stage-11--agentic-workflows-week-32) and [8.12 §3.6–3.8](#812-stage-12--ai-sdlc-week-33); RAG-specific spans: distributed retrieval/generation tracing, token usage, cost per query, TTFT, and Langfuse / LangSmith / Arize Phoenix / OpenTelemetry.
 - **5.4 Practical Lab 5:** Setting Up Automated Ragas Evaluation & End-to-End Query Tracing
 
+------------------------------------------------------------------------
 ### UNIT 6: Enterprise Security, Governance & Guardrails
 
 > **Builds on:** [8.3 §1.4](Phase8a.md#83-stage-3--data-ingestion-and-cleaning-week-23), [8.6 §3.6](Phase8b.md#86-stage-6--rag-systems--vector-search-week-26), [8.10 §1.3, §4.1](#810-stage-10--gen-ai-ai-agent--agentic-ai-architecture-and-sdlc-week-31), [8.12 §1.6, §4.3](#812-stage-12--ai-sdlc-week-33).
@@ -653,6 +697,7 @@
 - **6.3 AI Safety & Guardrails** — prompt injection and governance covered in [8.10 §1.3.2, §4.1](#810-stage-10--gen-ai-ai-agent--agentic-ai-architecture-and-sdlc-week-31) and [8.6 §1.1.5](Phase8b.md#86-stage-6--rag-systems--vector-search-week-26); capstone depth: direct and indirect injection in retrieved documents, topical guardrails and output moderation (NeMo Guardrails, Guardrails AI, Llama Guard), plus [Agentic Red-Teaming](../Phase8/Agentic%20Red-Teaming.md) (poisoned-doc → unauthorized tool call, cross-tenant exfiltration, tool poisoning; release gate on [Phase 12.3](Phase12.md#123-stage-3--ai-red-teaming--adversarial-security-week-42)).
 - **6.4 Practical Lab 6:** Enforcing Multi-Tenant RBAC Filtering & Prompt Injection Guardrails
 
+------------------------------------------------------------------------
 ### UNIT 7: Cloud Architecture, Scaling & Production Deployment
 
 > **Builds on:** [8.3 §2.3](Phase8a.md#83-stage-3--data-ingestion-and-cleaning-week-23), [8.5 §3.4, §3.7](Phase8b.md#85-stage-5--language-model-llm-prompting--knowledge-augmentation-week-25), [8.9 §2.3](Phase8b.md#89-stage-9--model-customization-week-30), [8.10 §1.4.3–1.4.4](#810-stage-10--gen-ai-ai-agent--agentic-ai-architecture-and-sdlc-week-31).

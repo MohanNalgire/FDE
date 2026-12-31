@@ -67,7 +67,7 @@ MCP is a powerful connector standard, but a production MCP deployment is a suppl
 ## Related
 
 - [MCP Alternatives and Protocol Landscape](MCP%20Alternatives%20and%20Protocol%20Landscape.md)
-- [Tool Calling and MCP](Tool%20Calling%20and%20MCP.md)
-- [Tool calling](Tool%20Calling%20and%20MCP.md) – safe read/write execution
+- [Tool Calling](Tool%20Calling.md)
+- [Tool calling](Tool%20Calling.md) – safe read/write execution
 - [RAG Guardrails](RAG%20Guardrails.md) – injection through retrieved content
 - [AI Connectors and Copilot Extensions](AI%20Connectors%20and%20Copilot%20Extensions.md)

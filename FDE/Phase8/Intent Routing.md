@@ -41,5 +41,5 @@ Intent routing is the defining hybrid-orchestration decision for an agentic plat
 
 - [AI Architecture](AI%20Architecture.md)
 - [RAG](RAG.md)
-- [Tool Calling and MCP](Tool%20Calling%20and%20MCP.md)
+- [Tool Calling](Tool%20Calling.md)
 - [Agentic Workflows](Agentic%20Workflows.md)

@@ -150,7 +150,7 @@ Full README audit and cross-check against the phase files is done. Here's everyt
 | 8.4 | [[FDE/Phase8/Data Labeling and Active Learning\|Data Labeling and Active Learning]] |
 | 8.5 | [[FDE/Phase8/Prompt Engineering and Structured Outputs\|Prompt Engineering and Structured Outputs]] |
 | 8.6 | [[FDE/Phase8/Vector Embeddings and Search\|Vector Embeddings and Search]] |
-| 8.7 | [[FDE/Phase8/Tool Calling and MCP\|Tool Calling and MCP]] |
+| 8.7 | [[Tool Calling\|Tool Calling and MCP]] |
 | 8.8 | [[FDE/Phase8/AI Architecture\|AI Architecture]] · [[FDE/Phase8/Intent Routing\|Intent Routing]] |
 | 8.9 | [[FDE/Phase8/Fine-Tuning and Model Customization\|Fine-Tuning and Model Customization]] |
 | 8.10 | [[FDE/Phase8/Agentic AI Concepts\|Agentic AI Concepts]] |

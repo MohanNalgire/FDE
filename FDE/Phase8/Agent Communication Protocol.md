@@ -4,7 +4,7 @@
 
 > Companion note for [Phase 8.7](../syllabus/Phase8b.md#87-stage-7--tool-calling-mcp--agent-workflows-weeks-2728), subtopic of 8.7.3.1.
 
-The Agent Communication Protocol (ACP) is IBM's open protocol for communication between agents. It is an **agent-to-agent** protocol, like [A2A](Agent2Agent%20Protocol.md), not a tool-calling protocol like [MCP](Tool%20Calling%20and%20MCP.md).
+The Agent Communication Protocol (ACP) is IBM's open protocol for communication between agents. It is an **agent-to-agent** protocol, like [A2A](Agent2Agent%20Protocol.md), not a tool-calling protocol like [MCP](Tool%20Calling.md).
 
 ## Design characteristics
 
@@ -31,4 +31,4 @@ The Agent Communication Protocol (ACP) is IBM's open protocol for communication 
 - [MCP Alternatives and Protocol Landscape](MCP%20Alternatives%20and%20Protocol%20Landscape.md)
 - [Agent2Agent Protocol](Agent2Agent%20Protocol.md)
 - [Agentic AI](Agentic%20AI.md)
-- [Tool Calling and MCP](Tool%20Calling%20and%20MCP.md)
+- [Tool Calling](Tool%20Calling.md)

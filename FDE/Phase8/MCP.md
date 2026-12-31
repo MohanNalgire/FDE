@@ -114,7 +114,7 @@ A **host** (the LLM app) creates one **client** per **server**. Each client spea
 
 ## Related
 
-- [Tool Calling and MCP](Tool%20Calling%20and%20MCP.md)
+- [Tool Calling](Tool%20Calling.md)
 - [Intent Routing](Intent%20Routing.md)
 - [RAG Comparisons](RAG%20Comparisons.md)
 - [Agent2Agent Protocol](Agent2Agent%20Protocol.md)

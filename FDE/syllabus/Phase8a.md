@@ -5,6 +5,8 @@
 - Part A of [Phase 8: AI Engineering](Phase8.md) (coverage map).
 - Stages 8.1–8.4: foundations, deep learning, data ingestion/cleaning, and labeling.
 
+------------------------------------------------------------------------
+------------------------------------------------------------------------
 ## 8.1 Stage 1 · AI Engineering Foundations (Week 21)
 
 > **Why:** Required for every FDE - you cannot set a baseline, judge a model claim, or defend an AI decision without ML literacy; depth needed is working intuition plus honest evaluation, not research-level math.
@@ -29,6 +31,7 @@
 >
 > **Book reference:** AIMA (Russell & Norvig) - foundations of AI, search/logic/probability/ML overview; Chip Huyen, *AI Engineering* Ch. 1-2 - from ML to foundation models and AI engineering mindset.
 
+------------------------------------------------------------------------
 ### UNIT 1: AI Landscape & Core Concepts
 
 - **1.1 AI, ML, DL and generative AI landscape**
@@ -40,6 +43,7 @@
 - **1.2 AI models: algorithms vs. models** — [AI Models](../Phase8/AI%20Engineering%20Foundations.md)
 - **1.3 Math for AI** — [Math for AI](../Phase8/AI%20Engineering%20Foundations.md)
 
+------------------------------------------------------------------------
 ### UNIT 2: ML Workflow & Evaluation
 
 - **2.1 Data manipulation** — [Data Manipulation](../Phase8/AI%20Engineering%20Foundations.md)
@@ -49,6 +53,8 @@
 - **2.5 Model evaluation, validation and metrics** — [AI SDLC and Evals](../Phase8/AI%20SDLC%20and%20Evals.md), [Machine Learning](../Phase8/Machine%20Learning.md)
 - **2.6 FDE application** — [AI Engineering Foundations](../Phase8/AI%20Engineering%20Foundations.md)
 
+------------------------------------------------------------------------
+------------------------------------------------------------------------
 ## 8.2 Stage 2 · Deep Learning and Transformers (Week 22)
 
 > **Why:** Required for any FDE working with LLMs - you cannot debug, defend or price a model choice you don't understand beneath the API; depth needed is architecture literacy and hands-on small-model work, not pretraining at scale.
@@ -69,6 +75,7 @@
 >
 > **Book reference:** Sebastian Raschka, *Build a Large Language Model (From Scratch)* - tokenization, attention, GPT architecture, pretraining, finetuning; Jurafsky & Martin, *SLP3* - neural nets, transformers, pretrained LMs; AIMA - deep learning background.
 
+------------------------------------------------------------------------
 ### UNIT 1: Neural Network & Training Fundamentals
 
 - **1.1 Neural network fundamentals**
@@ -86,6 +93,7 @@
 	- 1.2.3 GPU utilization
 	- 1.2.4 Overfitting controls (dropout, early stopping, augmentation)
 
+------------------------------------------------------------------------
 ### UNIT 2: Architectures & Transformers
 
 - **2.1 Architecture landscape**
@@ -101,6 +109,7 @@
 	- 2.2.4 Transformer types (bidirectional, GPT/generative pre-trained, autoregressive, multimodal, vision transformers)
 	- 2.2.5 Transformer variants (encoder-only, decoder-only, encoder-decoder; trade-offs)
 
+------------------------------------------------------------------------
 ### UNIT 3: Model Training Workflow & FDE Use
 
 - **3.1 Model training** — [Deep Learning](../Phase8/Deep%20Learning.md)
@@ -117,6 +126,8 @@
 	- 3.4.1 Read model cards and benchmark claims critically
 	- 3.4.2 Know when to train vs. when to call an API
 
+------------------------------------------------------------------------
+------------------------------------------------------------------------
 ## 8.3 Stage 3 · Data Ingestion and Cleaning (Week 23)
 
 > **Why:** Required for every customer-facing AI build - ingestion quality caps everything downstream; you must be able to build pluggable, idempotent adapters for dirty legacy data.
@@ -143,6 +154,7 @@
 >
 > **Book reference:** Chip Huyen, *AI Engineering* - dataset engineering, data quality, data processing for foundation models.
 
+------------------------------------------------------------------------
 ### UNIT 1: Sources, Parsing & Entity/PII Handling
 
 - **1.1 Data sources and formats for AI** — [Data Ingestion and Cleaning](../Phase8/Data%20Ingestion%20and%20Cleaning.md)
@@ -164,6 +176,7 @@
 	- 1.5.4 Confidence scores, human review, versioned entity schema
 	- 1.5.5 Extraction vs redaction boundary
 
+------------------------------------------------------------------------
 ### UNIT 2: Pipeline Quality, Metadata & Incremental Sync
 
 - **2.1 Idempotent batch/stream ETL pipelines**
@@ -181,6 +194,8 @@
 	- 2.5.1 Pluggable per-customer adapters; safe under retries
 	- 2.5.2 Every stored row traceable to source document
 
+------------------------------------------------------------------------
+------------------------------------------------------------------------
 ## 8.4 Stage 4 · Data Labeling, Data Annotation & Active Learning (Week 24)
 
 > **Why:** Required for every FDE shipping measured AI - golden sets and SME corrections are what make quality auditable; you must design the loop even if you don't run the labeling at scale.
@@ -203,6 +218,7 @@
 >
 > **Book reference:** Chip Huyen, *AI Engineering* - data annotation, synthesis, active learning, and data-centric iteration.
 
+------------------------------------------------------------------------
 ### UNIT 1: Labeling & Annotation Workflow
 
 - **1.1 Data labeling and annotation** — [Data Labeling and Active Learning](../Phase8/Data%20Labeling%20and%20Active%20Learning.md)
@@ -211,6 +227,7 @@
 	- 1.1.3 Common challenges (sensitive data, subjective/bias interpretation, class overlap)
 	- 1.1.4 SME annotation guidelines (label schema, examples, decision boundaries)
 
+------------------------------------------------------------------------
 ### UNIT 2: Quality, Active Learning & Datasets
 
 - **2.1 Inter-annotator agreement (Cohen's Kappa)**

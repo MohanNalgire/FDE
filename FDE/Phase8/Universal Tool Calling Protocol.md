@@ -32,5 +32,5 @@ The Universal Tool Calling Protocol (UTCP) is an open protocol for letting an ag
 ## Related
 
 - [MCP Alternatives and Protocol Landscape](MCP%20Alternatives%20and%20Protocol%20Landscape.md)
-- [Tool Calling and MCP](Tool%20Calling%20and%20MCP.md)
+- [Tool Calling](Tool%20Calling.md)
 - [MCP Security and Limitations](MCP%20Security%20and%20Limitations.md)

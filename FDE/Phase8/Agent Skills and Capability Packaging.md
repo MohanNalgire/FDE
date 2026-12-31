@@ -47,5 +47,5 @@ Field-built agent capabilities should ship as versioned, least-privilege package
 
 - [AI Connectors and Copilot Extensions](AI%20Connectors%20and%20Copilot%20Extensions.md)
 - [MCP Server Design and Release](MCP%20Server%20Design%20and%20Release.md)
-- [Tool Calling and MCP](Tool%20Calling%20and%20MCP.md)
+- [Tool Calling](Tool%20Calling.md)
 - [Agent Loop Budgets](Agent%20Loop%20Budgets.md)

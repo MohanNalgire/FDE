@@ -141,6 +141,7 @@ SDKs commonly serve **both eras from one deployment** (Python SDK v2 `Client` pr
 ## Related
 
 - [Model Context Protocol (MCP)](MCP.md)
+- [MCP Primitives (2.3.2)](MCP%20Primitives.md)
 - [MCP Data Layer (2.3.1.1)](MCP%20Data%20Layer.md)
 - [MCP Transport Layer (2.3.1.2)](MCP%20Transport%20Layer.md)
 - [MCP Statelessness and Discovery](MCP%20Statelessness%20and%20Discovery.md)

@@ -3624,7 +3624,7 @@ If you want the cleanest structure:
    - 8.12 Unit 1 -> 8.3, [[FDE/Phase8/Building RAG Systems]], [[FDE/Phase8/Data Ingestion and Cleaning]]
    - 8.12 Unit 2 -> 8.6, [[FDE/Phase8/Vector Embeddings and Search]]
    - 8.12 Unit 3 -> [[FDE/Phase8/Hybrid Search RAG]], [[FDE/Phase8/RAG Query Rewriting]], [[FDE/Phase8/RAG Reranking]]
-   - 8.12 Unit 4 -> 8.7/8.10, [[FDE/Phase8/Agentic Workflows]], [[FDE/Phase8/Tool Calling and MCP]]
+   - 8.12 Unit 4 -> 8.7/8.10, [[FDE/Phase8/Agentic Workflows]], [[Tool Calling]]
    - 8.12 Unit 5 -> 8.11.1-8.11.3, [[FDE/Phase8/RAG Evaluation]], [[FDE/Phase8/LLMOps]]
    - 8.12 Unit 6 -> 8.11.4/8.11.5/8.11.7, [[FDE/Phase8/RAG Guardrails]]
    - 8.12 Unit 7 -> 8.11.6/8.11.9/8.11.10, Phase 2/4 infra notes

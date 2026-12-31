@@ -103,7 +103,7 @@ These paradigms are a useful maturity model. In practice, real systems also use 
 - **RAG vs long-context LLMs:** long context can fit small corpora; RAG scales to large/changing knowledge and gives explicit retrieval control.
 - **RAG vs prompt engineering:** prompting shapes behavior; RAG supplies external evidence. Most production systems need both.
 - **RAG vs CAG (cache-augmented generation):** cache stable context for speed/cost; use RAG when knowledge is large, changing, or access-controlled.
-- **RAG vs MCP:** RAG retrieves knowledge; MCP connects models to tools/data sources/actions. They are complementary (see [Tool Calling and MCP](Tool%20Calling%20and%20MCP.md)).
+- **RAG vs MCP:** RAG retrieves knowledge; MCP connects models to tools/data sources/actions. They are complementary (see [Tool Calling](Tool%20Calling.md)).
 - **GraphRAG vs Vector RAG:** vector RAG for semantic similarity over chunks; GraphRAG for entity/relationship-heavy multi-hop questions.
 - **Naive RAG vs Advanced RAG:** baseline single-pass vs optimized pipeline (query rewrite, hybrid retrieval, reranking, evals).
 

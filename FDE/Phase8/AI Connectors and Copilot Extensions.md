@@ -40,7 +40,7 @@ FDEs are often hired to ship AI connectors and reusable plugins/extensions that 
 
 ## Related
 
-- [Tool Calling and MCP](Tool%20Calling%20and%20MCP.md)
+- [Tool Calling](Tool%20Calling.md)
 - [MCP Security and Limitations](MCP%20Security%20and%20Limitations.md)
 - [AI Agents](AI%20Agents.md)
 - [AI SDLC and Evals](AI%20SDLC%20and%20Evals.md)

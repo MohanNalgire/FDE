@@ -97,7 +97,7 @@ more message: Internal error: Free usage limit reached. Connect a provider or su
 - **8.7.3** now separates the layers properly: model-to-tool (function calling, MCP, UTCP, REST/URL, webhooks) vs. agent-to-agent (A2A, ACP, ANP), and names ANP as the Agent Network Protocol (open networks, HTTP + W3C DIDs).
 - Corrected MCP facts: JSON-RPC 2.0, introduced by Anthropic (Nov 2024), now under the Agentic AI Foundation / Linux Foundation; stdio vs. Streamable HTTP (which replaced HTTP+SSE in the 2025-03-26 spec); server primitives (tools/resources/prompts) vs. client primitives (elicitation/sampling/roots).
 - Annotated ACP as merged into A2A (August 2025) in 8.7.3.1, and added the ANP distinction to the protocol landscape line.
-- Added a link to [[FDE/Phase8/Tool Calling and MCP|Tool Calling and MCP]] and [[FDE/Phase8/Agentic Workflows|Agentic Workflows]].
+- Added a link to [[Tool Calling|Tool Calling]] and [[FDE/Phase8/Agentic Workflows|Agentic Workflows]].
 - Fleshed out 8.7.1–8.7.15 with short, practical sub-points (schema validation, least-privilege read/write split, audit trails, DAG vs. cyclic graph, state-machine guards, bounded reflection, durable replay, memory types, guardrails, trajectory scoring).
 
 One thing worth noting: the companion note [[FDE/Phase8/Agent Communication Protocol|Agent Communication Protocol]] may still describe ACP as an active protocol; I only updated the syllabus index, so say the word if you want that note refreshed too.

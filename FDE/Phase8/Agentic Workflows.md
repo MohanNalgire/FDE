@@ -45,5 +45,5 @@ Understand the problem → execute steps → adaptive tool use → iterate on re
 - [Agentic AI Concepts](Agentic%20AI%20Concepts.md)
 - [AI Workflow](AI%20Workflow.md)
 - [AI Agents](AI%20Agents.md)
-- [Tool Calling and MCP](Tool%20Calling%20and%20MCP.md)
+- [Tool Calling](Tool%20Calling.md)
 - [AI SDLC and Evals](AI%20SDLC%20and%20Evals.md)

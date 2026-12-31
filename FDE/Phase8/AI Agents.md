@@ -39,7 +39,7 @@ Perceive (goal + context + tool results) â†’ reason/decide (pick next action) â†
 - [Agentic AI](Agentic%20AI.md)
 - [Agentic AI Concepts](Agentic%20AI%20Concepts.md)
 - [Agentic Workflows](Agentic%20Workflows.md)
-- [Tool Calling and MCP](Tool%20Calling%20and%20MCP.md)
+- [Tool Calling](Tool%20Calling.md)
 - [AI Workflow 1](AI%20Workflow%201.md)
 - [Ways to interact with AI](Ways%20to%20interact%20with%20AI.md)
 

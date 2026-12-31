@@ -61,7 +61,7 @@ MCP is agent-to-tool; A2A/ANP are agent-to-agent; AG-UI/A2UI are agent-to-UI. Th
 
 ## Related
 
-- [Tool Calling and MCP](Tool%20Calling%20and%20MCP.md)
+- [Tool Calling](Tool%20Calling.md)
 - [Universal Tool Calling Protocol](Universal%20Tool%20Calling%20Protocol.md)
 - [Agent2Agent Protocol](Agent2Agent%20Protocol.md)
 - [Agent Communication Protocol](Agent%20Communication%20Protocol.md)

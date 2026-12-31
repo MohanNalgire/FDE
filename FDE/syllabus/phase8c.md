@@ -11,11 +11,14 @@
 |8.14|Real-Time Multimodal & Voice AI|37|
 |8.15|Production RAG Systems Engineering (Capstone)|Capstone|
 
+------------------------------------------------------------------------
+------------------------------------------------------------------------
 ## **Stage 8.10 – Gen AI, AI Agent & Agentic AI: Architecture and SDLC**
 
 Week 31
 6 Units
 
+------------------------------------------------------------------------
 ### **Unit 1. Generative AI Architecture & SDLC**
 
 1.1 Generative AI Foundations and Role in the AI Stack
@@ -31,6 +34,7 @@ Week 31
 - 1.5.2 Cross-Functional Ownership and Feedback Loops
 - 1.5.3 LLMOps and GenAIOps
 
+------------------------------------------------------------------------
 ### **Unit 2. AI Agent Architecture & SDLC**
 
 2.1 AI Agent Definition, Taxonomy and Agency
@@ -51,6 +55,7 @@ Week 31
 - 2.5.3 Deploy
 - 2.5.4 Monitor
 
+------------------------------------------------------------------------
 ### **Unit 3. Agentic AI Fundamentals & Architectures**
 
 3.1 Characteristics of Agentic Systems
@@ -77,6 +82,7 @@ Week 31
 - 3.5.2 Game-Theoretic Agent Interactions
 - 3.5.3 Failure Modes, Conflict Resolution and Containment
 
+------------------------------------------------------------------------
 ### **Unit 4. Agentic AI Governance, Assurance & SDLC**
 
 4.1 Safety, Governance and Oversight
@@ -97,6 +103,7 @@ Week 31
 - 4.4.2 Finance, Healthcare and Retail Applications
 - 4.4.3 High-Stakes Decision Safety
 
+------------------------------------------------------------------------
 ### **Unit 5. Agentic UX and Human Control**
 
 5.1 Agentic UX and Human Control
@@ -106,22 +113,27 @@ Week 31
 - 5.1.4 Approval UX Design
 - 5.1.5 Agent Activity Summaries
 
+------------------------------------------------------------------------
 ### **Unit 6. FDE Application**
 
 6.1 Architecture and Lifecycle Selection
 6.2 Architecture Design Brief and ADR Preparation
 6.3 Customer Risk Review, Safety and Handover Runbook
 
+------------------------------------------------------------------------
+------------------------------------------------------------------------
 ## **Stage 8.11 – Agentic Workflows**
 
 Week 32
 8 Units
 
+------------------------------------------------------------------------
 ### **Unit 1. Agentic Workflow Fundamentals & Core Loop**
 
 1.1 Agentic Workflows vs. Traditional Automation
 1.2 Agentic Workflow Loop and Core Agent Execution Cycle
 
+------------------------------------------------------------------------
 ### **Unit 2. Components, Patterns & Context/Memory**
 
 2.1 Components of Agentic Workflows
@@ -142,6 +154,7 @@ Week 32
 2.4 When Not to Use an Agent
 2.5 Context Engineering for Agents
 
+------------------------------------------------------------------------
 ### **Unit 3. AI Agent Harness, Agentic RAG & Evaluation**
 
 3.1 Simple-to-Advanced Agentic Systems and Agent Harness
@@ -156,6 +169,7 @@ Week 32
 - 3.3.2 Agentic Evaluation Benchmarks and Sandboxed Testing
 - 3.3.3 Trajectory Safety Evaluation
 
+------------------------------------------------------------------------
 ### **Unit 4. Agent Infrastructure**
 
 4.1 Agent Infrastructure Runtime
@@ -164,6 +178,7 @@ Week 32
 - 4.1.3 Job Queues, Background Workers and Durable State
 - 4.1.4 Scaling and Platform Selection
 
+------------------------------------------------------------------------
 ### **Unit 5. Agent Observability**
 
 5.1 Agent Observability
@@ -171,6 +186,7 @@ Week 32
 - 5.1.2 Token, Cost and Latency Telemetry
 - 5.1.3 Drift and Quality Monitoring
 
+------------------------------------------------------------------------
 ### **Unit 6. Agent Deployment**
 
 6.1 Agent Deployment and Release
@@ -178,11 +194,13 @@ Week 32
 - 6.1.2 Progressive Rollout and Deployment Strategies
 - 6.1.3 Rollback, Kill Switches and Version Retirement
 
+------------------------------------------------------------------------
 ### **Unit 7. FDE Application**
 
 7.1 Architecture Decision Records for Agentic Patterns
 7.2 Implementation and Evaluation Validation
 
+------------------------------------------------------------------------
 ### **Unit 8. Agentic Application Archetypes**
 
 8.1 Agentic Application Archetypes
@@ -190,11 +208,14 @@ Week 32
 - 8.1.2 Coding Agents
 - 8.1.3 Fixed Automation vs. Agentic Applications
 
+------------------------------------------------------------------------
+------------------------------------------------------------------------
 ## **Stage 8.12 – AI Software Development Lifecycle (AI SDLC)**
 
 Week 33
 6 Units
 
+------------------------------------------------------------------------
 ### **Unit 1. AI SDLC Foundations & Lifecycle**
 
 1.1 AI SDLC vs. Traditional Software Development Lifecycle
@@ -220,6 +241,7 @@ Week 33
 - 1.8.3 AI Agent SDLC
 - 1.8.4 Agentic AI SDLC
 
+------------------------------------------------------------------------
 ### **Unit 2. Agentic SDLC & AI-Assisted Delivery**
 
 2.1 Agentic SDLC
@@ -231,6 +253,7 @@ Week 33
 - 2.2.2 Committed Artifact Chain and Audit Trail
 - 2.2.3 Continuous Evaluation and Approval Hooks
 
+------------------------------------------------------------------------
 ### **Unit 3. XOps Landscape & Operating Models**
 
 3.1 XOps Landscape Overview
@@ -323,6 +346,7 @@ Week 33
 - 3.10.4 Cross-Cutting Security and Cost Controls
 - 3.10.5 Practical Operations Architecture
 
+------------------------------------------------------------------------
 ### **Unit 4. Deployment, Pipelines & DevSecOps**
 
 4.1 Model Deployment and MLOps Pipeline
@@ -341,6 +365,7 @@ Week 33
 - 4.3.3 Compliance-Driven Development
 - 4.3.4 Security and Governance Release Gates
 
+------------------------------------------------------------------------
 ### **Unit 5. Emerging Technology Evaluation**
 
 5.1 Emerging Technology Evaluation Framework
@@ -348,6 +373,7 @@ Week 33
 - 5.1.2 Time-Boxed Technology Evaluation
 - 5.1.3 Emerging Agentic Technologies and Research Areas
 
+------------------------------------------------------------------------
 ### **Unit 6. FDE Application**
 
 6.1 Customer SDLC Gate Mapping
@@ -355,11 +381,14 @@ Week 33
 6.3 AI Adoption Impact Measurement
 6.4 Developer Enablement and AI-Assisted Development
 
+------------------------------------------------------------------------
+------------------------------------------------------------------------
 ## **Stage 8.13 – AI Connectors, Plugins & Copilot Extensions**
 
 Week 34
 3 Units
 
+------------------------------------------------------------------------
 ### **Unit 1. Connector Fundamentals & Platform Integrations**
 
 1.1 Connector and Extension Concepts
@@ -383,6 +412,7 @@ Week 34
 - 1.4.6 Snowflake as an AI Data Platform
 - 1.4.7 Agent Skills and Capability Packaging
 
+------------------------------------------------------------------------
 ### **Unit 2. Security & Lifecycle**
 
 2.1 Security and Credential Management
@@ -395,16 +425,20 @@ Week 34
 - 2.2.2 Versioned Releases and Deprecation
 - 2.2.3 Integration Support and Operational Runbooks
 
+------------------------------------------------------------------------
 ### **Unit 3. FDE Application**
 
 3.1 Reusable Enterprise Connector Development
 3.2 Connector Documentation and Developer Enablement
 
+------------------------------------------------------------------------
+------------------------------------------------------------------------
 ## **Stage 8.14 – Real-Time Multimodal & Voice AI**
 
 Week 37
 3 Units
 
+------------------------------------------------------------------------
 ### **Unit 1. Multimodal & Voice AI Fundamentals**
 
 1.1 Multimodal AI Fundamentals
@@ -430,6 +464,7 @@ Week 37
 - 1.5.2 Cancellation of In-Flight TTS
 - 1.5.3 Replanning the Conversation Turn
 
+------------------------------------------------------------------------
 ### **Unit 2. Vision & Agentic Video**
 
 2.1 Vision Parsing
@@ -444,6 +479,7 @@ Week 37
 - 2.2.4 Live Monitoring and Visual Question Answering
 - 2.2.5 Remote Assistance and Fixed-Rule Alternatives
 
+------------------------------------------------------------------------
 ### **Unit 3. FDE Application**
 
 3.1 Real-Time STT and TTS Provider Integration
@@ -451,11 +487,14 @@ Week 37
 3.3 Safe Interruption and Conversation Handling
 3.4 Enterprise Knowledge Grounding for Voice and Vision AI
 
+------------------------------------------------------------------------
+------------------------------------------------------------------------
 ## **Stage 8.15 – Production RAG Systems Engineering (Capstone)**
 
 Capstone
 7 Units
 
+------------------------------------------------------------------------
 ### **Unit 1. Foundations of Retrieval-Augmented Generation & Data Ingestion**
 
 1.1 RAG Architecture Fundamentals
@@ -477,6 +516,7 @@ Capstone
 - 1.4.3 Entity Extraction for Retrieval Metadata
 1.5 Practical Lab 1: Multi-Format Document Ingestion and Metadata Tagging Pipeline
 
+------------------------------------------------------------------------
 ### **Unit 2. Vector Representations, Embeddings & Vector Databases**
 
 2.1 Vector Space and Embedding Models
@@ -499,6 +539,7 @@ Capstone
 - 2.3.5 Vector Database Selection
 2.4 Practical Lab 2: Deploying a Vector Store with HNSW Indexing and Metadata Pre-Filtering
 
+------------------------------------------------------------------------
 ### **Unit 3. Advanced Retrieval & Query Optimization**
 
 3.1 Hybrid Search Architecture
@@ -525,6 +566,7 @@ Capstone
 - 3.4.5 Subgraph and Vector Chunk Retrieval
 3.5 Practical Lab 3: Hybrid Search with BM25, Dense Retrieval and Cross-Encoder Reranking
 
+------------------------------------------------------------------------
 ### **Unit 4. RAG Orchestration Frameworks, Generation & Agentic RAG**
 
 4.1 RAG Orchestration Frameworks
@@ -552,6 +594,7 @@ Capstone
 - 4.4.5 Human-in-the-Loop Verification
 4.5 Practical Lab 4: Stateful, Citation-Backed Agentic RAG Pipeline with Corrective Fallback
 
+------------------------------------------------------------------------
 ### **Unit 5. Evaluation, Benchmarking & LLMOps Observability**
 
 5.1 Evaluation Dataset Engineering
@@ -573,6 +616,7 @@ Capstone
 - 5.3.4 Langfuse, LangSmith, Arize Phoenix and OpenTelemetry
 5.4 Practical Lab 5: Automated RAGAS Evaluation and End-to-End Query Tracing
 
+------------------------------------------------------------------------
 ### **Unit 6. Enterprise Security, Governance & Guardrails**
 
 6.1 Identity and Access Control
@@ -595,6 +639,7 @@ Capstone
 - 6.3.7 Tool Poisoning and Unauthorized Tool Calls
 6.4 Practical Lab 6: Multi-Tenant RBAC Filtering and Prompt Injection Guardrails
 
+------------------------------------------------------------------------
 ### **Unit 7. Cloud Architecture, Scaling & Production Deployment**
 
 7.1 Backend API and Asynchronous Ingestion Architecture

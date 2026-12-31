@@ -111,7 +111,7 @@ An **augmentation surface** is a source an LLM/agent can draw on at runtime to g
 
 **Rule of thumb:** use tools/MCP when the answer depends on live state or requires an action; combine with RAG when you also need document grounding.
 
-**See:** [Tool Calling and MCP](Tool%20Calling%20and%20MCP.md), [MCP](MCP.md), [MCP Security and Limitations](MCP%20Security%20and%20Limitations.md).
+**See:** [Tool Calling](Tool%20Calling.md), [MCP](MCP.md), [MCP Security and Limitations](MCP%20Security%20and%20Limitations.md).
 
 ## How Surfaces Combine
 
@@ -150,7 +150,7 @@ Record the chosen combination and rejected alternatives in the ADR (see [8.8](..
 - [KnowledgeGraph](KnowledgeGraph.md)
 - [Zero-Indexing and Web-Augmented Generation](Zero-Indexing%20and%20Web-Augmented%20Generation.md)
 - [MCP](MCP.md)
-- [Tool Calling and MCP](Tool%20Calling%20and%20MCP.md)
+- [Tool Calling](Tool%20Calling.md)
 - [Agentic Workflows](Agentic%20Workflows.md)
 
 ## Sources

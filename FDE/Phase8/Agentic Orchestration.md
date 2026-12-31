@@ -57,4 +57,4 @@ Agentic orchestration is the control-plane layer that runs an agentic AI step in
 
 - Kestra — Agentic Orchestration vs Orchestrating Agents: What's the Difference?: https://kestra.io/resources/ai/agentic-orchestration-vs-orchestrating-agents
 - IBM — What is AI agent orchestration?: https://www.ibm.com/think/topics/ai-agent-orchestration
-- Related notes: [Agent Orchestration](Agent%20Orchestration.md), [Agentic Workflows](Agentic%20Workflows.md), [AI Agents](AI%20Agents.md), [Tool Calling and MCP](Tool%20Calling%20and%20MCP.md)
+- Related notes: [Agent Orchestration](Agent%20Orchestration.md), [Agentic Workflows](Agentic%20Workflows.md), [AI Agents](AI%20Agents.md), [Tool Calling](Tool%20Calling.md)

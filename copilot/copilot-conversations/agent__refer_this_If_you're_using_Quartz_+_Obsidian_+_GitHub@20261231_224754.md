@@ -2,11 +2,12 @@
 epoch: 1798737474816
 mode: agent
 backendId: opencode
-sessionId: "ses_d32f33fccffebCeJQyfc0xaCM9"
+sessionId: ses_d32f33fccffebCeJQyfc0xaCM9
 model: '{"baseModelId":"opencode/big-pickle","effort":null}'
 tags:
   - copilot-conversation
 lastReplyAt: 1798737476351
+archivedAt: 1798743235974
 ---
 
 **user**: refer this 

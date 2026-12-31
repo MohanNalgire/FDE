@@ -71,5 +71,5 @@ Pair this with `list_tables` and `describe_table` tools, a **read-only DB role**
 - [MCP Server](MCP%20Server.md)
 - [MCP Resources](MCP%20Resources.md)
 - [MCP Prompts](MCP%20Prompts.md)
-- [Tool Calling and MCP](Tool%20Calling%20and%20MCP.md)
+- [Tool Calling](Tool%20Calling.md)
 - [MCP Security and Limitations](MCP%20Security%20and%20Limitations.md)
